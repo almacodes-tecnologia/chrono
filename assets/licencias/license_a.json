@@ -21,12 +21,12 @@
 
       "configuracion": {
         "numero_carriles": 3,
-        "velocidad_inicial": 120,
+        "velocidad_inicial": 100,
         "velocidad_maxima": 130,
         "densidad_trafico": 1,
-        "velocidad_trafico_min": 120,
-        "velocidad_trafico_max": 130,
-        "frecuencia_generacion": 1.6
+        "velocidad_trafico_min": 80,
+        "velocidad_trafico_max": 100,
+        "frecuencia_generacion": 1.2
       }
     }
   ],
