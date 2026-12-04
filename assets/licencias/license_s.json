@@ -31,7 +31,7 @@
     }
   ],
 
-  "recompensa_monedas": 10000,
+  "recompensa_monedas": 500,
 
   "desbloqueos": {
     "licencias": []

@@ -21,17 +21,17 @@
 
       "configuracion": {
         "numero_carriles": 3,
-        "velocidad_inicial": 90,
-        "velocidad_maxima": 100,
+        "velocidad_inicial": 100,
+        "velocidad_maxima": 130,
         "densidad_trafico": 1,
-        "velocidad_trafico_min": 60,
-        "velocidad_trafico_max": 75,
-        "frecuencia_generacion": 1.5
+        "velocidad_trafico_min": 80,
+        "velocidad_trafico_max": 100,
+        "frecuencia_generacion": 1.2
       }
     }
   ],
 
-  "recompensa_monedas": 1000,
+  "recompensa_monedas": 50,
 
   "desbloqueos": {
     "licencias": [
