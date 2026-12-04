@@ -1,10 +1,10 @@
 
 {
-  "id": "aurora_gt",
-  "nombre": "Aurene GT",
+  "id": "soren_varg",
+  "nombre": "Soren Varg",
   "descripcion": "Gran turismo de altas prestaciones, diseñado para combinar velocidad, estabilidad y confort en circuitos rápidos.",
   "categoria": "gran_turismo",
-  "fabricante": "Aurora Automotive",
+  "fabricante": "Soren",
   "precio": 0,
   "vehiculo_inicial": false,
   "requisitos_desbloqueo": {

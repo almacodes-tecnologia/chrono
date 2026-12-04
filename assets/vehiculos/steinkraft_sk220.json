@@ -1,9 +1,9 @@
 {
-  "id": "construction_excavator_320",
-  "nombre": "Terra Excavator 320",
+  "id": "steinkraft_sk220",
+  "nombre": "SteinKraft SK-220",
   "descripcion": "Excavadora hidráulica de cadenas, diseñada para movimientos de tierra y trabajos de excavación de gran precisión.",
   "categoria": "construccion",
-  "fabricante": "Terra Machinery",
+  "fabricante": "SteinKraft",
   "precio": 0,
   "vehiculo_inicial": false,
   "requisitos_desbloqueo": {
@@ -12,20 +12,20 @@
     "campeonato_id": null
   },
   "rendimiento": {
-    "potencia_kw": 150,
-    "peso_kg": 22000,
-    "aerodinamica": 12,
+    "potencia_kw": 60,
+    "peso_kg": 22300,
+    "aerodinamica": 1,
     "resistencia_superficies": {
-      "asfalto": 0.65,
-      "asfalto_rugoso": 0.85,
+      "asfalto": 1.0,
+      "asfalto_rugoso": 1.0,
       "grava": 1.15,
-      "tierra": 1.35,
-      "arena": 1.1,
-      "hierba": 0.95,
-      "barro": 1.4,
-      "nieve": 0.85,
-      "hielo": 1.5,
-      "roca": 1.25
+      "tierra": 1.05,
+      "arena": 1.2,
+      "hierba": 1.1,
+      "barro": 1.5,
+      "nieve": 2.0,
+      "hielo": 1.9,
+      "roca": 1.7
     },
     "penalizacion_fuera_pista": 0.08
   },

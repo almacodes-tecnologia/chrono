@@ -1,10 +1,10 @@
 
 {
-  "id": "vortex_r5",
-  "nombre": "Vortex R5",
+  "id": "laguna_r5",
+  "nombre": "Laguna R5",
   "descripcion": "Compacto deportivo de respuesta rápida, ideal para dominar circuitos urbanos y trazados técnicos.",
   "categoria": "deportivo",
-  "fabricante": "Vortex Automotive",
+  "fabricante": "Laguna",
   "precio": 0,
   "vehiculo_inicial": false,
   "requisitos_desbloqueo": {
@@ -14,21 +14,21 @@
   },
   "rendimiento": {
     "potencia_kw": 145,
-    "peso_kg": 1120,
+    "peso_kg": 1085,
     "aerodinamica": 68,
     "resistencia_superficies": {
       "asfalto": 1.0,
       "asfalto_rugoso": 1.08,
-      "grava": 1.3,
-      "tierra": 1.4,
-      "arena": 1.55,
-      "hierba": 1.45,
-      "barro": 1.65,
-      "nieve": 1.55,
-      "hielo": 1.7,
-      "roca": 1.7
+      "grava": 2.2,
+      "tierra": 1.8,
+      "arena": 2.40,
+      "hierba": 1.89,
+      "barro": 2.10,
+      "nieve": 1.95,
+      "hielo": 1.97,
+      "roca": 1.85
     },
-    "penalizacion_fuera_pista": 0.42
+    "penalizacion_fuera_pista": 0.37
   },
   "manejo": {
     "respuesta_direccion": 83,

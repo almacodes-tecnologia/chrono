@@ -1,9 +1,9 @@
 {
-  "id": "fire_engine_ladder",
+  "id": "atlas_summit",
   "nombre": "Fire Engine Ladder",
   "descripcion": "Camión de bomberos equipado con escalera extensible para intervenciones en edificios y estructuras elevadas.",
   "categoria": "emergencia",
-  "fabricante": "Chrono Fire Systems",
+  "fabricante": "Atlas",
   "precio": 0,
   "vehiculo_inicial": false,
   "requisitos_desbloqueo": {
@@ -12,22 +12,22 @@
     "campeonato_id": null
   },
   "rendimiento": {
-    "potencia_kw": 300,
-    "peso_kg": 14500,
-    "aerodinamica": 22,
+    "potencia_kw": 320,
+    "peso_kg": 19500,
+    "aerodinamica": 20,
     "resistencia_superficies": {
-      "asfalto": 1.15,
-      "asfalto_rugoso": 0.98,
-      "grava": 0.92,
-      "tierra": 0.95,
-      "arena": 1.18,
-      "hierba": 1.02,
-      "barro": 1.12,
-      "nieve": 1.18,
-      "hielo": 1.8,
-      "roca": 1.4
+      "asfalto": 1.0,
+      "asfalto_rugoso": 1.10,
+      "grava": 1.9,
+      "tierra": 1.15,
+      "arena": 2.05,
+      "hierba": 1.18,
+      "barro": 1.76,
+      "nieve": 1.67,
+      "hielo": 2.3,
+      "roca": 1.73
     },
-    "penalizacion_fuera_pista": 0.26
+    "penalizacion_fuera_pista": 0.17
   },
   "manejo": {
     "respuesta_direccion": 30,

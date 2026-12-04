@@ -1,9 +1,9 @@
 {
-  "id": "raptor_x",
-  "nombre": "Raptor X",
+  "id": "tellus_u850",
+  "nombre": "Tellus U-850",
   "descripcion": "Buggy ligero de competición con chasis tubular, suspensión de largo recorrido y tracción optimizada para terrenos difíciles.",
   "categoria": "buggy",
-  "fabricante": "Raptor Offroad",
+  "fabricante": "Tellus",
   "precio": 0,
   "vehiculo_inicial": false,
   "requisitos_desbloqueo": {
@@ -12,22 +12,22 @@
     "campeonato_id": null
   },
   "rendimiento": {
-    "potencia_kw": 175,
-    "peso_kg": 850,
-    "aerodinamica": 42,
+    "potencia_kw": 60,
+    "peso_kg": 650,
+    "aerodinamica": 30,
     "resistencia_superficies": {
-      "asfalto": 1.15,
-      "asfalto_rugoso": 0.95,
-      "grava": 0.82,
-      "tierra": 0.78,
-      "arena": 0.8,
-      "hierba": 0.9,
-      "barro": 0.92,
+      "asfalto": 1.0,
+      "asfalto_rugoso": 1.0,
+      "grava": 1.10,
+      "tierra": 1.05,
+      "arena": 1.20,
+      "hierba": 1.10,
+      "barro": 1.20,
       "nieve": 1.12,
       "hielo": 1.5,
-      "roca": 0.92
+      "roca": 1.05
     },
-    "penalizacion_fuera_pista": 0.14
+    "penalizacion_fuera_pista": 0.09
   },
   "manejo": {
     "respuesta_direccion": 78,

@@ -1,10 +1,10 @@
 
 {
-  "id": "titan_hx",
-  "nombre": "Titan HX",
+  "id": "ferrum_magma",
+  "nombre": "Ferrum Magma",
   "descripcion": "Cabeza tractora de gran tamaño, potente y estable, preparada para trabajos de transporte pesado.",
   "categoria": "camion",
-  "fabricante": "Titan Industrial",
+  "fabricante": "Ferrum",
   "precio": 0,
   "vehiculo_inicial": false,
   "requisitos_desbloqueo": {
@@ -13,20 +13,20 @@
     "campeonato_id": null
   },
   "rendimiento": {
-    "potencia_kw": 330,
-    "peso_kg": 8200,
-    "aerodinamica": 48,
+    "potencia_kw": 301,
+    "peso_kg": 7900,
+    "aerodinamica": 18,
     "resistencia_superficies": {
       "asfalto": 1.0,
-      "asfalto_rugoso": 0.96,
-      "grava": 1.12,
+      "asfalto_rugoso": 1.05,
+      "grava": 1.9,
       "tierra": 1.2,
-      "arena": 1.45,
-      "hierba": 1.35,
-      "barro": 1.28,
-      "nieve": 1.3,
-      "hielo": 1.65,
-      "roca": 1.55
+      "arena": 1.85,
+      "hierba": 1.90,
+      "barro": 2.50,
+      "nieve": 2.0,
+      "hielo": 1.86,
+      "roca": 2.05
     },
     "penalizacion_fuera_pista": 0.3
   },

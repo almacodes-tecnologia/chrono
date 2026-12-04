@@ -1,9 +1,9 @@
 {
-  "id": "ambulance_rescue_van",
-  "nombre": "Rescue Medical Van",
+  "id": "atlas_aid_35",
+  "nombre": "Atlas AID35",
   "descripcion": "Ambulancia de intervención sanitaria con carrocería amplia y buena capacidad de respuesta.",
   "categoria": "emergencia",
-  "fabricante": "Chrono Medical",
+  "fabricante": "Atlas",
   "precio": 0,
   "vehiculo_inicial": false,
   "requisitos_desbloqueo": {
@@ -12,20 +12,20 @@
     "campeonato_id": null
   },
   "rendimiento": {
-    "potencia_kw": 155,
-    "peso_kg": 3200,
-    "aerodinamica": 48,
+    "potencia_kw": 142,
+    "peso_kg": 3500,
+    "aerodinamica": 28,
     "resistencia_superficies": {
       "asfalto": 1.0,
-      "asfalto_rugoso": 1.04,
-      "grava": 1.18,
-      "tierra": 1.32,
-      "arena": 1.48,
-      "hierba": 1.38,
-      "barro": 1.58,
-      "nieve": 1.42,
-      "hielo": 1.7,
-      "roca": 1.55
+      "asfalto_rugoso": 1.16,
+      "grava": 2.80,
+      "tierra": 1.70,
+      "arena": 2.73,
+      "hierba": 1.90,
+      "barro": 2.34,
+      "nieve": 2.21,
+      "hielo": 2.67,
+      "roca": 1.96
     },
     "penalizacion_fuera_pista": 0.24
   },

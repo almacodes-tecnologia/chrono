@@ -1,9 +1,9 @@
 {
-  "id": "construction_loader_950",
-  "nombre": "Titan Loader 950",
+  "id": "malm_kodiak_35",
+  "nombre": "Malm Kodiak 35",
   "descripcion": "Pala cargadora de gran capacidad, con tracción en las cuatro ruedas y un potente sistema hidráulico frontal.",
   "categoria": "construccion",
-  "fabricante": "Titan Heavy Equipment",
+  "fabricante": "Malm",
   "precio": 0,
   "vehiculo_inicial": false,
   "requisitos_desbloqueo": {
@@ -12,20 +12,20 @@
     "campeonato_id": null
   },
   "rendimiento": {
-    "potencia_kw": 185,
-    "peso_kg": 17500,
-    "aerodinamica": 18,
+    "potencia_kw": 275,
+    "peso_kg": 28500,
+    "aerodinamica": 1,
     "resistencia_superficies": {
-      "asfalto": 1.05,
-      "asfalto_rugoso": 1.15,
-      "grava": 1.2,
-      "tierra": 1.15,
-      "arena": 0.95,
-      "hierba": 0.9,
+      "asfalto": 1.0,
+      "asfalto_rugoso": 1.0,
+      "grava": 1.25,
+      "tierra": 1.05,
+      "arena": 1.1,
+      "hierba": 1.0,
       "barro": 1.0,
-      "nieve": 0.85,
-      "hielo": 1.45,
-      "roca": 1.1
+      "nieve": 1.2,
+      "hielo": 1.8,
+      "roca": 1.6
     },
     "penalizacion_fuera_pista": 0.12
   },

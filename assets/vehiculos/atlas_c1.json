@@ -1,10 +1,10 @@
 
 {
-  "id": "police_interceptor",
-  "nombre": "Interceptor Police",
+  "id": "atlas_c1",
+  "nombre": "Atlas C-1",
   "descripcion": "Turismo policial rápido y equilibrado, preparado para patrullaje y persecuciones.",
   "categoria": "emergencia",
-  "fabricante": "Chrono Public Safety",
+  "fabricante": "Atlas",
   "precio": 0,
   "vehiculo_inicial": false,
   "requisitos_desbloqueo": {
@@ -13,20 +13,20 @@
     "campeonato_id": null
   },
   "rendimiento": {
-    "potencia_kw": 210,
-    "peso_kg": 1850,
+    "potencia_kw": 190,
+    "peso_kg": 1450,
     "aerodinamica": 72,
     "resistencia_superficies": {
       "asfalto": 1.0,
       "asfalto_rugoso": 1.05,
-      "grava": 1.15,
-      "tierra": 1.3,
-      "arena": 1.45,
-      "hierba": 1.35,
-      "barro": 1.55,
-      "nieve": 1.4,
-      "hielo": 1.65,
-      "roca": 1.5
+      "grava": 2.50,
+      "tierra": 1.45,
+      "arena": 2.75,
+      "hierba": 1.85,
+      "barro": 1.85,
+      "nieve": 1.6,
+      "hielo": 1.95,
+      "roca": 1.7
     },
     "penalizacion_fuera_pista": 0.22
   },

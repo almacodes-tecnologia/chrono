@@ -1,9 +1,9 @@
 {
-  "id": "construction_crane_450",
-  "nombre": "Atlas Crane 450",
+  "id": "malm_crane_120",
+  "nombre": "Malm Crane 120",
   "descripcion": "Grúa móvil todoterreno con pluma telescópica y estructura reforzada para operaciones de elevación y transporte de cargas.",
   "categoria": "construccion",
-  "fabricante": "Atlas Engineering",
+  "fabricante": "Malm",
   "precio": 0,
   "vehiculo_inicial": false,
   "requisitos_desbloqueo": {
@@ -12,8 +12,8 @@
     "campeonato_id": null
   },
   "rendimiento": {
-    "potencia_kw": 260,
-    "peso_kg": 32000,
+    "potencia_kw": 340,
+    "peso_kg": 50000,
     "aerodinamica": 1,
     "resistencia_superficies": {
       "asfalto": 1.0,

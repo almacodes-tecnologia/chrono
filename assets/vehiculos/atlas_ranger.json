@@ -1,9 +1,9 @@
 {
-  "id": "fire_rescue_truck",
-  "nombre": "Fire Rescue 4x4",
+  "id": "atlas_ranger",
+  "nombre": "Atlas Ranger 4x4",
   "descripcion": "Camión compacto de intervención rápida para acceder a zonas difíciles y actuar en emergencias.",
   "categoria": "emergencia",
-  "fabricante": "Chrono Fire Systems",
+  "fabricante": "Atlas",
   "precio": 0,
   "vehiculo_inicial": false,
   "requisitos_desbloqueo": {
@@ -12,22 +12,22 @@
     "campeonato_id": null
   },
   "rendimiento": {
-    "potencia_kw": 230,
-    "peso_kg": 4800,
+    "potencia_kw": 200,
+    "peso_kg": 3.800,
     "aerodinamica": 38,
     "resistencia_superficies": {
-      "asfalto": 1.08,
-      "asfalto_rugoso": 0.96,
-      "grava": 0.82,
-      "tierra": 0.78,
-      "arena": 0.95,
-      "hierba": 0.82,
-      "barro": 0.86,
-      "nieve": 0.92,
-      "hielo": 1.48,
-      "roca": 1.05
+      "asfalto": 1.00,
+      "asfalto_rugoso": 1.00,
+      "grava": 1.50,
+      "tierra": 1.06,
+      "arena": 1.75,
+      "hierba": 1.06,
+      "barro": 1.15,
+      "nieve": 1.18,
+      "hielo": 1.58,
+      "roca": 1.09
     },
-    "penalizacion_fuera_pista": 0.14
+    "penalizacion_fuera_pista": 0.09
   },
   "manejo": {
     "respuesta_direccion": 54,

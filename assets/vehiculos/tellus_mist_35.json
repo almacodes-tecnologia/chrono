@@ -1,9 +1,9 @@
 {
-  "id": "agro_spray_4000",
-  "nombre": "AgroSpray 4000",
+  "id": "tellus_mist_35",
+  "nombre": "Tellus Mist 35",
   "descripcion": "Pulverizador autopropulsado de gran autonomía, equipado con depósito central y brazos extensibles para el tratamiento de cultivos.",
   "categoria": "agricola",
-  "fabricante": "AgroTech",
+  "fabricante": "Tellus",
   "precio": 0,
   "vehiculo_inicial": false,
   "requisitos_desbloqueo": {
@@ -12,22 +12,22 @@
     "campeonato_id": null
   },
   "rendimiento": {
-    "potencia_kw": 182,
+    "potencia_kw": 178,
     "peso_kg": 9200,
     "aerodinamica": 3,
     "resistencia_superficies": {
       "asfalto": 1.0,
-      "asfalto_rugoso": 1.15,
-      "grava": 1.6,
-      "tierra": 1.15,
-      "arena": 1.42,
+      "asfalto_rugoso": 1.10,
+      "grava": 1.7,
+      "tierra": 1.10,
+      "arena": 1.49,
       "hierba": 1.20,
       "barro": 1.30,
-      "nieve": 1.32,
-      "hielo": 1.72,
+      "nieve": 1.80,
+      "hielo": 1.90,
       "roca": 1.38
     },
-    "penalizacion_fuera_pista": 0.18
+    "penalizacion_fuera_pista": 0.12
   },
   "manejo": {
     "respuesta_direccion": 40,

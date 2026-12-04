@@ -1,9 +1,9 @@
 {
-  "id": "fire_engine_tanker",
-  "nombre": "Fire Engine Tanker",
+  "id": "atlas_warden",
+  "nombre": "Atlas Warden",
   "descripcion": "Camión pesado de extinción con depósito de agua y equipo de intervención contra incendios.",
   "categoria": "emergencia",
-  "fabricante": "Chrono Fire Systems",
+  "fabricante": "Atlas",
   "precio": 0,
   "vehiculo_inicial": false,
   "requisitos_desbloqueo": {
@@ -12,20 +12,20 @@
     "campeonato_id": null
   },
   "rendimiento": {
-    "potencia_kw": 280,
-    "peso_kg": 10500,
-    "aerodinamica": 28,
+    "potencia_kw": 250,
+    "peso_kg": 16500,
+    "aerodinamica": 21,
     "resistencia_superficies": {
-      "asfalto": 1.12,
-      "asfalto_rugoso": 0.94,
-      "grava": 0.84,
-      "tierra": 0.82,
-      "arena": 1.02,
-      "hierba": 0.9,
-      "barro": 1.0,
-      "nieve": 1.05,
-      "hielo": 1.65,
-      "roca": 1.25
+      "asfalto": 1.0,
+      "asfalto_rugoso": 1.30,
+      "grava": 2.43,
+      "tierra": 1.40,
+      "arena": 2.52,
+      "hierba": 1.45,
+      "barro": 2.0,
+      "nieve": 2.1,
+      "hielo": 2.2,
+      "roca": 1.9
     },
     "penalizacion_fuera_pista": 0.2
   },

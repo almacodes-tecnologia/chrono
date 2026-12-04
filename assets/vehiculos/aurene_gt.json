@@ -1,10 +1,10 @@
 
 {
-  "id": "falcon_gt",
-  "nombre": "Falcon GT",
+  "id": "aurene_gt",
+  "nombre": "Aurene GT",
   "descripcion": "Deportivo de altas prestaciones con gran potencia y excelente comportamiento sobre asfalto. Su menor versatilidad lo hace menos adecuado para terrenos irregulares.",
   "categoria": "deportivo",
-  "fabricante": "Northstar Works",
+  "fabricante": "Aurene",
   "precio": 0,
   "vehiculo_inicial": false,
   "requisitos_desbloqueo": {
@@ -13,20 +13,20 @@
     "campeonato_id": null
   },
   "rendimiento": {
-    "potencia_kw": 165,
+    "potencia_kw": 170,
     "peso_kg": 1120,
     "aerodinamica": 82,
     "resistencia_superficies": {
       "asfalto": 1.0,
-      "asfalto_rugoso": 1.06,
-      "grava": 1.32,
-      "tierra": 1.42,
-      "arena": 1.62,
-      "hierba": 1.5,
-      "barro": 1.72,
-      "nieve": 1.65,
+      "asfalto_rugoso": 1.20 ,
+      "grava": 2.32,
+      "tierra": 1.90,
+      "arena": 2.62,
+      "hierba": 1.95,
+      "barro": 2.20,
+      "nieve": 1.95,
       "hielo": 1.78,
-      "roca": 1.8
+      "roca": 1.85
     },
     "penalizacion_fuera_pista": 0.48
   },

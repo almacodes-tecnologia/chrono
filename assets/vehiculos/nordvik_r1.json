@@ -1,10 +1,10 @@
 
 {
-  "id": "falcon_rs",
-  "nombre": "Falcon RSS",
+  "id": "nordvik_r1",
+  "nombre": "Nordvik R-1",
   "descripcion": "Máquina de rally preparada para superficies difíciles, saltos y curvas cerradas.",
   "categoria": "rally",
-  "fabricante": "Falcon Motorsport",
+  "fabricante": "Nordvik",
   "precio": 0,
   "vehiculo_inicial": false,
   "requisitos_desbloqueo": {

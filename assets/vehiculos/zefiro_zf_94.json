@@ -1,10 +1,10 @@
 
 {
-  "id": "tempest_f1",
-  "nombre": "Tempest F1",
+  "id": "zefiro_zf_94",
+  "nombre": "Zefiro ZF-94",
   "descripcion": "Monoplaza de competición con aerodinámica extrema y una aceleración sobresaliente sobre asfalto.",
   "categoria": "formula",
-  "fabricante": "Tempest Racing",
+  "fabricante": "Zefiro",
   "precio": 0,
   "vehiculo_inicial": false,
   "requisitos_desbloqueo": {
@@ -13,22 +13,22 @@
     "campeonato_id": null
   },
   "rendimiento": {
-    "potencia_kw": 510,
-    "peso_kg": 690,
+    "potencia_kw": 525,
+    "peso_kg": 800,
     "aerodinamica": 96,
     "resistencia_superficies": {
       "asfalto": 1.0,
-      "asfalto_rugoso": 1.3,
-      "grava": 3.2,
-      "tierra": 2.0,
+      "asfalto_rugoso": 1.8,
+      "grava": 4.6,
+      "tierra": 3.5,
       "arena": 3.8,
       "hierba": 2.7,
-      "barro": 3.5,
-      "nieve": 2.5,
-      "hielo": 1.7,
-      "roca": 1.7
+      "barro": 4.5,
+      "nieve": 3.9,
+      "hielo": 1.9,
+      "roca": 4.7
     },
-    "penalizacion_fuera_pista": 0.75
+    "penalizacion_fuera_pista": 1.75
   },
   "manejo": {
     "respuesta_direccion": 96,

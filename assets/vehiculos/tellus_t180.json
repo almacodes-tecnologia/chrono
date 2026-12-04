@@ -1,10 +1,10 @@
 
 {
-  "id": "terranova_serie_t800",
-  "nombre": "Terranova Serie T-800",
+  "id": "tellus_t180",
+  "nombre": "Tellus T-180",
   "descripcion": "Tractor agrícola robusto, con excelente tracción y capacidad para terrenos irregulares.",
   "categoria": "agricola",
-  "fabricante": "Terranova",
+  "fabricante": "Tellus",
   "precio": 0,
   "vehiculo_inicial": false,
   "requisitos_desbloqueo": {
@@ -13,22 +13,22 @@
     "campeonato_id": null
   },
   "rendimiento": {
-    "potencia_kw": 90,
-    "peso_kg": 5900,
-    "aerodinamica": 12,
+    "potencia_kw": 105,
+    "peso_kg": 7100,
+    "aerodinamica": 3,
     "resistencia_superficies": {
       "asfalto": 1.0,
       "asfalto_rugoso": 1.05,
       "grava": 1.2,
-      "tierra": 1.15,
+      "tierra": 1.05,
       "arena": 1.4,
-      "hierba": 1.15,
+      "hierba": 1.1,
       "barro": 1.4,
-      "nieve": 1.4,
+      "nieve": 1.7,
       "hielo": 1.45,
-      "roca": 1.25
+      "roca": 1.10
     },
-    "penalizacion_fuera_pista": 0.16
+    "penalizacion_fuera_pista": 0.10
   },
   "manejo": {
     "respuesta_direccion": 48,

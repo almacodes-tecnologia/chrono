@@ -1,9 +1,9 @@
 {
-  "id": "ranger_utv",
-  "nombre": "Ranger UTV",
+  "id": "tetsu_quad450",
+  "nombre": "Tetsu Quad-450",
   "descripcion": "Vehículo utilitario todoterreno con tracción integral, habitáculo protegido y suspensión preparada para terrenos exigentes.",
   "categoria": "side_by_side",
-  "fabricante": "Ranger Works",
+  "fabricante": "Tetsu",
   "precio": 0,
   "vehiculo_inicial": false,
   "requisitos_desbloqueo": {
@@ -12,22 +12,22 @@
     "campeonato_id": null
   },
   "rendimiento": {
-    "potencia_kw": 95,
-    "peso_kg": 720,
-    "aerodinamica": 35,
+    "potencia_kw": 36,
+    "peso_kg": 330,
+    "aerodinamica": 8,
     "resistencia_superficies": {
-      "asfalto": 1.18,
-      "asfalto_rugoso": 0.92,
-      "grava": 0.8,
-      "tierra": 0.82,
-      "arena": 0.88,
-      "hierba": 0.9,
-      "barro": 0.85,
-      "nieve": 1.05,
-      "hielo": 1.4,
-      "roca": 0.88
+      "asfalto": 1.0,
+      "asfalto_rugoso": 1.0,
+      "grava": 1.15,
+      "tierra": 1.1,
+      "arena": 1.16,
+      "hierba": 1.20,
+      "barro": 1.20,
+      "nieve": 1.25,
+      "hielo": 1.5,
+      "roca": 1.20
     },
-    "penalizacion_fuera_pista": 0.13
+    "penalizacion_fuera_pista": 0.10
   },
   "manejo": {
     "respuesta_direccion": 70,

@@ -1,9 +1,9 @@
 {
-  "id": "construction_bulldozer_d9",
-  "nombre": "Ironclad D9",
+  "id": "malm_titan_50",
+  "nombre": "Malm Titán 50",
   "descripcion": "Bulldozer pesado con cadenas reforzadas y hoja frontal de gran capacidad para nivelación y desplazamiento de terrenos.",
   "categoria": "construccion",
-  "fabricante": "Ironclad Industries",
+  "fabricante": "Malm",
   "precio": 0,
   "vehiculo_inicial": false,
   "requisitos_desbloqueo": {
@@ -12,20 +12,20 @@
     "campeonato_id": null
   },
   "rendimiento": {
-    "potencia_kw": 310,
-    "peso_kg": 39000,
-    "aerodinamica": 8,
+    "potencia_kw": 315,
+    "peso_kg": 49000,
+    "aerodinamica": 2,
     "resistencia_superficies": {
-      "asfalto": 0.55,
-      "asfalto_rugoso": 0.9,
+      "asfalto": 1.0,
+      "asfalto_rugoso": 1.0,
       "grava": 1.25,
-      "tierra": 1.45,
+      "tierra": 1.15,
       "arena": 1.2,
       "hierba": 1.0,
-      "barro": 1.5,
-      "nieve": 0.9,
-      "hielo": 1.6,
-      "roca": 1.35
+      "barro": 1.7,
+      "nieve": 1.8,
+      "hielo": 2.5,
+      "roca": 1.9
     },
     "penalizacion_fuera_pista": 0.05
   },

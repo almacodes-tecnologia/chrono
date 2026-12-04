@@ -1,9 +1,9 @@
 {
-  "id": "frost_runner",
-  "nombre": "Frost Runner",
+  "id": "tetsu_yukikaze_540",
+  "nombre": "Tetsu Yukikaze 540",
   "descripcion": "Moto de nieve de altas prestaciones con oruga trasera y esquís delanteros, diseñada para desplazarse sobre nieve y superficies heladas.",
   "categoria": "snowmobile",
-  "fabricante": "Frost Dynamics",
+  "fabricante": "Tetsu",
   "precio": 0,
   "vehiculo_inicial": false,
   "requisitos_desbloqueo": {
@@ -12,9 +12,9 @@
     "campeonato_id": null
   },
   "rendimiento": {
-    "potencia_kw": 110,
-    "peso_kg": 285,
-    "aerodinamica": 32,
+    "potencia_kw": 45,
+    "peso_kg": 295,
+    "aerodinamica": 60,
     "resistencia_superficies": {
       "asfalto": 3.9,
       "asfalto_rugoso": 3.7,
@@ -27,7 +27,7 @@
       "hielo": 1.1,
       "roca": 2.5
     },
-    "penalizacion_fuera_pista": 0.1
+    "penalizacion_fuera_pista": 0.01
   },
   "manejo": {
     "respuesta_direccion": 72,

@@ -1,10 +1,10 @@
 
 {
-  "id": "shadow_900",
-  "nombre": "Shadow 900",
+  "id": "takumi_900",
+  "nombre": "Takumi 900",
   "descripcion": "Motocicleta deportiva de gran potencia, ligera y extremadamente ágil en curvas.",
   "categoria": "motocicleta",
-  "fabricante": "Shadow Performance",
+  "fabricante": "Takumi",
   "precio": 0,
   "vehiculo_inicial": false,
   "requisitos_desbloqueo": {
@@ -19,9 +19,9 @@
     "resistencia_superficies": {
       "asfalto": 1.0,
       "asfalto_rugoso": 1.18,
-      "grava": 1.55,
-      "tierra": 1.7,
-      "arena": 1.9,
+      "grava": 2.55,
+      "tierra": 1.54,
+      "arena": 2.9,
       "hierba": 1.8,
       "barro": 1.95,
       "nieve": 1.9,
