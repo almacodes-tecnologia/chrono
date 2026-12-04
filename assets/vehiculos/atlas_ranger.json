@@ -13,7 +13,7 @@
   },
   "rendimiento": {
     "potencia_kw": 200,
-    "peso_kg": 3.800,
+    "peso_kg": 3800,
     "aerodinamica": 38,
     "resistencia_superficies": {
       "asfalto": 1.00,
