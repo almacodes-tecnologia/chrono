@@ -11,24 +11,37 @@
     "circuitos_completados_ids": [],
     "campeonato_id": null
   },
-  "rendimiento": {
-    "potencia_kw": 520,
-    "peso_kg": 32000,
-    "aerodinamica": 72,
-    "resistencia_superficies": {
-      "asfalto": 0.88,
-      "asfalto_rugoso": 1.05,
-      "grava": 1.55,
-      "tierra": 1.85,
-      "arena": 2.1,
-      "hierba": 2.0,
-      "barro": 2.3,
-      "nieve": 1.9,
-      "hielo": 2.4,
-      "roca": 2.5
-    },
-    "penalizacion_fuera_pista": 0.3
+"rendimiento": {
+  "potencia_kw": 520,
+  "peso_kg": 32000,
+  "aerodinamica": 72,
+  "resistencia_superficies": {
+    "asfalto": 1.0,
+    "asfalto_rugoso": 1.05,
+    "grava": 1.55,
+    "tierra": 1.85,
+    "arena": 2.1,
+    "hierba": 2.0,
+    "barro": 2.3,
+    "nieve": 1.9,
+    "hielo": 2.4,
+    "roca": 2.5
   },
+  "agarre_en_superficies": {
+    "asfalto": 1.0,
+    "asfalto_rugoso": 0.98,
+    "grava": 0.90,
+    "tierra": 0.88,
+    "arena": 0.70,
+    "hierba": 0.90,
+    "barro": 0.67,
+    "nieve": 0.70,
+    "hielo": 0.50,
+    "roca": 0.90
+  },
+  "penalizacion_fuera_pista": 0.3
+}
+  
   "manejo": {
     "respuesta_direccion": 32,
     "multiplicador_giro": 0.48
