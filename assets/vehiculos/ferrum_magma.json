@@ -5,6 +5,7 @@
   "descripcion": "Cabeza tractora de gran tamaño, potente y estable, preparada para trabajos de transporte pesado.",
   "categoria": "camion",
   "fabricante": "Ferrum",
+  "pais":"España",
   "precio": 0,
   "vehiculo_inicial": false,
   "requisitos_desbloqueo": {
@@ -28,7 +29,19 @@
       "hielo": 1.86,
       "roca": 2.05
     },
-    "penalizacion_fuera_pista": 0.3
+ "agarre_en_superficies": {
+    "asfalto": 1.0,
+    "asfalto_rugoso": 1.0,
+    "grava": 0.81,
+    "tierra": 1.0,
+    "arena": 0.87,
+    "hierba": 1.0,
+    "barro": 0.98,
+    "nieve": 0.91,
+    "hielo": 0.71,
+    "roca": 0.89
+  },
+    "penalizacion_fuera_pista": 0.10
   },
   "manejo": {
     "respuesta_direccion": 42,

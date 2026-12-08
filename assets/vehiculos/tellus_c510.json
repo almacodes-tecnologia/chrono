@@ -4,6 +4,7 @@
   "descripcion": "Cosechadora agrícola de gran capacidad, diseñada para trabajar sobre extensas superficies de cultivo.",
   "categoria": "agricola",
   "fabricante": "Tellus",
+  "pais": "Alemania",
   "precio": 0,
   "vehiculo_inicial": false,
   "requisitos_desbloqueo": {
@@ -27,6 +28,18 @@
       "hielo": 1.7,
       "roca": 1.70
     },
+ "agarre_en_superficies": {
+    "asfalto": 1.0,
+    "asfalto_rugoso": 1.0,
+    "grava": 0.94,
+    "tierra": 1.0,
+    "arena": 0.94,
+    "hierba": 1.0,
+    "barro": 0.96,
+    "nieve": 0.95,
+    "hielo": 0.66,
+    "roca": 0.95
+  },
     "penalizacion_fuera_pista": 0.10
   },
   "manejo": {

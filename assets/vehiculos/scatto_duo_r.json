@@ -1,9 +1,10 @@
 {
-  "id": "ironclad_750",
-  "nombre": "Ironclad 750 Sidecar",
+  "id": "scatto_duo_r",
+  "nombre": "Scatto Duo-R",
   "descripcion": "Motocicleta clásica de estilo touring equipada con un sidecar lateral. Robusta, estable y diseñada para viajes por carretera con un pasajero adicional.",
   "categoria": "motocicleta",
-  "fabricante": "Ironclad Motorworks",
+  "fabricante": "Scatto",
+   "pais": "Italia",
   "precio": 0,
   "vehiculo_inicial": false,
   "requisitos_desbloqueo": {
@@ -18,16 +19,28 @@
     "resistencia_superficies": {
       "asfalto": 1.0,
       "asfalto_rugoso": 1.08,
-      "grava": 1.35,
-      "tierra": 1.55,
-      "arena": 1.8,
+      "grava": 2.35,
+      "tierra": 1.75,
+      "arena": 1.98,
       "hierba": 1.65,
       "barro": 1.8,
       "nieve": 1.85,
       "hielo": 1.95,
       "roca": 1.9
     },
-    "penalizacion_fuera_pista": 0.62
+    "agarre_en_superficies": {
+    "asfalto": 1.0,
+    "asfalto_rugoso": 0.97,
+    "grava": 0.72,
+    "tierra": 0.83,
+    "arena": 0.61,
+    "hierba": 0.82,
+    "barro": 0.66,
+    "nieve": 0.69,
+    "hielo": 0.52,
+    "roca": 0.84
+  },
+    "penalizacion_fuera_pista": 0.77
   },
   "manejo": {
     "respuesta_direccion": 64,

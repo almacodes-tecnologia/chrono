@@ -5,6 +5,7 @@
   "descripcion": "Tractor agrícola robusto, con excelente tracción y capacidad para terrenos irregulares.",
   "categoria": "agricola",
   "fabricante": "Tellus",
+"pais":"Alemania",
   "precio": 0,
   "vehiculo_inicial": false,
   "requisitos_desbloqueo": {
@@ -28,7 +29,19 @@
       "hielo": 1.45,
       "roca": 1.10
     },
-    "penalizacion_fuera_pista": 0.10
+ "agarre_en_superficies": {
+    "asfalto": 1.0,
+    "asfalto_rugoso": 1.0,
+    "grava": 0.97,
+    "tierra": 1.0,
+    "arena": 0.95,
+    "hierba": 1.0,
+    "barro": 0.92,
+    "nieve": 0.91,
+    "hielo": 0.87,
+    "roca": 0.99
+  },
+    "penalizacion_fuera_pista": 0.04
   },
   "manejo": {
     "respuesta_direccion": 48,

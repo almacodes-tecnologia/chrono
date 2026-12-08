@@ -1,10 +1,11 @@
 
 {
-  "id": "test_van",
-  "nombre": "Cargo Van 350",
+  "id": "zefir_utility_90",
+  "nombre": "Zefir Utility 90",
   "descripcion": "Furgoneta comercial de gran capacidad con carrocería cerrada y techo elevado.",
   "categoria": "furgoneta",
-  "fabricante": "Nordic Commercial",
+  "fabricante": "Zefir",
+  "pais": "Portugal",
   "precio": 0,
   "vehiculo_inicial": false,
   "requisitos_desbloqueo": {
@@ -15,19 +16,31 @@
   "rendimiento": {
     "potencia_kw": 125,
     "peso_kg": 2400,
-    "aerodinamica": 42,
+    "aerodinamica": 28,
     "resistencia_superficies": {
       "asfalto": 1.0,
       "asfalto_rugoso": 1.05,
-      "grava": 1.1,
-      "tierra": 1.25,
-      "arena": 1.5,
-      "hierba": 1.4,
-      "barro": 1.6,
-      "nieve": 1.4,
-      "hielo": 1.8,
+      "grava": 2.13,
+      "tierra": 1.88,
+      "arena": 2.05,
+      "hierba": 1.75,
+      "barro": 1.79,
+      "nieve": 1.90,
+      "hielo": 1.85,
       "roca": 2.0
     },
+    "agarre_en_superficies": {
+    "asfalto": 1.0,
+    "asfalto_rugoso": 0.98,
+    "grava": 0.70,
+    "tierra": 0.80,
+    "arena": 0.70,
+    "hierba": 0.91,
+    "barro": 0.67,
+    "nieve": 0.70,
+    "hielo": 0.50,
+    "roca": 0.92
+  },
     "penalizacion_fuera_pista": 0.25
   },
   "manejo": {

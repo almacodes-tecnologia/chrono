@@ -5,6 +5,7 @@
   "descripcion": "Gran turismo de altas prestaciones, diseñado para combinar velocidad, estabilidad y confort en circuitos rápidos.",
   "categoria": "gran_turismo",
   "fabricante": "Soren",
+  "pais":"Dinamarca",
   "precio": 0,
   "vehiculo_inicial": false,
   "requisitos_desbloqueo": {
@@ -28,6 +29,18 @@
       "hielo": 1.78,
       "roca": 1.82
     },
+ "agarre_en_superficies": {
+    "asfalto": 1.0,
+    "asfalto_rugoso": 0.99,
+    "grava": 0.71,
+    "tierra": 0.82,
+    "arena": 0.61,
+    "hierba": 0.86,
+    "barro": 0.65,
+    "nieve": 0.61,
+    "hielo": 0.57,
+    "roca": 0.87
+  },
     "penalizacion_fuera_pista": 0.48
   },
   "manejo": {

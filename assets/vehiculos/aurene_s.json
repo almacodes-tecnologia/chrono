@@ -5,7 +5,7 @@
   "descripcion": "Compacto ligero y equilibrado, pensado para aprender los fundamentos de Chrono.",
   "categoria": "compacto",
   "fabricante": "Aurene",
-  "pais": "España",
+  "pais":"Francia",
   "precio": 0,
   "vehiculo_inicial": true,
   "requisitos_desbloqueo": {
@@ -29,17 +29,17 @@
       "hielo": 1.52,
       "roca": 1.55
     },
-	  "agarre_en_superficies": {
+ "agarre_en_superficies": {
     "asfalto": 1.0,
     "asfalto_rugoso": 0.98,
-    "grava": 0.90,
-    "tierra": 0.88,
-    "arena": 0.70,
-    "hierba": 0.90,
-    "barro": 0.67,
-    "nieve": 0.70,
-    "hielo": 0.50,
-    "roca": 0.90
+    "grava": 0.71,
+    "tierra": 0.87,
+    "arena": 0.61,
+    "hierba": 0.94,
+    "barro": 0.73,
+    "nieve": 0.82,
+    "hielo": 0.57,
+    "roca": 0.82
   },
     "penalizacion_fuera_pista": 0.34
   },

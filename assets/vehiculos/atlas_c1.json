@@ -5,6 +5,7 @@
   "descripcion": "Turismo policial rápido y equilibrado, preparado para patrullaje y persecuciones.",
   "categoria": "emergencia",
   "fabricante": "Atlas",
+  "pais": "Reino Unido",
   "precio": 0,
   "vehiculo_inicial": false,
   "requisitos_desbloqueo": {
@@ -28,6 +29,18 @@
       "hielo": 1.95,
       "roca": 1.7
     },
+ "agarre_en_superficies": {
+    "asfalto": 1.0,
+    "asfalto_rugoso": 0.99,
+    "grava": 0.71,
+    "tierra": 0.90,
+    "arena": 0.61,
+    "hierba": 0.94,
+    "barro": 0.62,
+    "nieve": 0.59,
+    "hielo": 0.55,
+    "roca": 0.85
+  },
     "penalizacion_fuera_pista": 0.22
   },
   "manejo": {

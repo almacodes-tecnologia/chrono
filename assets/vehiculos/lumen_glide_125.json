@@ -1,10 +1,11 @@
 
 {
-  "id": "city_glide_300",
-  "nombre": "City Glide 300",
+  "id": "lumen_glide_125",
+  "nombre": "Lumen Glide 125",
   "descripcion": "Scooter urbano de media cilindrada, compacto y manejable, pensado para desplazamientos rápidos por ciudad.",
   "categoria": "motocicleta",
-  "fabricante": "City Glide Mobility",
+  "fabricante": "Lumen",
+  "pais": "Estados Unidos",
   "precio": 0,
   "vehiculo_inicial": false,
   "requisitos_desbloqueo": {
@@ -13,21 +14,33 @@
     "campeonato_id": null
   },
   "rendimiento": {
-    "potencia_kw": 19,
-    "peso_kg": 178,
+    "potencia_kw": 14,
+    "peso_kg": 115,
     "aerodinamica": 48,
     "resistencia_superficies": {
       "asfalto": 1.0,
-      "asfalto_rugoso": 1.15,
-      "grava": 1.65,
+      "asfalto_rugoso": 1.25,
+      "grava": 2.05,
       "tierra": 1.85,
-      "arena": 2.0,
+      "arena": 2.21,
       "hierba": 1.9,
       "barro": 2.0,
       "nieve": 2.0,
       "hielo": 2.0,
       "roca": 2.0
     },
+          "agarre_en_superficies": {
+    "asfalto": 1.0,
+    "asfalto_rugoso": 0.94,
+    "grava": 0.82,
+    "tierra": 0.88,
+    "arena": 0.70,
+    "hierba": 0.82,
+    "barro": 0.62,
+    "nieve": 0.68,
+    "hielo": 0.50,
+    "roca": 0.901
+  },
     "penalizacion_fuera_pista": 0.75
   },
   "manejo": {

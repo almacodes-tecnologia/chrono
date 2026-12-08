@@ -1,10 +1,11 @@
 
 {
-  "id": "vortex_750",
-  "nombre": "Vortex 750",
+  "id": "scatto_velo_750",
+  "nombre": "Scatto Velo 750",
   "descripcion": "Motocicleta naked de media-alta cilindrada, ágil y equilibrada, con motor y bastidor a la vista.",
   "categoria": "motocicleta",
-  "fabricante": "Vortex Motorworks",
+  "fabricante": "Scatto",
+  "pais": "Italia",
   "precio": 0,
   "vehiculo_inicial": false,
   "requisitos_desbloqueo": {
@@ -15,20 +16,32 @@
   "rendimiento": {
     "potencia_kw": 78,
     "peso_kg": 195,
-    "aerodinamica": 62,
+    "aerodinamica": 60,
     "resistencia_superficies": {
       "asfalto": 1.0,
       "asfalto_rugoso": 1.15,
-      "grava": 1.5,
-      "tierra": 1.65,
+      "grava": 1.68,
+      "tierra": 1.35,
       "arena": 1.85,
-      "hierba": 1.75,
+      "hierba": 1.45,
       "barro": 1.9,
       "nieve": 1.9,
-      "hielo": 2.0,
+      "hielo": 1.76,
       "roca": 2.0
     },
-    "penalizacion_fuera_pista": 0.65
+     "agarre_en_superficies": {
+    "asfalto": 1.0,
+    "asfalto_rugoso": 0.90,
+    "grava": 0.60,
+    "tierra": 0.78,
+    "arena": 0.60,
+    "hierba": 0.91,
+    "barro": 0.57,
+    "nieve": 0.60,
+    "hielo": 0.42,
+    "roca": 0.81
+  },
+    "penalizacion_fuera_pista": 0.61
   },
   "manejo": {
     "respuesta_direccion": 91,

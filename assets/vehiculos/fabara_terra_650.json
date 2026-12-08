@@ -1,10 +1,11 @@
 
 {
-  "id": "terra_x_650",
-  "nombre": "Terra X 650",
+  "id": fabara_terra_650",
+  "nombre": "Fabara Terra 650",
   "descripcion": "Motocicleta trail versátil, preparada para combinar carreteras asfaltadas y terrenos irregulares.",
   "categoria": "motocicleta",
-  "fabricante": "Terra Dynamics",
+  "fabricante": "Fabara",
+   "pais": "italia",
   "precio": 0,
   "vehiculo_inicial": false,
   "requisitos_desbloqueo": {
@@ -19,16 +20,28 @@
     "resistencia_superficies": {
       "asfalto": 1.0,
       "asfalto_rugoso": 1.08,
-      "grava": 1.12,
+      "grava": 1.32,
       "tierra": 1.1,
-      "arena": 1.35,
-      "hierba": 1.25,
+      "arena": 1.36,
+      "hierba": 1.21,
       "barro": 1.35,
       "nieve": 1.55,
-      "hielo": 1.85,
-      "roca": 1.35
+      "hielo": 1.75,
+      "roca": 1.26
     },
-    "penalizacion_fuera_pista": 0.32
+    "agarre_en_superficies": {
+    "asfalto": 1.0,
+    "asfalto_rugoso": 0.99,
+    "grava": 0.92,
+    "tierra": 0.94,
+    "arena": 0.80,
+    "hierba": 0.95,
+    "barro": 0.75,
+    "nieve": 0.76,
+    "hielo": 0.67,
+    "roca": 0.93
+  },
+    "penalizacion_fuera_pista": 0.25
   },
   "manejo": {
     "respuesta_direccion": 83,

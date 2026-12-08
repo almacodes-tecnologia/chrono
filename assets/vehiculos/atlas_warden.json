@@ -4,6 +4,7 @@
   "descripcion": "Camión pesado de extinción con depósito de agua y equipo de intervención contra incendios.",
   "categoria": "emergencia",
   "fabricante": "Atlas",
+"pais": "Reino Unido",
   "precio": 0,
   "vehiculo_inicial": false,
   "requisitos_desbloqueo": {
@@ -27,6 +28,18 @@
       "hielo": 2.2,
       "roca": 1.9
     },
+ "agarre_en_superficies": {
+    "asfalto": 1.0,
+    "asfalto_rugoso": 1.0,
+    "grava": 0.79,
+    "tierra": 0.99,
+    "arena": 0.78,
+    "hierba": 0.98,
+    "barro": 0.87,
+    "nieve": 0.85,
+    "hielo": 0.69,
+    "roca": 0.89
+  },
     "penalizacion_fuera_pista": 0.2
   },
   "manejo": {

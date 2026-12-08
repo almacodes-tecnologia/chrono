@@ -1,9 +1,10 @@
 {
-  "id": "terra_quad",
-  "nombre": "Terra Quad",
+  "id": "duna_q660",
+  "nombre": "Duna Q660",
   "descripcion": "Quad todoterreno de gran estabilidad, preparado para recorrer caminos de tierra, grava y terrenos irregulares.",
   "categoria": "quad",
-  "fabricante": "Terra Motors",
+  "fabricante": "Duna",
+  "pais": "Portugal",
   "precio": 0,
   "vehiculo_inicial": false,
   "requisitos_desbloqueo": {
@@ -14,20 +15,32 @@
   "rendimiento": {
     "potencia_kw": 48,
     "peso_kg": 320,
-    "aerodinamica": 25,
+    "aerodinamica": 15,
     "resistencia_superficies": {
-      "asfalto": 1.25,
-      "asfalto_rugoso": 0.95,
-      "grava": 0.82,
-      "tierra": 0.78,
-      "arena": 0.85,
-      "hierba": 0.9,
-      "barro": 0.88,
-      "nieve": 1.1,
-      "hielo": 1.45,
-      "roca": 0.95
+      "asfalto": 1.0,
+      "asfalto_rugoso": 1.0,
+      "grava": 1.25,
+      "tierra": 1.02,
+      "arena": 1.30,
+      "hierba": 1.05,
+      "barro": 1.20,
+      "nieve": 1.14,
+      "hielo": 1.33,
+      "roca": 1.06
     },
-    "penalizacion_fuera_pista": 0.12
+    "agarre_en_superficies": {
+    "asfalto": 1.0,
+    "asfalto_rugoso": 1.0,
+    "grava": 0.95,
+    "tierra": 0.97,
+    "arena": 0.80,
+    "hierba": 0.96,
+    "barro": 0.89,
+    "nieve": 0.89,
+    "hielo": 0.80,
+    "roca": 1.0
+  },
+    "penalizacion_fuera_pista": 0.05
   },
   "manejo": {
     "respuesta_direccion": 75,

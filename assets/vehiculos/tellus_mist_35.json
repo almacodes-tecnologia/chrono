@@ -4,6 +4,7 @@
   "descripcion": "Pulverizador autopropulsado de gran autonomía, equipado con depósito central y brazos extensibles para el tratamiento de cultivos.",
   "categoria": "agricola",
   "fabricante": "Tellus",
+  "pais": "Alemania",
   "precio": 0,
   "vehiculo_inicial": false,
   "requisitos_desbloqueo": {
@@ -27,6 +28,18 @@
       "hielo": 1.90,
       "roca": 1.38
     },
+ "agarre_en_superficies": {
+    "asfalto": 1.0,
+    "asfalto_rugoso": 1.0,
+    "grava": 0.60,
+    "tierra": 1.0,
+    "arena": 0.60,
+    "hierba": 1.0,
+    "barro": 0.85,
+    "nieve": 0.81,
+    "hielo": 0.71,
+    "roca": 0.61
+  },
     "penalizacion_fuera_pista": 0.12
   },
   "manejo": {

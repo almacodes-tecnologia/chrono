@@ -1,10 +1,11 @@
 
 {
-  "id": "test_service",
-  "nombre": "Municipal Works",
+  "id": "lumen_civic_m1",
+  "nombre": "Lumen Civic M-1",
   "descripcion": "Furgoneta de mantenimiento municipal equipada para intervenciones y trabajos de servicio.",
   "categoria": "servicio",
-  "fabricante": "Municipal Fleet",
+  "fabricante": "Lumen",
+  "pais": "Estados Unidos",
   "precio": 0,
   "vehiculo_inicial": false,
   "requisitos_desbloqueo": {
@@ -15,20 +16,32 @@
   "rendimiento": {
     "potencia_kw": 105,
     "peso_kg": 2250,
-    "aerodinamica": 45,
+    "aerodinamica": 35,
     "resistencia_superficies": {
       "asfalto": 1.0,
-      "asfalto_rugoso": 1.05,
-      "grava": 1.1,
-      "tierra": 1.2,
-      "arena": 1.45,
+      "asfalto_rugoso": 1.15,
+      "grava": 2.05,
+      "tierra": 1.67,
+      "arena": 2.5,
       "hierba": 1.35,
-      "barro": 1.5,
-      "nieve": 1.4,
+      "barro": 1.9,
+      "nieve": 1.9,
       "hielo": 1.7,
-      "roca": 1.9
+      "roca": 1.64
     },
-    "penalizacion_fuera_pista": 0.25
+    "agarre_en_superficies": {
+    "asfalto": 1.0,
+    "asfalto_rugoso": 0.95,
+    "grava": 0.71,
+    "tierra": 0.78,
+    "arena": 0.70,
+    "hierba": 0.91,
+    "barro": 0.69,
+    "nieve": 0.69,
+    "hielo": 0.54,
+    "roca": 0.88
+  },
+    "penalizacion_fuera_pista": 0.35
   },
   "manejo": {
     "respuesta_direccion": 55,

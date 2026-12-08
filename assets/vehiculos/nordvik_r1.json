@@ -5,6 +5,7 @@
   "descripcion": "Máquina de rally preparada para superficies difíciles, saltos y curvas cerradas.",
   "categoria": "rally",
   "fabricante": "Nordvik",
+  "pais":"Noruega",
   "precio": 0,
   "vehiculo_inicial": false,
   "requisitos_desbloqueo": {
@@ -28,6 +29,18 @@
       "hielo": 1.18,
       "roca": 1.12
     },
+ "agarre_en_superficies": {
+    "asfalto": 1.0,
+    "asfalto_rugoso": 1.0,
+    "grava": 0.85,
+    "tierra": 1.0,
+    "arena": 0.82,
+    "hierba": 0.98,
+    "barro": 0.84,
+    "nieve": 0.83,
+    "hielo": 0.67,
+    "roca": 0.89
+  },
     "penalizacion_fuera_pista": 0.24
   },
   "manejo": {

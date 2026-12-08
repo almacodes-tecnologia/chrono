@@ -4,6 +4,7 @@
   "descripcion": "Ambulancia de intervención sanitaria con carrocería amplia y buena capacidad de respuesta.",
   "categoria": "emergencia",
   "fabricante": "Atlas",
+  "pais": "Reino Unido",
   "precio": 0,
   "vehiculo_inicial": false,
   "requisitos_desbloqueo": {
@@ -27,6 +28,18 @@
       "hielo": 2.67,
       "roca": 1.96
     },
+ "agarre_en_superficies": {
+    "asfalto": 1.0,
+    "asfalto_rugoso": 0.99,
+    "grava": 0.75,
+    "tierra": 0.95,
+    "arena": 0.69,
+    "hierba": 0.98,
+    "barro": 0.70,
+    "nieve": 0.68,
+    "hielo": 0.56,
+    "roca": 0.84
+  },
     "penalizacion_fuera_pista": 0.24
   },
   "manejo": {

@@ -1,9 +1,10 @@
 {
-  "id": "titan_roadtrain",
-  "nombre": "Titan Roadtrain",
+  "id": "vektor_titan_680",
+  "nombre": "Vektor Titan-680",
   "descripcion": "Tren de carretera de gran capacidad formado por una cabeza tractora y varios remolques articulados, diseñado para transportar cargas pesadas a largas distancias.",
   "categoria": "tren_carretera",
-  "fabricante": "Titan Heavy Industries",
+  "fabricante": "Vektor",
+  "pais": "Alemania",
   "precio": 0,
   "vehiculo_inicial": false,
   "requisitos_desbloqueo": {
@@ -13,20 +14,32 @@
   },
   "rendimiento": {
     "potencia_kw": 520,
-    "peso_kg": 32000,
+    "peso_kg": 25000,
     "aerodinamica": 72,
     "resistencia_superficies": {
-      "asfalto": 0.88,
-      "asfalto_rugoso": 1.05,
-      "grava": 1.55,
-      "tierra": 1.85,
-      "arena": 2.1,
-      "hierba": 2.0,
-      "barro": 2.3,
-      "nieve": 1.9,
-      "hielo": 2.4,
-      "roca": 2.5
+      "asfalto": 1.0,
+      "asfalto_rugoso": 1.0,
+      "grava": 2.65,
+      "tierra": 1.02,
+      "arena": 3.1,
+      "hierba": 2.4,
+      "barro": 3.1,
+      "nieve": 3.05,
+      "hielo": 3.8,
+      "roca": 3.7
     },
+ "agarre_en_superficies": {
+    "asfalto": 1.0,
+    "asfalto_rugoso": 1.0,
+    "grava": 0.62,
+    "tierra": 0.88,
+    "arena": 0.62,
+    "hierba": 0.81,
+    "barro": 0.70,
+    "nieve": 0.71,
+    "hielo": 0.49,
+    "roca": 0.51
+  },
     "penalizacion_fuera_pista": 0.3
   },
   "manejo": {
@@ -34,7 +47,7 @@
     "multiplicador_giro": 0.48
   },
   "dimensiones": {
-    "longitud_m": 25.0,
+    "longitud_m": 20.0,
     "anchura_m": 2.6,
     "altura_m": 4.2,
     "escala_visual": 0.85

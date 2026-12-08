@@ -5,6 +5,7 @@
   "descripcion": "Monoplaza de competición con aerodinámica extrema y una aceleración sobresaliente sobre asfalto.",
   "categoria": "formula",
   "fabricante": "Zefiro",
+  "pais":"Italia",
   "precio": 0,
   "vehiculo_inicial": false,
   "requisitos_desbloqueo": {
@@ -28,7 +29,19 @@
       "hielo": 1.9,
       "roca": 4.7
     },
-    "penalizacion_fuera_pista": 1.75
+ "agarre_en_superficies": {
+    "asfalto": 1.0,
+    "asfalto_rugoso": 0.91,
+    "grava": 0.57,
+    "tierra": 0.67,
+    "arena": 0.59,
+    "hierba": 0.71,
+    "barro": 0.51,
+    "nieve": 0.51,
+    "hielo": 0.41,
+    "roca": 0.79
+  },
+    "penalizacion_fuera_pista": 2.15
   },
   "manejo": {
     "respuesta_direccion": 96,

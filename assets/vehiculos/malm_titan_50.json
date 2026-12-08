@@ -4,6 +4,7 @@
   "descripcion": "Bulldozer pesado con cadenas reforzadas y hoja frontal de gran capacidad para nivelación y desplazamiento de terrenos.",
   "categoria": "construccion",
   "fabricante": "Malm",
+  "así": "Suecia",
   "precio": 0,
   "vehiculo_inicial": false,
   "requisitos_desbloqueo": {
@@ -27,6 +28,18 @@
       "hielo": 2.5,
       "roca": 1.9
     },
+ "agarre_en_superficies": {
+    "asfalto": 1.0,
+    "asfalto_rugoso": 0.99,
+    "grava": 0.80,
+    "tierra": 0.99,
+    "arena": 0.89,
+    "hierba": 0.99,
+    "barro": 0.79,
+    "nieve": 0.79,
+    "hielo": 0.52,
+    "roca": 0.89
+  },
     "penalizacion_fuera_pista": 0.05
   },
   "manejo": {

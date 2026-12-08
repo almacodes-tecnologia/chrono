@@ -1,10 +1,11 @@
 
 {
-  "id": "test_pickup",
-  "nombre": "Titan Ranger",
+  "id": "solaris_ranger_x1",
+  "nombre": "Solaris Ranger X-1",
   "descripcion": "Pickup todoterreno de doble cabina con caja de carga abierta.",
   "categoria": "pickup",
-  "fabricante": "Titan Motors",
+  "fabricante": "Solaris",
+   "pais": "Polonia",
   "precio": 0,
   "vehiculo_inicial": false,
   "requisitos_desbloqueo": {
@@ -15,20 +16,32 @@
   "rendimiento": {
     "potencia_kw": 150,
     "peso_kg": 2150,
-    "aerodinamica": 55,
+    "aerodinamica": 15,
     "resistencia_superficies": {
       "asfalto": 1.0,
-      "asfalto_rugoso": 1.05,
-      "grava": 0.85,
-      "tierra": 0.82,
-      "arena": 0.95,
-      "hierba": 0.9,
-      "barro": 0.85,
-      "nieve": 1.0,
-      "hielo": 1.3,
+      "asfalto_rugoso": 1.02,
+      "grava": 1.40,
+      "tierra": 1.05,
+      "arena": 1.44,
+      "hierba": 1.07,
+      "barro": 1.25,
+      "nieve": 1.33,
+      "hielo": 1.39,
       "roca": 1.1
     },
-    "penalizacion_fuera_pista": 0.15
+    "agarre_en_superficies": {
+    "asfalto": 1.0,
+    "asfalto_rugoso": 1.0,
+    "grava": 0.90,
+    "tierra": 0.97,
+    "arena": 0.79,
+    "hierba": 0.95,
+    "barro": 0.78,
+    "nieve": 0.80,
+    "hielo": 0.75,
+    "roca": 0.96
+  },
+    "penalizacion_fuera_pista": 0.11
   },
   "manejo": {
     "respuesta_direccion": 65,

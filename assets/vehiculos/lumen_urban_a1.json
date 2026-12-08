@@ -1,9 +1,10 @@
 {
-  "id": "trident_3",
-  "nombre": "Trident 3",
+  "id": "lumen_urban_a1",
+  "nombre": "Lumen Urban A-1",
   "descripcion": "Vehículo de tres ruedas con una rueda delantera directriz y dos ruedas traseras motrices, diseñado para ofrecer una conducción ágil y diferente.",
   "categoria": "trike",
-  "fabricante": "Trident Motorworks",
+  "fabricante": "Lumen ",
+  "pais": "Estados Unidos",
   "precio": 0,
   "vehiculo_inicial": false,
   "requisitos_desbloqueo": {
@@ -12,21 +13,33 @@
     "campeonato_id": null
   },
   "rendimiento": {
-    "potencia_kw": 85,
-    "peso_kg": 410,
+    "potencia_kw": 42,
+    "peso_kg": 390,
     "aerodinamica": 38,
     "resistencia_superficies": {
-      "asfalto": 0.9,
-      "asfalto_rugoso": 1.05,
-      "grava": 1.35,
-      "tierra": 1.5,
-      "arena": 1.7,
-      "hierba": 1.5,
-      "barro": 1.8,
-      "nieve": 2.0,
-      "hielo": 2.2,
+      "asfalto": 1.0,
+      "asfalto_rugoso": 1.55,
+      "grava": 3.45,
+      "tierra": 2.36,
+      "arena": 3.76,
+      "hierba": 2.40,
+      "barro": 3.70,
+      "nieve": 4.0,
+      "hielo": 2.9,
       "roca": 1.9
     },
+  "agarre_en_superficies": {
+    "asfalto": 1.0,
+    "asfalto_rugoso": 0.94,
+    "grava": 0.74,
+    "tierra": 0.87,
+    "arena": 0.68,
+    "hierba": 0.90,
+    "barro": 0.65,
+    "nieve": 0.60,
+    "hielo": 0.50,
+    "roca": 0.92
+  },
     "penalizacion_fuera_pista": 0.24
   },
   "manejo": {

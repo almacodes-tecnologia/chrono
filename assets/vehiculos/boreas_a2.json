@@ -1,10 +1,11 @@
 
 {
-  "id": "cargo_articulated",
+  "id": "boreas_a2",
   "nombre": "Cargo Articulated",
   "descripcion": "Camión articulado de transporte de larga distancia, preparado para grandes cargas.",
   "categoria": "camion",
-  "fabricante": "Titan Industrial",
+  "fabricante": "Boreas",
+  "pais": "República Checa",
   "precio": 0,
   "vehiculo_inicial": false,
   "requisitos_desbloqueo": {
@@ -13,21 +14,33 @@
     "campeonato_id": null
   },
   "rendimiento": {
-    "potencia_kw": 490,
+    "potencia_kw": 350,
     "peso_kg": 29000,
-    "aerodinamica": 20,
+    "aerodinamica": 18,
     "resistencia_superficies": {
       "asfalto": 1.0,
-      "asfalto_rugoso": 1.1,
-      "grava": 1.7,
-      "tierra": 1.35,
-      "arena": 1.9,
-      "hierba": 1.45,
-      "barro": 1.7,
-      "nieve": 1.95,
+      "asfalto_rugoso": 1.24,
+      "grava": 4.1,
+      "tierra": 1.56,
+      "arena": 3.8,
+      "hierba": 1.89,
+      "barro": 2.14,
+      "nieve": 2.34,
       "hielo": 1.75,
-      "roca": 1.7
+      "roca": 2.0
     },
+  "agarre_en_superficies": {
+    "asfalto": 1.0,
+    "asfalto_rugoso": 0.99,
+    "grava": 0.71,
+    "tierra": 0.88,
+    "arena": 0.61,
+    "hierba": 0.94,
+    "barro": 0.59,
+    "nieve": 0.59,
+    "hielo": 0.50,
+    "roca": 0.81
+  },
     "penalizacion_fuera_pista": 0.50
   },
   "manejo": {

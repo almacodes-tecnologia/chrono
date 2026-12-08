@@ -4,6 +4,7 @@
   "descripcion": "Vehículo utilitario todoterreno con tracción integral, habitáculo protegido y suspensión preparada para terrenos exigentes.",
   "categoria": "side_by_side",
   "fabricante": "Tetsu",
+  "así": "Japón",
   "precio": 0,
   "vehiculo_inicial": false,
   "requisitos_desbloqueo": {
@@ -27,6 +28,18 @@
       "hielo": 1.5,
       "roca": 1.20
     },
+ "agarre_en_superficies": {
+    "asfalto": 1.0,
+    "asfalto_rugoso": 1.0,
+    "grava": 0.98,
+    "tierra": 1.0,
+    "arena": 0.97,
+    "hierba": 1.0,
+    "barro": 0.96,
+    "nieve": 0.96,
+    "hielo": 0.80,
+    "roca": 0.96
+  },
     "penalizacion_fuera_pista": 0.10
   },
   "manejo": {

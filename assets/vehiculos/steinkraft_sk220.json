@@ -4,6 +4,7 @@
   "descripcion": "Excavadora hidráulica de cadenas, diseñada para movimientos de tierra y trabajos de excavación de gran precisión.",
   "categoria": "construccion",
   "fabricante": "SteinKraft",
+  "pais":"Alemania",
   "precio": 0,
   "vehiculo_inicial": false,
   "requisitos_desbloqueo": {
@@ -27,6 +28,18 @@
       "hielo": 1.9,
       "roca": 1.7
     },
+ "agarre_en_superficies": {
+    "asfalto": 1.0,
+    "asfalto_rugoso": 1.0,
+    "grava": 0.99,
+    "tierra": 1.0,
+    "arena": 0.98,
+    "hierba": 1.0,
+    "barro": 0.98,
+    "nieve": 0.98,
+    "hielo": 0.90,
+    "roca": 1.0
+  },
     "penalizacion_fuera_pista": 0.08
   },
   "manejo": {

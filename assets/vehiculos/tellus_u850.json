@@ -4,6 +4,7 @@
   "descripcion": "Buggy ligero de competición con chasis tubular, suspensión de largo recorrido y tracción optimizada para terrenos difíciles.",
   "categoria": "buggy",
   "fabricante": "Tellus",
+  "pais": "Alemania",
   "precio": 0,
   "vehiculo_inicial": false,
   "requisitos_desbloqueo": {
@@ -27,6 +28,18 @@
       "hielo": 1.5,
       "roca": 1.05
     },
+ "agarre_en_superficies": {
+    "asfalto": 1.0,
+    "asfalto_rugoso": 1.0,
+    "grava": 0.91,
+    "tierra": 1.0,
+    "arena": 0.90,
+    "hierba": 0.99,
+    "barro": 0.90,
+    "nieve": 0.90,
+    "hielo": 0.61,
+    "roca": 1.0
+  },
     "penalizacion_fuera_pista": 0.09
   },
   "manejo": {

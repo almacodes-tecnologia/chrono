@@ -1,10 +1,11 @@
 
 {
-  "id": "metro_bus",
-  "nombre": "Metro Bus",
+  "id": "omni_citi_20",
+  "nombre": "Omni Citi 20",
   "descripcion": "Autobús urbano de gran capacidad, diseñado para el transporte de pasajeros en ciudad.",
   "categoria": "autobus",
-  "fabricante": "Chrono Mobility",
+  "fabricante": "Omni",
+  "pais": "Estados Unidos",
   "precio": 0,
   "vehiculo_inicial": false,
   "requisitos_desbloqueo": {
@@ -15,19 +16,31 @@
   "rendimiento": {
     "potencia_kw": 240,
     "peso_kg": 11500,
-    "aerodinamica": 50,
+    "aerodinamica": 20,
     "resistencia_superficies": {
       "asfalto": 1.0,
-      "asfalto_rugoso": 1.05,
-      "grava": 1.2,
-      "tierra": 1.35,
-      "arena": 1.55,
-      "hierba": 1.45,
-      "barro": 1.5,
-      "nieve": 1.4,
-      "hielo": 1.7,
-      "roca": 1.65
+      "asfalto_rugoso": 1.15,
+      "grava": 2.1,
+      "tierra": 1.78,
+      "arena": 3.18,
+      "hierba": 1.95,
+      "barro": 3.03,
+      "nieve": 2.96,
+      "hielo": 3.0,
+      "roca": 2.45
     },
+  "agarre_en_superficies": {
+    "asfalto": 1.0,
+    "asfalto_rugoso": 0.90,
+    "grava": 0.70,
+    "tierra": 0.84,
+    "arena": 0.64,
+    "hierba": 0.86,
+    "barro": 0.64,
+    "nieve": 0.60,
+    "hielo": 0.51,
+    "roca": 0.85
+  },
     "penalizacion_fuera_pista": 0.35
   },
   "manejo": {

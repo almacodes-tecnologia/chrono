@@ -4,6 +4,7 @@
   "descripcion": "Moto de nieve de altas prestaciones con oruga trasera y esquís delanteros, diseñada para desplazarse sobre nieve y superficies heladas.",
   "categoria": "snowmobile",
   "fabricante": "Tetsu",
+  "pais": "Japón",
   "precio": 0,
   "vehiculo_inicial": false,
   "requisitos_desbloqueo": {
@@ -27,6 +28,18 @@
       "hielo": 1.1,
       "roca": 2.5
     },
+ "agarre_en_superficies": {
+    "asfalto": 0.80,
+    "asfalto_rugoso": 0.80,
+    "grava": 0.98,
+    "tierra": 0.88,
+    "arena": 0.98,
+    "hierba": 0.91,
+    "barro": 0.91,
+    "nieve": 1.0,
+    "hielo": 1.0,
+    "roca": 0.50
+  },
     "penalizacion_fuera_pista": 0.01
   },
   "manejo": {

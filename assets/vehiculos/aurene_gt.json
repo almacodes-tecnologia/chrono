@@ -5,6 +5,7 @@
   "descripcion": "Deportivo de altas prestaciones con gran potencia y excelente comportamiento sobre asfalto. Su menor versatilidad lo hace menos adecuado para terrenos irregulares.",
   "categoria": "deportivo",
   "fabricante": "Aurene",
+  "pais":"Francia",
   "precio": 0,
   "vehiculo_inicial": false,
   "requisitos_desbloqueo": {
@@ -28,6 +29,18 @@
       "hielo": 1.78,
       "roca": 1.85
     },
+ "agarre_en_superficies": {
+    "asfalto": 1.0,
+    "asfalto_rugoso": 0.95,
+    "grava": 0.73,
+    "tierra": 0.84,
+    "arena": 0.62,
+    "hierba": 0.91,
+    "barro": 0.65,
+    "nieve": 0.64,
+    "hielo": 0.55,
+    "roca": 0.78
+  },
     "penalizacion_fuera_pista": 0.48
   },
   "manejo": {

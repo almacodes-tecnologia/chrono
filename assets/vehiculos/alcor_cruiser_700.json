@@ -1,10 +1,11 @@
 
 {
-  "id": "test_camper",
-  "nombre": "Horizon Adventure",
+  "id": "alcor_cruiser_700",
+  "nombre": "Alcor Cruiser 700",
   "descripcion": "Autocaravana compacta preparada para viajes largos y rutas por carretera.",
   "categoria": "camper",
-  "fabricante": "Horizon Vehicles",
+  "fabricante": "Alcor",
+  "pais": "España",
   "precio": 0,
   "vehiculo_inicial": false,
   "requisitos_desbloqueo": {
@@ -15,20 +16,32 @@
   "rendimiento": {
     "potencia_kw": 110,
     "peso_kg": 3400,
-    "aerodinamica": 38,
+    "aerodinamica": 18,
     "resistencia_superficies": {
       "asfalto": 1.0,
-      "asfalto_rugoso": 1.1,
-      "grava": 1.3,
-      "tierra": 1.5,
-      "arena": 1.8,
-      "hierba": 1.6,
-      "barro": 1.9,
-      "nieve": 1.7,
+      "asfalto_rugoso": 1.20,
+      "grava": 2.8,
+      "tierra": 1.9,
+      "arena": 2.85,
+      "hierba": 1.75,
+      "barro": 2.1,
+      "nieve": 2.1,
       "hielo": 2.0,
-      "roca": 2.2
+      "roca": 2.0
     },
-    "penalizacion_fuera_pista": 0.3
+    "agarre_en_superficies": {
+    "asfalto": 1.0,
+    "asfalto_rugoso": 0.95,
+    "grava": 0.71,
+    "tierra": 0.83,
+    "arena": 0.68,
+    "hierba": 0.88,
+    "barro": 0.65,
+    "nieve": 0.60,
+    "hielo": 0.50,
+    "roca": 0.95
+  },
+    "penalizacion_fuera_pista": 0.35
   },
   "manejo": {
     "respuesta_direccion": 42,

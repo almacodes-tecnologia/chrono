@@ -1,10 +1,11 @@
 
 {
-  "id": "mountain_x",
-  "nombre": "Mountain X",
-  "descripcion": "Bicicleta de montaña con suspensión completa, diseñada para senderos y terrenos accidentados.",
+  "id": "lumen_ebike_26",
+  "nombre": "Lumen E-Bike 26",
+  "descripcion": "Bicicleta eléctrica de montaña con suspensión completa, diseñada para senderos y terrenos accidentados.",
   "categoria": "bicicleta",
-  "fabricante": "Terra Cycles",
+  "fabricante": "Lumen",
+  "pais": "Estados Unidos",
   "precio": 0,
   "vehiculo_inicial": false,
   "requisitos_desbloqueo": {
@@ -15,20 +16,32 @@
   "rendimiento": {
     "potencia_kw": 2,
     "peso_kg": 14,
-    "aerodinamica": 35,
+    "aerodinamica": 45,
     "resistencia_superficies": {
-      "asfalto": 1.25,
-      "asfalto_rugoso": 0.95,
-      "grava": 0.82,
-      "tierra": 0.78,
-      "arena": 1.2,
-      "hierba": 0.88,
-      "barro": 0.92,
-      "nieve": 1.35,
+      "asfalto": 1.0,
+      "asfalto_rugoso": 1.05,
+      "grava": 4.1,
+      "tierra": 1.28,
+      "arena": 3.9,
+      "hierba": 1.88,
+      "barro": 1.92,
+      "nieve": 5.3,
       "hielo": 1.7,
-      "roca": 0.85
+      "roca": 1.05
     },
-    "penalizacion_fuera_pista": 0.18
+    "agarre_en_superficies": {
+    "asfalto": 1.0,
+    "asfalto_rugoso": 1.0,
+    "grava": 0.60,
+    "tierra": 0.96,
+    "arena": 0.60,
+    "hierba": 0.96,
+    "barro": 0.64,
+    "nieve": 0.60,
+    "hielo": 0.50,
+    "roca": 0.91
+  },
+    "penalizacion_fuera_pista": 0.05
   },
   "manejo": {
     "respuesta_direccion": 94,

@@ -1,10 +1,11 @@
 
 {
-  "id": "grand_voyager_1200",
-  "nombre": "Grand Voyager 1200",
+  "id": "scatto_corsa_1200",
+  "nombre": "Scatto Corsa 1200",
   "descripcion": "Motocicleta touring de gran cilindrada, diseñada para recorrer largas distancias con estabilidad y comodidad.",
   "categoria": "motocicleta",
-  "fabricante": "Grand Voyager Motors",
+  "fabricante": "Scatto",
+   "pais": "Italia",
   "precio": 0,
   "vehiculo_inicial": false,
   "requisitos_desbloqueo": {
@@ -15,19 +16,31 @@
   "rendimiento": {
     "potencia_kw": 92,
     "peso_kg": 315,
-    "aerodinamica": 88,
+    "aerodinamica": 78,
     "resistencia_superficies": {
       "asfalto": 1.0,
       "asfalto_rugoso": 1.2,
-      "grava": 1.65,
+      "grava": 2.27,
       "tierra": 1.85,
-      "arena": 2.0,
+      "arena": 2.3,
       "hierba": 1.9,
-      "barro": 2.0,
-      "nieve": 2.0,
-      "hielo": 2.0,
+      "barro": 2.12,
+      "nieve": 2.12,
+      "hielo": 1.8,
       "roca": 2.0
     },
+    "agarre_en_superficies": {
+    "asfalto": 1.0,
+    "asfalto_rugoso": 0.98,
+    "grava": 0.80,
+    "tierra": 0.88,
+    "arena": 0.70,
+    "hierba": 0.90,
+    "barro": 0.67,
+    "nieve": 0.70,
+    "hielo": 0.40,
+    "roca": 0.90
+  },
     "penalizacion_fuera_pista": 0.85
   },
   "manejo": {

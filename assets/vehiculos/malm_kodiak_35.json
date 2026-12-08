@@ -4,6 +4,7 @@
   "descripcion": "Pala cargadora de gran capacidad, con tracción en las cuatro ruedas y un potente sistema hidráulico frontal.",
   "categoria": "construccion",
   "fabricante": "Malm",
+  "pais": "Suecia",
   "precio": 0,
   "vehiculo_inicial": false,
   "requisitos_desbloqueo": {
@@ -27,6 +28,18 @@
       "hielo": 1.8,
       "roca": 1.6
     },
+ "agarre_en_superficies": {
+    "asfalto": 1.0,
+    "asfalto_rugoso": 1.0,
+    "grava": 0.98,
+    "tierra": 1.0,
+    "arena": 0.96,
+    "hierba": 1.0,
+    "barro": 0.92,
+    "nieve": 0.89,
+    "hielo": 0.67,
+    "roca": 0.89
+  },
     "penalizacion_fuera_pista": 0.12
   },
   "manejo": {

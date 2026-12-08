@@ -4,6 +4,7 @@
   "descripcion": "Camión compacto de intervención rápida para acceder a zonas difíciles y actuar en emergencias.",
   "categoria": "emergencia",
   "fabricante": "Atlas",
+  "pais": "Reino Unido",
   "precio": 0,
   "vehiculo_inicial": false,
   "requisitos_desbloqueo": {
@@ -13,7 +14,7 @@
   },
   "rendimiento": {
     "potencia_kw": 200,
-    "peso_kg": 3800,
+    "peso_kg": 3.800,
     "aerodinamica": 38,
     "resistencia_superficies": {
       "asfalto": 1.00,
@@ -27,6 +28,18 @@
       "hielo": 1.58,
       "roca": 1.09
     },
+ "agarre_en_superficies": {
+    "asfalto": 1.0,
+    "asfalto_rugoso": 1.0,
+    "grava": 0.91,
+    "tierra": 1.0,
+    "arena": 0.88,
+    "hierba": 1.0,
+    "barro": 0.90,
+    "nieve": 0.95,
+    "hielo": 0.85,
+    "roca": 0.99
+  },
     "penalizacion_fuera_pista": 0.09
   },
   "manejo": {

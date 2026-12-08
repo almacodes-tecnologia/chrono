@@ -4,6 +4,7 @@
   "nombre": "Takumi 900",
   "descripcion": "Motocicleta deportiva de gran potencia, ligera y extremadamente ágil en curvas.",
   "categoria": "motocicleta",
+  "pais":"Japón",
   "fabricante": "Takumi",
   "precio": 0,
   "vehiculo_inicial": false,
@@ -28,7 +29,19 @@
       "hielo": 2.0,
       "roca": 2.0
     },
-    "penalizacion_fuera_pista": 0.68
+ "agarre_en_superficies": {
+    "asfalto": 1.0,
+    "asfalto_rugoso": 0.99,
+    "grava": 0.71,
+    "tierra": 0.85,
+    "arena": 0.63,
+    "hierba": 0.91,
+    "barro": 0.61,
+    "nieve": 0.62,
+    "hielo": 0.55,
+    "roca": 0.89
+  },
+    "penalizacion_fuera_pista": 0.49
   },
   "manejo": {
     "respuesta_direccion": 96,

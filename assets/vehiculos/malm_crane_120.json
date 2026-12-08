@@ -4,6 +4,7 @@
   "descripcion": "Grúa móvil todoterreno con pluma telescópica y estructura reforzada para operaciones de elevación y transporte de cargas.",
   "categoria": "construccion",
   "fabricante": "Malm",
+  "pais": "Suecia",
   "precio": 0,
   "vehiculo_inicial": false,
   "requisitos_desbloqueo": {
@@ -27,6 +28,18 @@
       "hielo": 2.7,
       "roca": 2.1
     },
+ "agarre_en_superficies": {
+    "asfalto": 1.0,
+    "asfalto_rugoso": 1.0,
+    "grava": 0.86,
+    "tierra": 1.0,
+    "arena": 0.77,
+    "hierba": 1.0,
+    "barro": 0.81,
+    "nieve": 0.79,
+    "hielo": 0.65,
+    "roca": 0.98
+  },
     "penalizacion_fuera_pista": 0.15
   },
   "manejo": {

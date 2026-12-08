@@ -1,10 +1,11 @@
 
 {
-  "id": "grand_tour",
-  "nombre": "Grand Tour",
+  "id": "omni_tour_z1",
+  "nombre": "Omni Tour Z-1",
   "descripcion": "Autocar de larga distancia, diseñado para ofrecer comodidad y estabilidad en grandes recorridos.",
   "categoria": "autobus",
-  "fabricante": "Chrono Mobility",
+  "pais": "Estados Unidos",
+  "fabricante": "Omni",
   "precio": 0,
   "vehiculo_inicial": false,
   "requisitos_desbloqueo": {
@@ -15,19 +16,31 @@
   "rendimiento": {
     "potencia_kw": 350,
     "peso_kg": 13500,
-    "aerodinamica": 68,
+    "aerodinamica": 19,
     "resistencia_superficies": {
       "asfalto": 1.0,
-      "asfalto_rugoso": 1.02,
-      "grava": 1.2,
-      "tierra": 1.35,
-      "arena": 1.55,
-      "hierba": 1.45,
-      "barro": 1.5,
-      "nieve": 1.4,
-      "hielo": 1.7,
-      "roca": 1.65
+      "asfalto_rugoso": 1.08,
+      "grava": 3.2,
+      "tierra": 1.79,
+      "arena": 3.5,
+      "hierba": 1.98,
+      "barro": 2.7,
+      "nieve": 2.75,
+      "hielo": 2.77,
+      "roca": 1.99
     },
+  "agarre_en_superficies": {
+    "asfalto": 1.0,
+    "asfalto_rugoso": 0.95,
+    "grava": 0.71,
+    "tierra": 0.85,
+    "arena": 0.72,
+    "hierba": 0.86,
+    "barro": 0.62,
+    "nieve": 0.609,
+    "hielo": 0.50,
+    "roca": 0.90
+  },
     "penalizacion_fuera_pista": 0.35
   },
   "manejo": {

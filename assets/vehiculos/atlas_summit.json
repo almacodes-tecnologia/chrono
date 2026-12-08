@@ -1,9 +1,10 @@
 {
   "id": "atlas_summit",
-  "nombre": "Fire Engine Ladder",
+  "nombre": "Atlas Summit",
   "descripcion": "Camión de bomberos equipado con escalera extensible para intervenciones en edificios y estructuras elevadas.",
   "categoria": "emergencia",
   "fabricante": "Atlas",
+  "pais": "Reino Unido",
   "precio": 0,
   "vehiculo_inicial": false,
   "requisitos_desbloqueo": {
@@ -27,7 +28,19 @@
       "hielo": 2.3,
       "roca": 1.73
     },
-    "penalizacion_fuera_pista": 0.17
+ "agarre_en_superficies": {
+    "asfalto": 1.0,
+    "asfalto_rugoso": 1.0,
+    "grava": 0.84,
+    "tierra": 0.96,
+    "arena": 0.78,
+    "hierba": 0.99,
+    "barro": 0.79,
+    "nieve": 0.87,
+    "hielo": 0.77,
+    "roca": 0.94
+  },
+    "penalizacion_fuera_pista": 0.13
   },
   "manejo": {
     "respuesta_direccion": 30,

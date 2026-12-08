@@ -1,10 +1,11 @@
 
 {
-  "id": "cargo_rigid",
-  "nombre": "Cargo Rigid",
+  "id": "boreas_r100",
+  "nombre": "Boreas R-100",
   "descripcion": "Camión rígido de transporte pesado, diseñado para cargas voluminosas y recorridos industriales.",
   "categoria": "camion",
-  "fabricante": "Titan Industrial",
+  "fabricante": "Boreas",
+"pais": "República Checa",
   "precio": 0,
   "vehiculo_inicial": false,
   "requisitos_desbloqueo": {
@@ -13,19 +14,19 @@
     "campeonato_id": null
   },
   "rendimiento": {
-    "potencia_kw": 280,
-    "peso_kg": 9500,
-    "aerodinamica": 42,
+    "potencia_kw": 180,
+    "peso_kg": 7500,
+    "aerodinamica": 30,
     "resistencia_superficies": {
       "asfalto": 1.0,
-      "asfalto_rugoso": 0.98,
-      "grava": 1.15,
+      "asfalto_rugoso": 1.16,
+      "grava": 2.9,
       "tierra": 1.25,
-      "arena": 1.5,
-      "hierba": 1.4,
-      "barro": 1.35,
-      "nieve": 1.35,
-      "hielo": 1.65,
+      "arena": 3.0,
+      "hierba": 1.87,
+      "barro": 1.97,
+      "nieve": 1.95,
+      "hielo": 1.85,
       "roca": 1.6
     },
     "penalizacion_fuera_pista": 0.32
