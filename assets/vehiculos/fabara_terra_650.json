@@ -1,11 +1,11 @@
 
 {
-  "id": fabara_terra_650",
+  "id": "fabara_terra_650",
   "nombre": "Fabara Terra 650",
   "descripcion": "Motocicleta trail versátil, preparada para combinar carreteras asfaltadas y terrenos irregulares.",
   "categoria": "motocicleta",
   "fabricante": "Fabara",
-   "pais": "italia",
+   "pais": "Italia",
   "precio": 0,
   "vehiculo_inicial": false,
   "requisitos_desbloqueo": {
