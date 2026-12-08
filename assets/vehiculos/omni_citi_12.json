@@ -1,4 +1,3 @@
-
 {
   "id": "omni_citi_12",
   "nombre": "Omni Citi 12",
@@ -29,18 +28,18 @@
       "hielo": 3.0,
       "roca": 2.45
     },
-  "agarre_en_superficies": {
-    "asfalto": 1.0,
-    "asfalto_rugoso": 0.90,
-    "grava": 0.70,
-    "tierra": 0.84,
-    "arena": 0.64,
-    "hierba": 0.86,
-    "barro": 0.64,
-    "nieve": 0.60,
-    "hielo": 0.51,
-    "roca": 0.85
-  },
+    "agarre_en_superficies": {
+      "asfalto": 1.0,
+      "asfalto_rugoso": 0.90,
+      "grava": 0.70,
+      "tierra": 0.84,
+      "arena": 0.64,
+      "hierba": 0.86,
+      "barro": 0.64,
+      "nieve": 0.60,
+      "hielo": 0.51,
+      "roca": 0.85
+    },
     "penalizacion_fuera_pista": 0.35
   },
   "manejo": {
