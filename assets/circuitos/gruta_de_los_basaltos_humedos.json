@@ -1,0 +1,68 @@
+{
+  "id": "gruta_de_los_basaltos_humedos",
+  "nombre": "Gruta de los Basaltos Húmedos",
+  "pais": "Eslovenia",
+  "descripcion": "Galería subterránea revirada donde domina la roca, intercalada con tramos húmedos de tierra y barro en curvas técnicas y cambios de ritmo.",
+  "categoria": "punto_a_punto",
+  "modalidad": "punto_a_punto",
+  "cerrada": false,
+  "recompensa_monedas": 150,
+  "precio": 0,
+  "requisitos_desbloqueo": {
+    "licencia_id": null
+  },
+  "nivel": 1,
+  "ruta": {
+    "puntos_ruta": [
+      {"x": 0, "y": 0, "anchura_m": 8, "superficie_id": "roca"},
+      {"x": -95, "y": 55, "anchura_m": 8, "superficie_id": "roca"},
+      {"x": -195, "y": 15, "anchura_m": 8, "superficie_id": "tierra"},
+      {"x": -265, "y": -75, "anchura_m": 8, "superficie_id": "roca"},
+      {"x": -375, "y": -115, "anchura_m": 8, "superficie_id": "barro"},
+      {"x": -485, "y": -65, "anchura_m": 8, "superficie_id": "roca"},
+      {"x": -555, "y": 25, "anchura_m": 8, "superficie_id": "roca"},
+      {"x": -535, "y": 135, "anchura_m": 8, "superficie_id": "roca"},
+      {"x": -435, "y": 205, "anchura_m": 8, "superficie_id": "tierra"},
+      {"x": -325, "y": 235, "anchura_m": 8, "superficie_id": "roca"},
+      {"x": -255, "y": 325, "anchura_m": 8, "superficie_id": "roca"},
+      {"x": -275, "y": 435, "anchura_m": 8, "superficie_id": "barro"},
+      {"x": -375, "y": 505, "anchura_m": 8, "superficie_id": "roca"},
+      {"x": -495, "y": 525, "anchura_m": 8, "superficie_id": "roca"},
+      {"x": -595, "y": 465, "anchura_m": 8, "superficie_id": "roca"},
+      {"x": -685, "y": 535, "anchura_m": 8, "superficie_id": "tierra"},
+      {"x": -705, "y": 645, "anchura_m": 8, "superficie_id": "roca"},
+      {"x": -635, "y": 735, "anchura_m": 8, "superficie_id": "roca"},
+      {"x": -525, "y": 775, "anchura_m": 8, "superficie_id": "roca"},
+      {"x": -415, "y": 735, "anchura_m": 8, "superficie_id": "barro"},
+      {"x": -315, "y": 795, "anchura_m": 8, "superficie_id": "roca"},
+      {"x": -275, "y": 905, "anchura_m": 8, "superficie_id": "roca"},
+      {"x": -335, "y": 1005, "anchura_m": 8, "superficie_id": "roca"},
+      {"x": -445, "y": 1055, "anchura_m": 8, "superficie_id": "tierra"},
+      {"x": -555, "y": 1025, "anchura_m": 8, "superficie_id": "roca"},
+      {"x": -645, "y": 1095, "anchura_m": 8, "superficie_id": "roca"},
+      {"x": -675, "y": 1205, "anchura_m": 8, "superficie_id": "barro"},
+      {"x": -605, "y": 1295, "anchura_m": 8, "superficie_id": "roca"},
+      {"x": -485, "y": 1325, "anchura_m": 8, "superficie_id": "roca"},
+      {"x": -365, "y": 1285, "anchura_m": 8, "superficie_id": "roca"},
+      {"x": -255, "y": 1335, "anchura_m": 8, "superficie_id": "tierra"},
+      {"x": -185, "y": 1425, "anchura_m": 8, "superficie_id": "roca"},
+      {"x": -205, "y": 1535, "anchura_m": 8, "superficie_id": "roca"},
+      {"x": -305, "y": 1605, "anchura_m": 8, "superficie_id": "barro"},
+      {"x": -415, "y": 1655, "anchura_m": 8, "superficie_id": "roca"},
+      {"x": -455, "y": 1765, "anchura_m": 8, "superficie_id": "roca"},
+      {"x": -395, "y": 1865, "anchura_m": 8, "superficie_id": "tierra"},
+      {"x": -285, "y": 1915, "anchura_m": 8, "superficie_id": "roca"},
+      {"x": -175, "y": 1885, "anchura_m": 8, "superficie_id": "roca"},
+      {"x": -75, "y": 1945, "anchura_m": 8, "superficie_id": "roca"}
+    ]
+  },
+  "zona_escape": {
+    "anchura_m": 4.0
+  },
+  "entorno_id": "cuevas",
+  "categorias_vehiculos_recomendadas": [
+    "todoterreno",
+    "buggy",
+    "rally"
+  ]
+}
