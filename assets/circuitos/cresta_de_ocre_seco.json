@@ -1,0 +1,60 @@
+{
+  "id": "cresta_de_ocre_seco",
+  "nombre": "Cresta de Ocre Seco",
+  "pais": "Australia",
+  "descripcion": "Recorrido técnico entre dunas cortadas y hondonadas de tierra rojiza endurecida, con cambios bruscos de apoyo y crestas ciegas.",
+  "categoria": "punto_a_punto",
+  "modalidad": "punto_a_punto",
+  "cerrada": false,
+  "recompensa_monedas": 130,
+  "precio": 0,
+  "requisitos_desbloqueo": {
+    "licencia_id": null
+  },
+  "nivel": 1,
+  "ruta": {
+    "puntos_ruta": [
+      {"x": 0, "y": 0, "anchura_m": 12, "superficie_id": "tierra"},
+      {"x": -65, "y": -105, "anchura_m": 12, "superficie_id": "tierra"},
+      {"x": -155, "y": -195, "anchura_m": 11, "superficie_id": "arena"},
+      {"x": -275, "y": -245, "anchura_m": 11, "superficie_id": "arena"},
+      {"x": -395, "y": -215, "anchura_m": 10, "superficie_id": "arena"},
+      {"x": -485, "y": -125, "anchura_m": 10, "superficie_id": "tierra"},
+      {"x": -595, "y": -75, "anchura_m": 10, "superficie_id": "tierra"},
+      {"x": -715, "y": -115, "anchura_m": 11, "superficie_id": "arena"},
+      {"x": -785, "y": -225, "anchura_m": 11, "superficie_id": "arena"},
+      {"x": -765, "y": -355, "anchura_m": 10, "superficie_id": "arena"},
+      {"x": -665, "y": -455, "anchura_m": 11, "superficie_id": "tierra"},
+      {"x": -545, "y": -525, "anchura_m": 11, "superficie_id": "tierra"},
+      {"x": -475, "y": -635, "anchura_m": 10, "superficie_id": "arena"},
+      {"x": -515, "y": -755, "anchura_m": 10, "superficie_id": "arena"},
+      {"x": -635, "y": -825, "anchura_m": 11, "superficie_id": "arena"},
+      {"x": -775, "y": -835, "anchura_m": 11, "superficie_id": "tierra"},
+      {"x": -905, "y": -785, "anchura_m": 11, "superficie_id": "tierra"},
+      {"x": -1015, "y": -695, "anchura_m": 10, "superficie_id": "arena"},
+      {"x": -1085, "y": -575, "anchura_m": 10, "superficie_id": "arena"},
+      {"x": -1105, "y": -435, "anchura_m": 11, "superficie_id": "arena"},
+      {"x": -1065, "y": -295, "anchura_m": 11, "superficie_id": "tierra"},
+      {"x": -985, "y": -175, "anchura_m": 11, "superficie_id": "tierra"},
+      {"x": -945, "y": -45, "anchura_m": 10, "superficie_id": "arena"},
+      {"x": -995, "y": 85, "anchura_m": 10, "superficie_id": "arena"},
+      {"x": -1115, "y": 165, "anchura_m": 11, "superficie_id": "arena"},
+      {"x": -1255, "y": 195, "anchura_m": 11, "superficie_id": "tierra"},
+      {"x": -1395, "y": 175, "anchura_m": 11, "superficie_id": "tierra"},
+      {"x": -1515, "y": 235, "anchura_m": 10, "superficie_id": "arena"},
+      {"x": -1585, "y": 355, "anchura_m": 10, "superficie_id": "arena"},
+      {"x": -1575, "y": 495, "anchura_m": 11, "superficie_id": "arena"},
+      {"x": -1495, "y": 615, "anchura_m": 12, "superficie_id": "arena"},
+      {"x": -1385, "y": 715, "anchura_m": 12, "superficie_id": "arena"}
+    ]
+  },
+  "zona_escape": {
+    "anchura_m": 5.0
+  },
+  "entorno_id": "dunas_rojas",
+  "categorias_vehiculos_recomendadas": [
+    "todoterreno",
+    "buggy",
+    "rally"
+  ]
+}
