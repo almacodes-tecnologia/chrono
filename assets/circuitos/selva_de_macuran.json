@@ -1,0 +1,68 @@
+{
+  "id": "selva_de_macuran",
+  "nombre": "Selva de Macurán",
+  "pais": "Costa Rica",
+  "descripcion": "Ruta tropical entre vegetación densa y terrenos húmedos. Combina largos caminos de tierra con un tramo rápido de asfalto rugoso en un recorrido variado.",
+  "categoria": "punto_a_punto",
+  "modalidad": "punto_a_punto",
+  "cerrada": false,
+  "recompensa_monedas": 100,
+  "precio": 0,
+  "requisitos_desbloqueo": {
+    "licencia_id": null
+  },
+  "nivel": 1,
+  "ruta": {
+    "puntos_ruta": [
+      {"x": 0, "y": 0, "anchura_m": 15, "superficie_id": "tierra"},
+      {"x": -35, "y": -135, "anchura_m": 14, "superficie_id": "tierra"},
+      {"x": -95, "y": -265, "anchura_m": 14, "superficie_id": "tierra"},
+      {"x": -190, "y": -370, "anchura_m": 13, "superficie_id": "tierra"},
+      {"x": -315, "y": -430, "anchura_m": 13, "superficie_id": "tierra"},
+      {"x": -460, "y": -455, "anchura_m": 14, "superficie_id": "tierra"},
+      {"x": -580, "y": -515, "anchura_m": 12, "superficie_id": "tierra"},
+      {"x": -615, "y": -625, "anchura_m": 11, "superficie_id": "tierra"},
+      {"x": -545, "y": -720, "anchura_m": 11, "superficie_id": "tierra"},
+      {"x": -420, "y": -765, "anchura_m": 12, "superficie_id": "tierra"},
+      {"x": -275, "y": -790, "anchura_m": 13, "superficie_id": "tierra"},
+      {"x": -115, "y": -810, "anchura_m": 14, "superficie_id": "tierra"},
+      {"x": 50, "y": -825, "anchura_m": 14, "superficie_id": "tierra"},
+      {"x": 215, "y": -815, "anchura_m": 14, "superficie_id": "tierra"},
+      {"x": 365, "y": -760, "anchura_m": 13, "superficie_id": "tierra"},
+      {"x": 485, "y": -660, "anchura_m": 13, "superficie_id": "tierra"},
+      {"x": 555, "y": -525, "anchura_m": 14, "superficie_id": "asfalto_rugoso"},
+      {"x": 575, "y": -365, "anchura_m": 15, "superficie_id": "asfalto_rugoso"},
+      {"x": 565, "y": -200, "anchura_m": 15, "superficie_id": "asfalto_rugoso"},
+      {"x": 530, "y": -40, "anchura_m": 14, "superficie_id": "asfalto_rugoso"},
+      {"x": 565, "y": 105, "anchura_m": 12, "superficie_id": "tierra"},
+      {"x": 675, "y": 195, "anchura_m": 11, "superficie_id": "tierra"},
+      {"x": 800, "y": 175, "anchura_m": 11, "superficie_id": "tierra"},
+      {"x": 905, "y": 255, "anchura_m": 11, "superficie_id": "tierra"},
+      {"x": 935, "y": 385, "anchura_m": 12, "superficie_id": "tierra"},
+      {"x": 865, "y": 505, "anchura_m": 12, "superficie_id": "tierra"},
+      {"x": 740, "y": 565, "anchura_m": 13, "superficie_id": "tierra"},
+      {"x": 585, "y": 580, "anchura_m": 14, "superficie_id": "tierra"},
+      {"x": 425, "y": 550, "anchura_m": 14, "superficie_id": "tierra"},
+      {"x": 265, "y": 570, "anchura_m": 14, "superficie_id": "tierra"},
+      {"x": 115, "y": 635, "anchura_m": 13, "superficie_id": "tierra"},
+      {"x": -25, "y": 710, "anchura_m": 13, "superficie_id": "tierra"},
+      {"x": -175, "y": 745, "anchura_m": 14, "superficie_id": "tierra"},
+      {"x": -325, "y": 725, "anchura_m": 13, "superficie_id": "tierra"},
+      {"x": -455, "y": 650, "anchura_m": 12, "superficie_id": "tierra"},
+      {"x": -540, "y": 535, "anchura_m": 11, "superficie_id": "tierra"},
+      {"x": -645, "y": 445, "anchura_m": 12, "superficie_id": "tierra"},
+      {"x": -770, "y": 385, "anchura_m": 13, "superficie_id": "tierra"},
+      {"x": -910, "y": 355, "anchura_m": 14, "superficie_id": "tierra"}
+    ]
+  },
+  "zona_escape": {
+    "anchura_m": 3.0
+  },
+  "entorno_id": "tropical",
+  "categorias_vehiculos_recomendadas": [
+    "todoterreno",
+    "buggy",
+    "rally",
+    "tractor"
+  ]
+}
