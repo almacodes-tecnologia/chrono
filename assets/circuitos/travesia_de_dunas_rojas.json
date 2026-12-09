@@ -1,0 +1,197 @@
+{
+  "id": "travesia_de_dunas_rojas",
+  "nombre": "Travesía de Dunas Rojas",
+  "pais": "Australia",
+  "descripcion": "Prueba punto a punto que atraviesa dunas y lechos de grava. La arena penaliza especialmente a los vehículos de carretera.",
+  "categoria": "punto_a_punto",
+  "modalidad": "punto_a_punto",
+  "cerrada": false,
+  "recompensa_monedas": 100,
+  "precio": 0,
+  "requisitos_desbloqueo": {
+    "licencia_id": null
+  },
+  "nivel": 1,
+  "ruta": {
+    "puntos_ruta": [
+      {
+        "x": 0,
+        "y": 0,
+        "anchura_m": 17,
+        "superficie_id": "grava"
+      },
+      {
+        "x": 115,
+        "y": -22,
+        "anchura_m": 17,
+        "superficie_id": "grava"
+      },
+      {
+        "x": 235,
+        "y": -18,
+        "anchura_m": 16,
+        "superficie_id": "arena"
+      },
+      {
+        "x": 345,
+        "y": 25,
+        "anchura_m": 15,
+        "superficie_id": "arena"
+      },
+      {
+        "x": 440,
+        "y": 95,
+        "anchura_m": 15,
+        "superficie_id": "arena"
+      },
+      {
+        "x": 525,
+        "y": 180,
+        "anchura_m": 14,
+        "superficie_id": "roca"
+      },
+      {
+        "x": 625,
+        "y": 245,
+        "anchura_m": 16,
+        "superficie_id": "grava"
+      },
+      {
+        "x": 745,
+        "y": 265,
+        "anchura_m": 16,
+        "superficie_id": "grava"
+      },
+      {
+        "x": 865,
+        "y": 235,
+        "anchura_m": 15,
+        "superficie_id": "arena"
+      },
+      {
+        "x": 965,
+        "y": 170,
+        "anchura_m": 15,
+        "superficie_id": "arena"
+      },
+      {
+        "x": 1055,
+        "y": 95,
+        "anchura_m": 16,
+        "superficie_id": "grava"
+      },
+      {
+        "x": 1165,
+        "y": 55,
+        "anchura_m": 14,
+        "superficie_id": "roca"
+      },
+      {
+        "x": 1280,
+        "y": 75,
+        "anchura_m": 15,
+        "superficie_id": "arena"
+      },
+      {
+        "x": 1385,
+        "y": 145,
+        "anchura_m": 15,
+        "superficie_id": "arena"
+      },
+      {
+        "x": 1475,
+        "y": 235,
+        "anchura_m": 16,
+        "superficie_id": "grava"
+      },
+      {
+        "x": 1585,
+        "y": 305,
+        "anchura_m": 16,
+        "superficie_id": "grava"
+      },
+      {
+        "x": 1715,
+        "y": 325,
+        "anchura_m": 15,
+        "superficie_id": "arena"
+      },
+      {
+        "x": 1840,
+        "y": 290,
+        "anchura_m": 15,
+        "superficie_id": "arena"
+      },
+      {
+        "x": 1950,
+        "y": 215,
+        "anchura_m": 14,
+        "superficie_id": "roca"
+      },
+      {
+        "x": 2055,
+        "y": 135,
+        "anchura_m": 14,
+        "superficie_id": "roca"
+      },
+      {
+        "x": 2175,
+        "y": 95,
+        "anchura_m": 16,
+        "superficie_id": "grava"
+      },
+      {
+        "x": 2305,
+        "y": 105,
+        "anchura_m": 16,
+        "superficie_id": "grava"
+      },
+      {
+        "x": 2425,
+        "y": 165,
+        "anchura_m": 15,
+        "superficie_id": "arena"
+      },
+      {
+        "x": 2530,
+        "y": 250,
+        "anchura_m": 15,
+        "superficie_id": "arena"
+      },
+      {
+        "x": 2635,
+        "y": 330,
+        "anchura_m": 16,
+        "superficie_id": "grava"
+      },
+      {
+        "x": 2755,
+        "y": 370,
+        "anchura_m": 16,
+        "superficie_id": "grava"
+      },
+      {
+        "x": 2880,
+        "y": 365,
+        "anchura_m": 17,
+        "superficie_id": "arena"
+      },
+      {
+        "x": 3000,
+        "y": 340,
+        "anchura_m": 17,
+        "superficie_id": "grava"
+      }
+    ]
+  },
+  "zona_escape": {
+    "anchura_m": 3.0
+  },
+  "entorno_id": "dunas_rojas",
+  "categorias_vehiculos_recomendadas": [
+    "rally",
+    "todoterreno",
+    "camion",
+    "tractor"
+  ]
+}
