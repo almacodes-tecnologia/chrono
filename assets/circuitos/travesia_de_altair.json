@@ -39,12 +39,12 @@
       {"x": 2540, "y": 245, "anchura_m": 13, "superficie_id": "arena"},
       {"x": 2660, "y": 265, "anchura_m": 14, "superficie_id": "grava"},
   {"x": 2670, "y": 269, "anchura_m": 14, "superficie_id": "roca"},
-  {"x": 2686, "y": 277, "anchura_m": 14, "superficie_id": "grava"},
-  {"x": 2692, "y": 286, "anchura_m": 14, "superficie_id": "grava"},
- {"x": 2707, "y": 290, "anchura_m": 14, "superficie_id": "tierra"},
- {"x": 2725, "y": 298, "anchura_m": 14, "superficie_id": "tierra"},
- {"x": 2739, "y": 310, "anchura_m": 14, "superficie_id": "tierra"},
- {"x": 2739, "y": 325, "anchura_m": 14, "superficie_id": "tierra"}
+  {"x": 2696, "y": 277, "anchura_m": 14, "superficie_id": "grava"},
+  {"x": 2722, "y": 277, "anchura_m": 14, "superficie_id": "grava"},
+ {"x": 2790, "y": 280, "anchura_m": 14, "superficie_id": "tierra"},
+ {"x": 2825, "y": 298, "anchura_m": 14, "superficie_id": "tierra"},
+ {"x": 2869, "y": 310, "anchura_m": 14, "superficie_id": "tierra"},
+ {"x": 2890, "y": 370, "anchura_m": 14, "superficie_id": "tierra"}
     ]
   },
   "zona_escape": {
