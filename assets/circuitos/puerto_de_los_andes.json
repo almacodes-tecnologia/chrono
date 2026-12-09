@@ -1,0 +1,70 @@
+{
+  "id": "puerto_de_los_andes",
+  "nombre": "Puerto de los Andes",
+  "pais": "Chile",
+  "descripcion": "Ascenso y descenso por una carretera de montaña con curvas cerradas, firme irregular y sectores de grava y roca.",
+  "categoria": "circuito",
+  "modalidad": "vueltas",
+  "cerrada": true,
+  "recompensa_monedas": 100,
+  "precio": 0,
+  "requisitos_desbloqueo": {
+    "licencia_id": "license_a"
+  },
+  "nivel": 1,
+  "ruta": {
+    "puntos_ruta": [
+      {"x": 0, "y": 0, "anchura_m": 6, "superficie_id": "tierra"},
+      {"x": 65, "y": -25, "anchura_m": 6, "superficie_id": "tierra"},
+      {"x": 115, "y": -75, "anchura_m": 5, "superficie_id": "tierra"},
+      {"x": 95, "y": -135, "anchura_m": 5, "superficie_id": "asfalto_rugoso"},
+      {"x": 145, "y": -185, "anchura_m": 5, "superficie_id": "asfalto_rugoso"},
+      {"x": 215, "y": -165, "anchura_m": 6, "superficie_id": "tierra"},
+      {"x": 265, "y": -115, "anchura_m": 5, "superficie_id": "tierra"},
+      {"x": 325, "y": -135, "anchura_m": 5, "superficie_id": "tierra"},
+      {"x": 375, "y": -90, "anchura_m": 6, "superficie_id": "tierra"},
+      {"x": 350, "y": -30, "anchura_m": 5, "superficie_id": "roca"},
+      {"x": 395, "y": 25, "anchura_m": 3, "superficie_id": "roca"},
+      {"x": 455, "y": 55, "anchura_m": 6, "superficie_id": "tierra"},
+      {"x": 485, "y": 115, "anchura_m": 5, "superficie_id": "tierra"},
+      {"x": 435, "y": 165, "anchura_m": 5, "superficie_id": "tierra"},
+      {"x": 470, "y": 225, "anchura_m": 5, "superficie_id": "asfalto_rugoso"},
+      {"x": 425, "y": 280, "anchura_m": 6, "superficie_id": "tierra"},
+      {"x": 360, "y": 260, "anchura_m": 5, "superficie_id": "tierra"},
+      {"x": 310, "y": 310, "anchura_m": 5, "superficie_id": "tierra"},
+      {"x": 335, "y": 375, "anchura_m": 5, "superficie_id": "roca"},
+      {"x": 285, "y": 425, "anchura_m": 6, "superficie_id": "tierra"},
+      {"x": 220, "y": 400, "anchura_m": 5, "superficie_id": "tierra"},
+      {"x": 175, "y": 450, "anchura_m": 5, "superficie_id": "tierra"},
+      {"x": 115, "y": 430, "anchura_m": 6, "superficie_id": "tierra"},
+      {"x": 85, "y": 370, "anchura_m": 5, "superficie_id": "asfalto_rugoso"},
+      {"x": 25, "y": 345, "anchura_m": 5, "superficie_id": "tierra"},
+      {"x": -35, "y": 385, "anchura_m": 5, "superficie_id": "tierra"},
+      {"x": -95, "y": 360, "anchura_m": 6, "superficie_id": "tierra"},
+      {"x": -115, "y": 295, "anchura_m": 5, "superficie_id": "tierra"},
+      {"x": -70, "y": 245, "anchura_m": 5, "superficie_id": "roca"},
+      {"x": -125, "y": 195, "anchura_m": 5, "superficie_id": "tierra"},
+      {"x": -175, "y": 215, "anchura_m": 6, "superficie_id": "tierra"},
+      {"x": -215, "y": 165, "anchura_m": 5, "superficie_id": "tierra"},
+      {"x": -180, "y": 105, "anchura_m": 5, "superficie_id": "tierra"},
+      {"x": -210, "y": 45, "anchura_m": 5, "superficie_id": "asfalto_rugoso"},
+      {"x": -165, "y": -5, "anchura_m": 6, "superficie_id": "tierra"},
+      {"x": -110, "y": 20, "anchura_m": 5, "superficie_id": "tierra"},
+      {"x": -65, "y": -25, "anchura_m": 5, "superficie_id": "tierra"},
+      {"x": -95, "y": -85, "anchura_m": 5, "superficie_id": "tierra"},
+      {"x": -55, "y": -125, "anchura_m": 6, "superficie_id": "tierra"},
+      {"x": -15, "y": -65, "anchura_m": 6, "superficie_id": "tierra"}
+    ]
+  },
+  "vueltas_por_defecto": 3,
+  "zona_escape": {
+    "anchura_m": 3.0
+  },
+  "entorno_id": "montana",
+  "categorias_vehiculos_recomendadas": [
+    "rally",
+    "todoterreno",
+    "deportivo",
+    "motocicleta"
+  ]
+}
