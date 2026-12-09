@@ -1,0 +1,61 @@
+{
+  "id": "tramo_de_boreal_pines",
+  "nombre": "Tramo de Boreal Pines",
+  "pais": "Finlandia",
+  "descripcion": "Tramo de rally invernal entre abetos nevados, con curvas enlazadas, horquillas y cambios de rasante sobre nieve.",
+  "categoria": "punto_a_punto",
+  "modalidad": "punto_a_punto",
+  "cerrada": false,
+  "recompensa_monedas": 130,
+  "precio": 0,
+  "requisitos_desbloqueo": {
+    "licencia_id": null
+  },
+  "nivel": 1,
+  "ruta": {
+    "puntos_ruta": [
+      {"x": 0, "y": 0, "anchura_m": 10, "superficie_id": "nieve"},
+      {"x": 140, "y": 25, "anchura_m": 10, "superficie_id": "nieve"},
+      {"x": 275, "y": 75, "anchura_m": 10, "superficie_id": "nieve"},
+      {"x": 395, "y": 155, "anchura_m": 10, "superficie_id": "nieve"},
+      {"x": 465, "y": 265, "anchura_m": 10, "superficie_id": "nieve"},
+      {"x": 435, "y": 385, "anchura_m": 10, "superficie_id": "nieve"},
+      {"x": 335, "y": 465, "anchura_m": 10, "superficie_id": "nieve"},
+      {"x": 225, "y": 515, "anchura_m": 10, "superficie_id": "nieve"},
+      {"x": 185, "y": 625, "anchura_m": 10, "superficie_id": "nieve"},
+      {"x": 235, "y": 735, "anchura_m": 10, "superficie_id": "nieve"},
+      {"x": 355, "y": 795, "anchura_m": 10, "superficie_id": "nieve"},
+      {"x": 495, "y": 815, "anchura_m": 10, "superficie_id": "nieve"},
+      {"x": 625, "y": 775, "anchura_m": 10, "superficie_id": "nieve"},
+      {"x": 725, "y": 695, "anchura_m": 10, "superficie_id": "nieve"},
+      {"x": 835, "y": 655, "anchura_m": 10, "superficie_id": "nieve"},
+      {"x": 955, "y": 685, "anchura_m": 10, "superficie_id": "nieve"},
+      {"x": 1035, "y": 775, "anchura_m": 10, "superficie_id": "nieve"},
+      {"x": 1015, "y": 895, "anchura_m": 10, "superficie_id": "nieve"},
+      {"x": 915, "y": 985, "anchura_m": 10, "superficie_id": "nieve"},
+      {"x": 795, "y": 1045, "anchura_m": 10, "superficie_id": "nieve"},
+      {"x": 745, "y": 1155, "anchura_m": 10, "superficie_id": "nieve"},
+      {"x": 785, "y": 1275, "anchura_m": 10, "superficie_id": "nieve"},
+      {"x": 895, "y": 1355, "anchura_m": 10, "superficie_id": "nieve"},
+      {"x": 1035, "y": 1385, "anchura_m": 10, "superficie_id": "nieve"},
+      {"x": 1175, "y": 1355, "anchura_m": 10, "superficie_id": "nieve"},
+      {"x": 1295, "y": 1285, "anchura_m": 10, "superficie_id": "nieve"},
+      {"x": 1415, "y": 1225, "anchura_m": 10, "superficie_id": "nieve"},
+      {"x": 1545, "y": 1215, "anchura_m": 10, "superficie_id": "nieve"},
+      {"x": 1665, "y": 1265, "anchura_m": 10, "superficie_id": "nieve"},
+      {"x": 1755, "y": 1355, "anchura_m": 10, "superficie_id": "nieve"},
+      {"x": 1825, "y": 1465, "anchura_m": 10, "superficie_id": "nieve"},
+      {"x": 1925, "y": 1545, "anchura_m": 10, "superficie_id": "nieve"},
+      {"x": 2055, "y": 1575, "anchura_m": 10, "superficie_id": "nieve"}
+    ]
+  },
+  "zona_escape": {
+    "anchura_m": 5.0
+  },
+  "entorno_id": "bosque",
+  "categorias_vehiculos_recomendadas": [
+    "rally",
+    "todoterreno",
+    "motocicleta"
+  ]
+}
