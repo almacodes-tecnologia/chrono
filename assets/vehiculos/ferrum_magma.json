@@ -44,8 +44,8 @@
     "penalizacion_fuera_pista": 0.10
   },
   "manejo": {
-    "respuesta_direccion": 42,
-    "multiplicador_giro": 0.72
+    "respuesta_direccion": 70,
+    "multiplicador_giro": 1.0
   },
   "dimensiones": {
     "longitud_m": 6.2,
