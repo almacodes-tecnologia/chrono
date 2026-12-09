@@ -1,0 +1,64 @@
+{
+  "id": "bosque_de_valderribas",
+  "nombre": "Bosque de Valderribas",
+  "pais": "Canadá",
+  "descripcion": "Ruta sinuosa que atraviesa un bosque frondoso, con caminos de tierra compactada y tramos de grava.",
+  "categoria": "punto_a_punto",
+  "modalidad": "punto_a_punto",
+  "cerrada": false,
+  "recompensa_monedas": 100,
+  "precio": 0,
+  "requisitos_desbloqueo": {
+    "licencia_id": null
+  },
+  "nivel": 1,
+  "ruta": {
+    "puntos_ruta": [
+      {"x": 0, "y": 0, "anchura_m": 12, "superficie_id": "tierra"},
+      {"x": 45, "y": 140, "anchura_m": 12, "superficie_id": "tierra"},
+      {"x": -35, "y": 285, "anchura_m": 11, "superficie_id": "tierra"},
+      {"x": 55, "y": 430, "anchura_m": 11, "superficie_id": "grava"},
+      {"x": -20, "y": 580, "anchura_m": 10, "superficie_id": "grava"},
+      {"x": 75, "y": 735, "anchura_m": 11, "superficie_id": "tierra"},
+      {"x": -10, "y": 890, "anchura_m": 11, "superficie_id": "tierra"},
+      {"x": 85, "y": 1045, "anchura_m": 10, "superficie_id": "grava"},
+      {"x": 15, "y": 1200, "anchura_m": 11, "superficie_id": "tierra"},
+      {"x": 110, "y": 1355, "anchura_m": 11, "superficie_id": "tierra"},
+      {"x": 35, "y": 1510, "anchura_m": 10, "superficie_id": "grava"},
+      {"x": 130, "y": 1665, "anchura_m": 11, "superficie_id": "tierra"},
+      {"x": 70, "y": 1815, "anchura_m": 11, "superficie_id": "tierra"},
+      {"x": 185, "y": 1955, "anchura_m": 12, "superficie_id": "grava"},
+      {"x": 325, "y": 2035, "anchura_m": 12, "superficie_id": "grava"},
+      {"x": 475, "y": 2065, "anchura_m": 11, "superficie_id": "tierra"},
+      {"x": 625, "y": 2025, "anchura_m": 11, "superficie_id": "tierra"},
+      {"x": 765, "y": 2075, "anchura_m": 12, "superficie_id": "grava"},
+      {"x": 915, "y": 2115, "anchura_m": 12, "superficie_id": "grava"},
+      {"x": 1065, "y": 2060, "anchura_m": 11, "superficie_id": "tierra"},
+      {"x": 1195, "y": 1975, "anchura_m": 11, "superficie_id": "tierra"},
+      {"x": 1275, "y": 1845, "anchura_m": 10, "superficie_id": "grava"},
+      {"x": 1220, "y": 1705, "anchura_m": 11, "superficie_id": "tierra"},
+      {"x": 1080, "y": 1645, "anchura_m": 11, "superficie_id": "tierra"},
+      {"x": 930, "y": 1685, "anchura_m": 11, "superficie_id": "grava"},
+      {"x": 780, "y": 1635, "anchura_m": 12, "superficie_id": "grava"},
+      {"x": 635, "y": 1575, "anchura_m": 11, "superficie_id": "tierra"},
+      {"x": 485, "y": 1615, "anchura_m": 11, "superficie_id": "tierra"},
+      {"x": 335, "y": 1565, "anchura_m": 10, "superficie_id": "grava"},
+      {"x": 190, "y": 1505, "anchura_m": 11, "superficie_id": "tierra"},
+      {"x": 45, "y": 1555, "anchura_m": 11, "superficie_id": "tierra"},
+      {"x": -105, "y": 1520, "anchura_m": 12, "superficie_id": "grava"},
+      {"x": -250, "y": 1455, "anchura_m": 12, "superficie_id": "grava"},
+      {"x": -395, "y": 1495, "anchura_m": 11, "superficie_id": "tierra"},
+      {"x": -540, "y": 1440, "anchura_m": 12, "superficie_id": "tierra"},
+      {"x": -685, "y": 1410, "anchura_m": 13, "superficie_id": "tierra"}
+    ]
+  },
+  "zona_escape": {
+    "anchura_m": 3.0
+  },
+  "entorno_id": "bosque",
+  "categorias_vehiculos_recomendadas": [
+    "rally",
+    "todoterreno",
+    "motocicleta"
+  ]
+}
