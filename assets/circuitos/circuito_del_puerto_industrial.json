@@ -1,0 +1,52 @@
+{
+  "id": "circuito_del_puerto_industrial",
+  "nombre": "Circuito del Puerto Industrial",
+  "pais": "Alemania",
+  "descripcion": "Circuito entre instalaciones industriales, almacenes y depósitos. Combina asfalto rugoso con tramos de grava en una zona de servicio.",
+  "categoria": "circuito",
+  "modalidad": "vueltas",
+  "cerrada": true,
+  "recompensa_monedas": 100,
+  "precio": 0,
+  "requisitos_desbloqueo": {
+    "licencia_id": "license_a"
+  },
+  "nivel": 1,
+  "ruta": {
+    "puntos_ruta": [
+      {"x": 0, "y": 0, "anchura_m": 16, "superficie_id": "asfalto_rugoso"},
+      {"x": 145, "y": -6, "anchura_m": 16, "superficie_id": "asfalto_rugoso"},
+      {"x": 265, "y": 18, "anchura_m": 15, "superficie_id": "asfalto_rugoso"},
+      {"x": 315, "y": 85, "anchura_m": 14, "superficie_id": "grava"},
+      {"x": 255, "y": 145, "anchura_m": 13, "superficie_id": "grava"},
+      {"x": 285, "y": 215, "anchura_m": 14, "superficie_id": "asfalto_rugoso"},
+      {"x": 385, "y": 255, "anchura_m": 15, "superficie_id": "asfalto_rugoso"},
+      {"x": 430, "y": 335, "anchura_m": 14, "superficie_id": "grava"},
+      {"x": 370, "y": 410, "anchura_m": 14, "superficie_id": "grava"},
+      {"x": 255, "y": 425, "anchura_m": 15, "superficie_id": "asfalto_rugoso"},
+      {"x": 165, "y": 375, "anchura_m": 14, "superficie_id": "asfalto_rugoso"},
+      {"x": 105, "y": 325, "anchura_m": 13, "superficie_id": "grava"},
+      {"x": 25, "y": 335, "anchura_m": 14, "superficie_id": "grava"},
+      {"x": -45, "y": 395, "anchura_m": 15, "superficie_id": "asfalto_rugoso"},
+      {"x": -135, "y": 405, "anchura_m": 15, "superficie_id": "asfalto_rugoso"},
+      {"x": -195, "y": 345, "anchura_m": 14, "superficie_id": "grava"},
+      {"x": -175, "y": 255, "anchura_m": 14, "superficie_id": "asfalto_rugoso"},
+      {"x": -105, "y": 195, "anchura_m": 15, "superficie_id": "asfalto_rugoso"},
+      {"x": -135, "y": 115, "anchura_m": 14, "superficie_id": "grava"},
+      {"x": -95, "y": 45, "anchura_m": 15, "superficie_id": "asfalto_rugoso"},
+      {"x": -35, "y": 12, "anchura_m": 16, "superficie_id": "asfalto_rugoso"},
+      {"x": -8, "y": 3, "anchura_m": 16, "superficie_id": "asfalto_rugoso"}
+    ]
+  },
+  "vueltas_por_defecto": 3,
+  "zona_escape": {
+    "anchura_m": 6.0
+  },
+  "entorno_id": "industrial",
+  "categorias_vehiculos_recomendadas": [
+    "compacto",
+    "deportivo",
+    "camion",
+    "vehiculo_utilitario"
+  ]
+}
