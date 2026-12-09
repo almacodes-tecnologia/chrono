@@ -11,23 +11,51 @@
     "licencia_id": null
   },
   "nivel": 1,
-  "ruta": {
+  
+    "ruta": {
     "puntos_ruta": [
-      {"x": 0, "y": 0, "anchura_m": 17, "superficie_id": "grava"},
-      {"x": 120, "y": -35, "anchura_m": 16, "superficie_id": "grava"},
-      {"x": 240, "y": -80, "anchura_m": 15, "superficie_id": "roca"},
-      {"x": 350, "y": -30, "anchura_m": 15, "superficie_id": "grava"},
-      {"x": 440, "y": 65, "anchura_m": 14, "superficie_id": "roca"},
-      {"x": 560, "y": 110, "anchura_m": 16, "superficie_id": "grava"},
-      {"x": 680, "y": 70, "anchura_m": 15, "superficie_id": "grava"},
-      {"x": 790, "y": 140, "anchura_m": 14, "superficie_id": "roca"},
-      {"x": 900, "y": 230, "anchura_m": 15, "superficie_id": "grava"},
-      {"x": 1030, "y": 210, "anchura_m": 16, "superficie_id": "roca"},
-      {"x": 1150, "y": 280, "anchura_m": 17, "superficie_id": "grava"}
+      {"x": 0, "y": 0, "anchura_m": 16, "superficie_id": "grava"},
+      {"x": 195, "y": 45, "anchura_m": 16, "superficie_id": "grava"},
+      {"x": 380, "y": 110, "anchura_m": 15, "superficie_id": "roca"},
+      {"x": 455, "y": 35, "anchura_m": 12, "superficie_id": "roca"},
+      {"x": 430, "y": -85, "anchura_m": 13, "superficie_id": "grava"},
+      {"x": 310, "y": -165, "anchura_m": 14, "superficie_id": "grava"},
+      {"x": 160, "y": -210, "anchura_m": 15, "superficie_id": "roca"},
+      {"x": 185, "y": -320, "anchura_m": 12, "superficie_id": "roca"},
+      {"x": 340, "y": -395, "anchura_m": 14, "superficie_id": "grava"},
+      {"x": 560, "y": -430, "anchura_m": 16, "superficie_id": "grava"},
+      {"x": 775, "y": -410, "anchura_m": 15, "superficie_id": "roca"},
+      {"x": 865, "y": -315, "anchura_m": 11, "superficie_id": "roca"},
+      {"x": 830, "y": -190, "anchura_m": 13, "superficie_id": "grava"},
+      {"x": 925, "y": -115, "anchura_m": 12, "superficie_id": "roca"},
+      {"x": 1095, "y": -140, "anchura_m": 15, "superficie_id": "grava"},
+      {"x": 1245, "y": -245, "anchura_m": 14, "superficie_id": "roca"},
+      {"x": 1315, "y": -395, "anchura_m": 13, "superficie_id": "roca"},
+      {"x": 1255, "y": -545, "anchura_m": 12, "superficie_id": "grava"},
+      {"x": 1095, "y": -625, "anchura_m": 14, "superficie_id": "grava"},
+      {"x": 910, "y": -615, "anchura_m": 15, "superficie_id": "roca"},
+      {"x": 795, "y": -545, "anchura_m": 11, "superficie_id": "roca"},
+      {"x": 845, "y": -665, "anchura_m": 13, "superficie_id": "grava"},
+      {"x": 1035, "y": -755, "anchura_m": 15, "superficie_id": "grava"},
+      {"x": 1295, "y": -790, "anchura_m": 16, "superficie_id": "roca"},
+      {"x": 1545, "y": -745, "anchura_m": 15, "superficie_id": "grava"},
+      {"x": 1735, "y": -635, "anchura_m": 14, "superficie_id": "roca"},
+      {"x": 1845, "y": -475, "anchura_m": 13, "superficie_id": "roca"},
+      {"x": 1825, "y": -305, "anchura_m": 12, "superficie_id": "grava"},
+      {"x": 1915, "y": -215, "anchura_m": 11, "superficie_id": "roca"},
+      {"x": 2085, "y": -235, "anchura_m": 14, "superficie_id": "grava"},
+      {"x": 2295, "y": -295, "anchura_m": 16, "superficie_id": "grava"},
+      {"x": 2525, "y": -315, "anchura_m": 16, "superficie_id": "roca"},
+      {"x": 2745, "y": -275, "anchura_m": 15, "superficie_id": "grava"},
+      {"x": 2895, "y": -185, "anchura_m": 13, "superficie_id": "roca"},
+      {"x": 2975, "y": -75, "anchura_m": 12, "superficie_id": "roca"},
+      {"x": 3115, "y": -35, "anchura_m": 14, "superficie_id": "grava"},
+      {"x": 3315, "y": -55, "anchura_m": 16, "superficie_id": "grava"},
+      {"x": 3535, "y": -35, "anchura_m": 17, "superficie_id": "grava"}
     ]
   },
   "zona_escape": {
-    "anchura_m": 3.0
+    "anchura_m": 4.0
   },
   "entorno_id": "lunar",
   "categorias_vehiculos_recomendadas": [
