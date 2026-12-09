@@ -37,7 +37,10 @@
       {"x": 2295, "y": 345, "anchura_m": 12, "superficie_id": "grava"},
       {"x": 2420, "y": 305, "anchura_m": 11, "superficie_id": "roca"},
       {"x": 2540, "y": 245, "anchura_m": 13, "superficie_id": "arena"},
-      {"x": 2660, "y": 265, "anchura_m": 14, "superficie_id": "grava"}
+      {"x": 2660, "y": 265, "anchura_m": 14, "superficie_id": "grava"},
+  {"x": 2670, "y": 269, "anchura_m": 14, "superficie_id": "roca"},
+  {"x": 2686, "y": 277, "anchura_m": 14, "superficie_id": "grava"},
+  {"x": 2692, "y": 286, "anchura_m": 14, "superficie_id": "grava"}
     ]
   },
   "zona_escape": {
