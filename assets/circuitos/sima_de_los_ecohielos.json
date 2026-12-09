@@ -1,0 +1,61 @@
+{
+  "id": "sima_de_los_ecohielos",
+  "nombre": "Sima de los Ecohielos",
+  "pais": "España",
+  "descripcion": "Recorrido subterráneo muy técnico sobre roca viva, con horquillas cerradas, cambios de rasante y giros exigentes entre galerías.",
+  "categoria": "punto_a_punto",
+  "modalidad": "punto_a_punto",
+  "cerrada": false,
+  "recompensa_monedas": 140,
+  "precio": 0,
+  "requisitos_desbloqueo": {
+    "licencia_id": null
+  },
+  "nivel": 1,
+  "ruta": {
+    "puntos_ruta": [
+      {"x": 0, "y": 0, "anchura_m": 8, "superficie_id": "roca"},
+      {"x": 65, "y": -75, "anchura_m": 8, "superficie_id": "roca"},
+      {"x": 55, "y": -175, "anchura_m": 8, "superficie_id": "roca"},
+      {"x": -35, "y": -235, "anchura_m": 8, "superficie_id": "roca"},
+      {"x": -125, "y": -185, "anchura_m": 8, "superficie_id": "roca"},
+      {"x": -215, "y": -245, "anchura_m": 8, "superficie_id": "roca"},
+      {"x": -245, "y": -355, "anchura_m": 8, "superficie_id": "roca"},
+      {"x": -175, "y": -445, "anchura_m": 8, "superficie_id": "roca"},
+      {"x": -65, "y": -475, "anchura_m": 8, "superficie_id": "roca"},
+      {"x": 45, "y": -435, "anchura_m": 8, "superficie_id": "roca"},
+      {"x": 135, "y": -505, "anchura_m": 8, "superficie_id": "roca"},
+      {"x": 155, "y": -615, "anchura_m": 8, "superficie_id": "roca"},
+      {"x": 85, "y": -705, "anchura_m": 8, "superficie_id": "roca"},
+      {"x": -25, "y": -735, "anchura_m": 8, "superficie_id": "roca"},
+      {"x": -125, "y": -685, "anchura_m": 8, "superficie_id": "roca"},
+      {"x": -215, "y": -735, "anchura_m": 8, "superficie_id": "roca"},
+      {"x": -245, "y": -845, "anchura_m": 8, "superficie_id": "roca"},
+      {"x": -175, "y": -935, "anchura_m": 8, "superficie_id": "roca"},
+      {"x": -55, "y": -965, "anchura_m": 8, "superficie_id": "roca"},
+      {"x": 65, "y": -925, "anchura_m": 8, "superficie_id": "roca"},
+      {"x": 165, "y": -855, "anchura_m": 8, "superficie_id": "roca"},
+      {"x": 275, "y": -825, "anchura_m": 8, "superficie_id": "roca"},
+      {"x": 365, "y": -885, "anchura_m": 8, "superficie_id": "roca"},
+      {"x": 395, "y": -995, "anchura_m": 8, "superficie_id": "roca"},
+      {"x": 335, "y": -1095, "anchura_m": 8, "superficie_id": "roca"},
+      {"x": 235, "y": -1155, "anchura_m": 8, "superficie_id": "roca"},
+      {"x": 225, "y": -1265, "anchura_m": 8, "superficie_id": "roca"},
+      {"x": 295, "y": -1355, "anchura_m": 8, "superficie_id": "roca"},
+      {"x": 405, "y": -1385, "anchura_m": 8, "superficie_id": "roca"},
+      {"x": 515, "y": -1335, "anchura_m": 8, "superficie_id": "roca"},
+      {"x": 595, "y": -1255, "anchura_m": 8, "superficie_id": "roca"},
+      {"x": 705, "y": -1225, "anchura_m": 8, "superficie_id": "roca"},
+      {"x": 805, "y": -1285, "anchura_m": 8, "superficie_id": "roca"}
+    ]
+  },
+  "zona_escape": {
+    "anchura_m": 4.0
+  },
+  "entorno_id": "cuevas",
+  "categorias_vehiculos_recomendadas": [
+    "todoterreno",
+    "buggy",
+    "rally"
+  ]
+}
