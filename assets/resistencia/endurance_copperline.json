@@ -3,8 +3,8 @@
   "nombre": "Copperline Grande Endurance",
   "descripcion": "Una prueba de resistencia en la que tendrás que completar una larga distancia sin abandonar.",
 
-  "circuito_id": "copperline_park",
-  "vueltas": 4,
+  "circuito_id": "gran_parque_del_sol",
+  "vueltas": 20,
 
   "precio": 0,
   "requisitos_desbloqueo": {
