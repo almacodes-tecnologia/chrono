@@ -7,12 +7,12 @@
   "rondas": [
     {
       "ronda": 1,
-      "circuito_id": "copperline_park",
+      "circuito_id": "gran_parque_del_sol",
       "vueltas": 3
     },
     {
       "ronda": 2,
-      "circuito_id": "red_dune_sprint"
+      "circuito_id": "gran_parque_del_sol"
     }
   ]
 }
