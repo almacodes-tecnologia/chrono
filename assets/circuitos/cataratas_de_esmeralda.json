@@ -1,0 +1,71 @@
+{
+  "id": "cataratas_de_esmeralda",
+  "nombre": "Cataratas de Esmeralda",
+  "pais": "Colombia",
+  "descripcion": "Ruta selvática de ritmo cambiante entre cascadas y claros húmedos, combinando tierra, grava y barro en curvas amplias y pasos estrechos.",
+  "categoria": "punto_a_punto",
+  "modalidad": "punto_a_punto",
+  "cerrada": false,
+  "recompensa_monedas": 140,
+  "precio": 0,
+  "requisitos_desbloqueo": {
+    "licencia_id": null
+  },
+  "nivel": 1,
+  "ruta": {
+    "puntos_ruta": [
+      {"x": 0, "y": 0, "anchura_m": 14, "superficie_id": "tierra"},
+      {"x": 145, "y": -35, "anchura_m": 14, "superficie_id": "tierra"},
+      {"x": 275, "y": -105, "anchura_m": 13, "superficie_id": "tierra"},
+      {"x": 375, "y": -205, "anchura_m": 12, "superficie_id": "grava"},
+      {"x": 435, "y": -335, "anchura_m": 11, "superficie_id": "grava"},
+      {"x": 455, "y": -475, "anchura_m": 12, "superficie_id": "tierra"},
+      {"x": 435, "y": -615, "anchura_m": 12, "superficie_id": "tierra"},
+      {"x": 375, "y": -745, "anchura_m": 11, "superficie_id": "barro"},
+      {"x": 285, "y": -855, "anchura_m": 10, "superficie_id": "barro"},
+      {"x": 175, "y": -935, "anchura_m": 10, "superficie_id": "barro"},
+      {"x": 115, "y": -1035, "anchura_m": 9, "superficie_id": "tierra"},
+      {"x": 155, "y": -1145, "anchura_m": 10, "superficie_id": "tierra"},
+      {"x": 265, "y": -1215, "anchura_m": 11, "superficie_id": "grava"},
+      {"x": 405, "y": -1245, "anchura_m": 12, "superficie_id": "grava"},
+      {"x": 555, "y": -1235, "anchura_m": 13, "superficie_id": "tierra"},
+      {"x": 705, "y": -1185, "anchura_m": 13, "superficie_id": "tierra"},
+      {"x": 845, "y": -1095, "anchura_m": 12, "superficie_id": "tierra"},
+      {"x": 965, "y": -975, "anchura_m": 11, "superficie_id": "barro"},
+      {"x": 1065, "y": -835, "anchura_m": 11, "superficie_id": "barro"},
+      {"x": 1145, "y": -685, "anchura_m": 12, "superficie_id": "tierra"},
+      {"x": 1205, "y": -525, "anchura_m": 13, "superficie_id": "tierra"},
+      {"x": 1245, "y": -365, "anchura_m": 13, "superficie_id": "tierra"},
+      {"x": 1265, "y": -205, "anchura_m": 12, "superficie_id": "grava"},
+      {"x": 1235, "y": -55, "anchura_m": 11, "superficie_id": "grava"},
+      {"x": 1145, "y": 65, "anchura_m": 10, "superficie_id": "tierra"},
+      {"x": 1015, "y": 145, "anchura_m": 10, "superficie_id": "tierra"},
+      {"x": 865, "y": 185, "anchura_m": 11, "superficie_id": "barro"},
+      {"x": 715, "y": 195, "anchura_m": 11, "superficie_id": "barro"},
+      {"x": 575, "y": 245, "anchura_m": 10, "superficie_id": "tierra"},
+      {"x": 465, "y": 335, "anchura_m": 9, "superficie_id": "tierra"},
+      {"x": 405, "y": 455, "anchura_m": 10, "superficie_id": "tierra"},
+      {"x": 395, "y": 585, "anchura_m": 11, "superficie_id": "grava"},
+      {"x": 435, "y": 715, "anchura_m": 12, "superficie_id": "grava"},
+      {"x": 525, "y": 825, "anchura_m": 12, "superficie_id": "tierra"},
+      {"x": 645, "y": 905, "anchura_m": 13, "superficie_id": "tierra"},
+      {"x": 785, "y": 955, "anchura_m": 13, "superficie_id": "tierra"},
+      {"x": 935, "y": 985, "anchura_m": 12, "superficie_id": "barro"},
+      {"x": 1085, "y": 1035, "anchura_m": 12, "superficie_id": "tierra"},
+      {"x": 1225, "y": 1115, "anchura_m": 13, "superficie_id": "tierra"},
+      {"x": 1355, "y": 1225, "anchura_m": 14, "superficie_id": "tierra"},
+      {"x": 1475, "y": 1355, "anchura_m": 14, "superficie_id": "tierra"},
+      {"x": 1585, "y": 1495, "anchura_m": 15, "superficie_id": "tierra"}
+    ]
+  },
+  "zona_escape": {
+    "anchura_m": 4.5
+  },
+  "entorno_id": "tropical",
+  "categorias_vehiculos_recomendadas": [
+    "todoterreno",
+    "buggy",
+    "rally",
+    "tractor"
+  ]
+}
