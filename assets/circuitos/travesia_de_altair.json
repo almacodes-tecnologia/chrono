@@ -1,0 +1,53 @@
+{
+  "id": "travesia_de_altair",
+  "nombre": "Travesía de Altair",
+  "pais": "Namibia",
+  "descripcion": "Travesía por un desierto abierto con grandes extensiones de arena, zonas de grava y pasos rocosos.",
+  "categoria": "punto_a_punto",
+  "modalidad": "punto_a_punto",
+  "cerrada": false,
+  "recompensa_monedas": 100,
+  "precio": 0,
+  "requisitos_desbloqueo": {
+    "licencia_id": null
+  },
+  "nivel": 1,
+  "ruta": {
+    "puntos_ruta": [
+      {"x": 0, "y": 0, "anchura_m": 13, "superficie_id": "grava"},
+      {"x": 115, "y": -18, "anchura_m": 13, "superficie_id": "arena"},
+      {"x": 230, "y": 25, "anchura_m": 12, "superficie_id": "arena"},
+      {"x": 340, "y": 95, "anchura_m": 11, "superficie_id": "arena"},
+      {"x": 450, "y": 85, "anchura_m": 10, "superficie_id": "roca"},
+      {"x": 560, "y": 25, "anchura_m": 11, "superficie_id": "roca"},
+      {"x": 670, "y": -30, "anchura_m": 12, "superficie_id": "grava"},
+      {"x": 790, "y": 15, "anchura_m": 12, "superficie_id": "arena"},
+      {"x": 895, "y": 105, "anchura_m": 11, "superficie_id": "arena"},
+      {"x": 1005, "y": 165, "anchura_m": 12, "superficie_id": "grava"},
+      {"x": 1125, "y": 135, "anchura_m": 11, "superficie_id": "roca"},
+      {"x": 1245, "y": 185, "anchura_m": 13, "superficie_id": "grava"},
+      {"x": 1365, "y": 245, "anchura_m": 12, "superficie_id": "arena"},
+      {"x": 1485, "y": 270, "anchura_m": 12, "superficie_id": "arena"},
+      {"x": 1605, "y": 225, "anchura_m": 11, "superficie_id": "grava"},
+      {"x": 1715, "y": 145, "anchura_m": 10, "superficie_id": "roca"},
+      {"x": 1830, "y": 110, "anchura_m": 11, "superficie_id": "roca"},
+      {"x": 1950, "y": 145, "anchura_m": 12, "superficie_id": "grava"},
+      {"x": 2065, "y": 225, "anchura_m": 12, "superficie_id": "arena"},
+      {"x": 2175, "y": 310, "anchura_m": 11, "superficie_id": "arena"},
+      {"x": 2295, "y": 345, "anchura_m": 12, "superficie_id": "grava"},
+      {"x": 2420, "y": 305, "anchura_m": 11, "superficie_id": "roca"},
+      {"x": 2540, "y": 245, "anchura_m": 13, "superficie_id": "arena"},
+      {"x": 2660, "y": 265, "anchura_m": 14, "superficie_id": "grava"}
+    ]
+  },
+  "zona_escape": {
+    "anchura_m": 6.0
+  },
+  "entorno_id": "desierto",
+  "categorias_vehiculos_recomendadas": [
+    "todoterreno",
+    "rally",
+    "camion",
+    "tractor"
+  ]
+}
