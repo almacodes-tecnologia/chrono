@@ -34,7 +34,10 @@
       {"x": -1885, "y": 80, "anchura_m": 15, "superficie_id": "nieve"},
       {"x": -2000, "y": 105, "anchura_m": 15, "superficie_id": "nieve"},
       {"x": -2115, "y": 65, "anchura_m": 16, "superficie_id": "nieve"},
-      {"x": -2225, "y": 35, "anchura_m": 16, "superficie_id": "nieve"}
+      {"x": -2225, "y": 35, "anchura_m": 16, "superficie_id": "nieve"},
+   {"x": -2245, "y": 15, "anchura_m": 15, "superficie_id": "nieve"},
+{"x": -2265, "y": 13, "anchura_m": 14, "superficie_id": "nieve"},
+{"x": -2281, "y": 12, "anchura_m": 14, "superficie_id": "nieve"}
     ]
   },
   "zona_escape": {
