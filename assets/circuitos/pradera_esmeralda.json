@@ -41,7 +41,7 @@
   },
   "vueltas_por_defecto": 3,
   "zona_escape": {
-    "anchura_m": 3.0
+    "anchura_m": 8.0
   },
   "entorno_id": "pradera",
   "categorias_vehiculos_recomendadas": [
