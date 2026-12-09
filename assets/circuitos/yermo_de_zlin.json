@@ -1,0 +1,56 @@
+{
+  "id": "yermo_de_zlin",
+  "nombre": "Yermo de Zlín",
+  "pais": "República Checa",
+  "descripcion": "Recorrido por una zona contaminada con residuos industriales y terrenos degradados. El barro y la roca hacen que la conducción sea impredecible.",
+  "categoria": "punto_a_punto",
+  "modalidad": "punto_a_punto",
+  "cerrada": false,
+  "recompensa_monedas": 100,
+  "precio": 100,
+  "requisitos_desbloqueo": {
+    "licencia_id": null
+  },
+  "nivel": 1,
+  "ruta": {
+    "puntos_ruta": [
+      {"x": 0, "y": 0, "anchura_m": 15, "superficie_id": "tierra"},
+      {"x": -12, "y": 145, "anchura_m": 15, "superficie_id": "grava"},
+      {"x": -38, "y": 290, "anchura_m": 14, "superficie_id": "tierra"},
+      {"x": -95, "y": 425, "anchura_m": 14, "superficie_id": "grava"},
+      {"x": -185, "y": 545, "anchura_m": 13, "superficie_id": "tierra"},
+      {"x": -220, "y": 675, "anchura_m": 13, "superficie_id": "grava"},
+      {"x": -195, "y": 815, "anchura_m": 14, "superficie_id": "tierra"},
+      {"x": -115, "y": 935, "anchura_m": 14, "superficie_id": "grava"},
+      {"x": 5, "y": 1025, "anchura_m": 15, "superficie_id": "tierra"},
+      {"x": 155, "y": 1075, "anchura_m": 15, "superficie_id": "grava"},
+      {"x": 315, "y": 1085, "anchura_m": 16, "superficie_id": "tierra"},
+      {"x": 475, "y": 1065, "anchura_m": 15, "superficie_id": "grava"},
+      {"x": 625, "y": 1005, "anchura_m": 15, "superficie_id": "tierra"},
+      {"x": 745, "y": 905, "anchura_m": 14, "superficie_id": "grava"},
+      {"x": 815, "y": 775, "anchura_m": 14, "superficie_id": "tierra"},
+      {"x": 825, "y": 635, "anchura_m": 13, "superficie_id": "grava"},
+      {"x": 775, "y": 505, "anchura_m": 13, "superficie_id": "tierra"},
+      {"x": 685, "y": 395, "anchura_m": 14, "superficie_id": "grava"},
+      {"x": 635, "y": 275, "anchura_m": 14, "superficie_id": "tierra"},
+      {"x": 615, "y": 145, "anchura_m": 15, "superficie_id": "grava"},
+      {"x": 605, "y": 15, "anchura_m": 15, "superficie_id": "tierra"},
+      {"x": 635, "y": -95, "anchura_m": 13, "superficie_id": "grava"},
+      {"x": 725, "y": -155, "anchura_m": 12, "superficie_id": "tierra"},
+      {"x": 845, "y": -175, "anchura_m": 13, "superficie_id": "grava"},
+      {"x": 975, "y": -195, "anchura_m": 14, "superficie_id": "tierra"},
+      {"x": 1105, "y": -225, "anchura_m": 14, "superficie_id": "grava"},
+      {"x": 1235, "y": -265, "anchura_m": 15, "superficie_id": "tierra"}
+    ]
+  },
+  "zona_escape": {
+    "anchura_m": 6.0
+  },
+  "entorno_id": "toxico",
+  "categorias_vehiculos_recomendadas": [
+    "todoterreno",
+    "rally",
+    "camion",
+    "tractor"
+  ]
+}
