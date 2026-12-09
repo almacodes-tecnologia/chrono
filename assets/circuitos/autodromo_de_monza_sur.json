@@ -1,0 +1,66 @@
+{
+  "id": "autodromo_de_monza_sur",
+  "nombre": "Autódromo de Monza Sur",
+  "pais": "Italia",
+  "descripcion": "Circuito rápido de gran cuerda con una recta principal extensa, curvas amplias y fluidas y amplias escapatorias de asfalto.",
+  "categoria": "circuito",
+  "modalidad": "vueltas",
+  "cerrada": true,
+  "recompensa_monedas": 100,
+  "precio": 200,
+  "requisitos_desbloqueo": {
+    "licencia_id": "license_a"
+  },
+  "nivel": 1,
+  "ruta": {
+    "puntos_ruta": [
+      {"x": 0, "y": 0, "anchura_m": 14, "superficie_id": "asfalto"},
+      {"x": 160, "y": -4, "anchura_m": 14, "superficie_id": "asfalto"},
+      {"x": 320, "y": -8, "anchura_m": 14, "superficie_id": "asfalto"},
+      {"x": 480, "y": -10, "anchura_m": 13, "superficie_id": "asfalto"},
+      {"x": 640, "y": -8, "anchura_m": 13, "superficie_id": "asfalto"},
+      {"x": 790, "y": 4, "anchura_m": 13, "superficie_id": "asfalto"},
+      {"x": 910, "y": 38, "anchura_m": 12, "superficie_id": "asfalto_rugoso"},
+      {"x": 1005, "y": 98, "anchura_m": 12, "superficie_id": "asfalto_rugoso"},
+      {"x": 1070, "y": 182, "anchura_m": 13, "superficie_id": "asfalto"},
+      {"x": 1100, "y": 285, "anchura_m": 13, "superficie_id": "asfalto"},
+      {"x": 1090, "y": 395, "anchura_m": 13, "superficie_id": "asfalto"},
+      {"x": 1040, "y": 495, "anchura_m": 12, "superficie_id": "asfalto"},
+      {"x": 955, "y": 575, "anchura_m": 12, "superficie_id": "asfalto_rugoso"},
+      {"x": 845, "y": 625, "anchura_m": 13, "superficie_id": "asfalto"},
+      {"x": 725, "y": 640, "anchura_m": 13, "superficie_id": "asfalto"},
+      {"x": 610, "y": 625, "anchura_m": 13, "superficie_id": "asfalto"},
+      {"x": 505, "y": 595, "anchura_m": 12, "superficie_id": "asfalto"},
+      {"x": 405, "y": 580, "anchura_m": 12, "superficie_id": "asfalto"},
+      {"x": 300, "y": 595, "anchura_m": 13, "superficie_id": "asfalto"},
+      {"x": 195, "y": 635, "anchura_m": 13, "superficie_id": "asfalto_rugoso"},
+      {"x": 85, "y": 665, "anchura_m": 13, "superficie_id": "asfalto"},
+      {"x": -30, "y": 670, "anchura_m": 14, "superficie_id": "asfalto"},
+      {"x": -145, "y": 645, "anchura_m": 13, "superficie_id": "asfalto"},
+      {"x": -250, "y": 590, "anchura_m": 13, "superficie_id": "asfalto"},
+      {"x": -335, "y": 505, "anchura_m": 12, "superficie_id": "asfalto_rugoso"},
+      {"x": -395, "y": 400, "anchura_m": 12, "superficie_id": "asfalto"},
+      {"x": -425, "y": 285, "anchura_m": 13, "superficie_id": "asfalto"},
+      {"x": -420, "y": 170, "anchura_m": 13, "superficie_id": "asfalto"},
+      {"x": -380, "y": 65, "anchura_m": 13, "superficie_id": "asfalto"},
+      {"x": -305, "y": -15, "anchura_m": 12, "superficie_id": "asfalto_rugoso"},
+      {"x": -210, "y": -60, "anchura_m": 12, "superficie_id": "asfalto"},
+      {"x": -120, "y": -55, "anchura_m": 13, "superficie_id": "asfalto"},
+      {"x": -65, "y": -25, "anchura_m": 13, "superficie_id": "asfalto"},
+      {"x": -35, "y": -8, "anchura_m": 14, "superficie_id": "asfalto"},
+      {"x": -16, "y": -3, "anchura_m": 14, "superficie_id": "asfalto"},
+      {"x": -6, "y": -1, "anchura_m": 14, "superficie_id": "asfalto"}
+    ]
+  },
+  "vueltas_por_defecto": 3,
+  "zona_escape": {
+    "anchura_m": 6.0
+  },
+  "entorno_id": "futurista",
+  "categorias_vehiculos_recomendadas": [
+    "compacto",
+    "deportivo",
+    "superdeportivo",
+    "kart"
+  ]
+}
