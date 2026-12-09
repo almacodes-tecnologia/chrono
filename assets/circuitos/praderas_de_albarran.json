@@ -1,0 +1,69 @@
+{
+  "id": "praderas_de_albarran",
+  "nombre": "Praderas de Albarrán",
+  "pais": "España",
+  "descripcion": "Ruta rural entre campos abiertos, caminos de tierra, zonas de hierba y tramos de barro que dificultan la conducción.",
+  "categoria": "punto_a_punto",
+  "modalidad": "punto_a_punto",
+  "cerrada": false,
+  "recompensa_monedas": 100,
+  "precio": 0,
+  "requisitos_desbloqueo": {
+    "licencia_id": null
+  },
+  "nivel": 1,
+  "ruta": {
+    "puntos_ruta": [
+      {"x": 0, "y": 0, "anchura_m": 13, "superficie_id": "tierra"},
+      {"x": 95, "y": -65, "anchura_m": 13, "superficie_id": "tierra"},
+      {"x": 185, "y": -155, "anchura_m": 12, "superficie_id": "hierba"},
+      {"x": 295, "y": -215, "anchura_m": 12, "superficie_id": "hierba"},
+      {"x": 415, "y": -190, "anchura_m": 11, "superficie_id": "barro"},
+      {"x": 510, "y": -115, "anchura_m": 11, "superficie_id": "barro"},
+      {"x": 575, "y": -15, "anchura_m": 12, "superficie_id": "tierra"},
+      {"x": 595, "y": 95, "anchura_m": 12, "superficie_id": "tierra"},
+      {"x": 555, "y": 205, "anchura_m": 11, "superficie_id": "hierba"},
+      {"x": 465, "y": 285, "anchura_m": 10, "superficie_id": "barro"},
+      {"x": 355, "y": 335, "anchura_m": 11, "superficie_id": "barro"},
+      {"x": 245, "y": 395, "anchura_m": 12, "superficie_id": "tierra"},
+      {"x": 165, "y": 485, "anchura_m": 12, "superficie_id": "tierra"},
+      {"x": 135, "y": 595, "anchura_m": 11, "superficie_id": "hierba"},
+      {"x": 165, "y": 705, "anchura_m": 11, "superficie_id": "hierba"},
+      {"x": 255, "y": 785, "anchura_m": 10, "superficie_id": "barro"},
+      {"x": 365, "y": 825, "anchura_m": 11, "superficie_id": "tierra"},
+      {"x": 485, "y": 815, "anchura_m": 12, "superficie_id": "tierra"},
+      {"x": 595, "y": 765, "anchura_m": 12, "superficie_id": "hierba"},
+      {"x": 695, "y": 695, "anchura_m": 11, "superficie_id": "barro"},
+      {"x": 795, "y": 635, "anchura_m": 11, "superficie_id": "barro"},
+      {"x": 905, "y": 605, "anchura_m": 12, "superficie_id": "tierra"},
+      {"x": 1020, "y": 625, "anchura_m": 12, "superficie_id": "tierra"},
+      {"x": 1125, "y": 685, "anchura_m": 11, "superficie_id": "hierba"},
+      {"x": 1215, "y": 765, "anchura_m": 10, "superficie_id": "barro"},
+      {"x": 1320, "y": 825, "anchura_m": 11, "superficie_id": "tierra"},
+      {"x": 1435, "y": 845, "anchura_m": 12, "superficie_id": "tierra"},
+      {"x": 1545, "y": 805, "anchura_m": 12, "superficie_id": "hierba"},
+      {"x": 1645, "y": 725, "anchura_m": 11, "superficie_id": "barro"},
+      {"x": 1735, "y": 635, "anchura_m": 11, "superficie_id": "barro"},
+      {"x": 1835, "y": 565, "anchura_m": 12, "superficie_id": "tierra"},
+      {"x": 1950, "y": 535, "anchura_m": 12, "superficie_id": "tierra"},
+      {"x": 2065, "y": 555, "anchura_m": 11, "superficie_id": "hierba"},
+      {"x": 2175, "y": 615, "anchura_m": 11, "superficie_id": "hierba"},
+      {"x": 2285, "y": 675, "anchura_m": 10, "superficie_id": "barro"},
+      {"x": 2405, "y": 695, "anchura_m": 11, "superficie_id": "tierra"},
+      {"x": 2525, "y": 665, "anchura_m": 12, "superficie_id": "tierra"},
+      {"x": 2635, "y": 605, "anchura_m": 12, "superficie_id": "hierba"},
+      {"x": 2745, "y": 555, "anchura_m": 13, "superficie_id": "barro"},
+      {"x": 2860, "y": 535, "anchura_m": 14, "superficie_id": "tierra"}
+    ]
+  },
+  "zona_escape": {
+    "anchura_m": 6.0
+  },
+  "entorno_id": "campo",
+  "categorias_vehiculos_recomendadas": [
+    "tractor",
+    "todoterreno",
+    "rally",
+    "camion"
+  ]
+}
