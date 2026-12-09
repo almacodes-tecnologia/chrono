@@ -1,0 +1,68 @@
+{
+  "id": "dunas_de_erg_chebbi",
+  "nombre": "Dunas de Erg Chebbi",
+  "pais": "Marruecos",
+  "descripcion": "Extensa travesía desértica sobre mar de arena con giros amplios, cambios de rasante y un breve afloramiento rocoso en pleno recorrido.",
+  "categoria": "punto_a_punto",
+  "modalidad": "punto_a_punto",
+  "cerrada": false,
+  "recompensa_monedas": 130,
+  "precio": 0,
+  "requisitos_desbloqueo": {
+    "licencia_id": null
+  },
+  "nivel": 1,
+  "ruta": {
+    "puntos_ruta": [
+      {"x": 0, "y": 0, "anchura_m": 14, "superficie_id": "arena"},
+      {"x": -115, "y": -95, "anchura_m": 14, "superficie_id": "arena"},
+      {"x": -245, "y": -175, "anchura_m": 13, "superficie_id": "arena"},
+      {"x": -395, "y": -225, "anchura_m": 13, "superficie_id": "arena"},
+      {"x": -555, "y": -235, "anchura_m": 14, "superficie_id": "arena"},
+      {"x": -710, "y": -195, "anchura_m": 12, "superficie_id": "arena"},
+      {"x": -835, "y": -115, "anchura_m": 11, "superficie_id": "arena"},
+      {"x": -925, "y": -5, "anchura_m": 12, "superficie_id": "arena"},
+      {"x": -975, "y": 135, "anchura_m": 13, "superficie_id": "arena"},
+      {"x": -985, "y": 290, "anchura_m": 13, "superficie_id": "arena"},
+      {"x": -955, "y": 445, "anchura_m": 14, "superficie_id": "arena"},
+      {"x": -875, "y": 585, "anchura_m": 12, "superficie_id": "arena"},
+      {"x": -755, "y": 695, "anchura_m": 11, "superficie_id": "arena"},
+      {"x": -605, "y": 765, "anchura_m": 13, "superficie_id": "arena"},
+      {"x": -445, "y": 790, "anchura_m": 14, "superficie_id": "arena"},
+      {"x": -285, "y": 775, "anchura_m": 14, "superficie_id": "arena"},
+      {"x": -135, "y": 725, "anchura_m": 13, "superficie_id": "arena"},
+      {"x": 5, "y": 655, "anchura_m": 12, "superficie_id": "arena"},
+      {"x": 135, "y": 585, "anchura_m": 11, "superficie_id": "roca"},
+      {"x": 265, "y": 535, "anchura_m": 11, "superficie_id": "roca"},
+      {"x": 415, "y": 515, "anchura_m": 13, "superficie_id": "arena"},
+      {"x": 565, "y": 545, "anchura_m": 14, "superficie_id": "arena"},
+      {"x": 705, "y": 615, "anchura_m": 13, "superficie_id": "arena"},
+      {"x": 825, "y": 715, "anchura_m": 12, "superficie_id": "arena"},
+      {"x": 915, "y": 835, "anchura_m": 11, "superficie_id": "arena"},
+      {"x": 965, "y": 975, "anchura_m": 12, "superficie_id": "arena"},
+      {"x": 975, "y": 1125, "anchura_m": 13, "superficie_id": "arena"},
+      {"x": 935, "y": 1275, "anchura_m": 12, "superficie_id": "arena"},
+      {"x": 855, "y": 1405, "anchura_m": 12, "superficie_id": "arena"},
+      {"x": 745, "y": 1505, "anchura_m": 13, "superficie_id": "arena"},
+      {"x": 615, "y": 1575, "anchura_m": 14, "superficie_id": "arena"},
+      {"x": 475, "y": 1615, "anchura_m": 14, "superficie_id": "arena"},
+      {"x": 335, "y": 1665, "anchura_m": 13, "superficie_id": "arena"},
+      {"x": 205, "y": 1745, "anchura_m": 12, "superficie_id": "arena"},
+      {"x": 95, "y": 1855, "anchura_m": 12, "superficie_id": "arena"},
+      {"x": 5, "y": 1985, "anchura_m": 13, "superficie_id": "arena"},
+      {"x": -65, "y": 2125, "anchura_m": 14, "superficie_id": "arena"},
+      {"x": -115, "y": 2275, "anchura_m": 14, "superficie_id": "arena"},
+      {"x": -145, "y": 2430, "anchura_m": 15, "superficie_id": "arena"}
+    ]
+  },
+  "zona_escape": {
+    "anchura_m": 6.0
+  },
+  "entorno_id": "desierto",
+  "categorias_vehiculos_recomendadas": [
+    "todoterreno",
+    "rally",
+    "camion",
+    "tractor"
+  ]
+}
