@@ -1,0 +1,55 @@
+{
+  "id": "paso_de_las_cumbres_humedas",
+  "nombre": "Paso de las Cumbres Húmedas",
+  "pais": "Andorra",
+  "descripcion": "Tramo técnico de alta montaña con giros cerrados, cambios de rasante y zonas de barro que castigan la trazada.",
+  "categoria": "punto_a_punto",
+  "modalidad": "punto_a_punto",
+  "cerrada": false,
+  "recompensa_monedas": 120,
+  "precio": 0,
+  "requisitos_desbloqueo": {
+    "licencia_id": null
+  },
+  "nivel": 1,
+  "ruta": {
+    "puntos_ruta": [
+      {"x": 0, "y": 0, "anchura_m": 9, "superficie_id": "tierra"},
+      {"x": 85, "y": -65, "anchura_m": 9, "superficie_id": "tierra"},
+      {"x": 140, "y": -165, "anchura_m": 9, "superficie_id": "tierra"},
+      {"x": 115, "y": -275, "anchura_m": 9, "superficie_id": "barro"},
+      {"x": 20, "y": -325, "anchura_m": 9, "superficie_id": "tierra"},
+      {"x": -55, "y": -265, "anchura_m": 9, "superficie_id": "tierra"},
+      {"x": -145, "y": -320, "anchura_m": 9, "superficie_id": "tierra"},
+      {"x": -185, "y": -435, "anchura_m": 9, "superficie_id": "barro"},
+      {"x": -115, "y": -535, "anchura_m": 9, "superficie_id": "tierra"},
+      {"x": 15, "y": -575, "anchura_m": 9, "superficie_id": "tierra"},
+      {"x": 135, "y": -515, "anchura_m": 9, "superficie_id": "tierra"},
+      {"x": 215, "y": -415, "anchura_m": 9, "superficie_id": "tierra"},
+      {"x": 325, "y": -385, "anchura_m": 9, "superficie_id": "barro"},
+      {"x": 425, "y": -455, "anchura_m": 9, "superficie_id": "tierra"},
+      {"x": 455, "y": -575, "anchura_m": 9, "superficie_id": "tierra"},
+      {"x": 385, "y": -685, "anchura_m": 9, "superficie_id": "tierra"},
+      {"x": 285, "y": -755, "anchura_m": 9, "superficie_id": "tierra"},
+      {"x": 265, "y": -875, "anchura_m": 9, "superficie_id": "barro"},
+      {"x": 345, "y": -975, "anchura_m": 9, "superficie_id": "tierra"},
+      {"x": 475, "y": -1005, "anchura_m": 9, "superficie_id": "tierra"},
+      {"x": 595, "y": -945, "anchura_m": 9, "superficie_id": "tierra"},
+      {"x": 665, "y": -835, "anchura_m": 9, "superficie_id": "tierra"},
+      {"x": 775, "y": -795, "anchura_m": 9, "superficie_id": "barro"},
+      {"x": 885, "y": -855, "anchura_m": 9, "superficie_id": "tierra"},
+      {"x": 945, "y": -965, "anchura_m": 9, "superficie_id": "tierra"},
+      {"x": 1055, "y": -1035, "anchura_m": 9, "superficie_id": "tierra"}
+    ]
+  },
+  "zona_escape": {
+    "anchura_m": 4.5
+  },
+  "entorno_id": "montana",
+  "categorias_vehiculos_recomendadas": [
+    "rally",
+    "todoterreno",
+    "buggy",
+    "motocicleta"
+  ]
+}
