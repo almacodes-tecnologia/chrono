@@ -1,0 +1,49 @@
+{
+  "id": "sendero_de_kvaloya",
+  "nombre": "Sendero de Kvaløya",
+  "pais": "Noruega",
+  "descripcion": "Recorrido invernal entre paisajes nevados, con tramos de nieve compactada y peligrosas placas de hielo.",
+  "categoria": "punto_a_punto",
+  "modalidad": "punto_a_punto",
+  "cerrada": false,
+  "recompensa_monedas": 100,
+  "precio": 0,
+  "requisitos_desbloqueo": {
+    "licencia_id": null
+  },
+  "nivel": 1,
+  "ruta": {
+    "puntos_ruta": [
+      {"x": 0, "y": 0, "anchura_m": 16, "superficie_id": "nieve"},
+      {"x": -115, "y": -35, "anchura_m": 16, "superficie_id": "nieve"},
+      {"x": -225, "y": 15, "anchura_m": 15, "superficie_id": "hielo"},
+      {"x": -330, "y": 95, "anchura_m": 14, "superficie_id": "hielo"},
+      {"x": -445, "y": 130, "anchura_m": 15, "superficie_id": "nieve"},
+      {"x": -560, "y": 85, "anchura_m": 15, "superficie_id": "nieve"},
+      {"x": -665, "y": -15, "anchura_m": 14, "superficie_id": "hielo"},
+      {"x": -770, "y": -95, "anchura_m": 14, "superficie_id": "hielo"},
+      {"x": -885, "y": -75, "anchura_m": 15, "superficie_id": "nieve"},
+      {"x": -995, "y": 10, "anchura_m": 15, "superficie_id": "nieve"},
+      {"x": -1105, "y": 75, "anchura_m": 15, "superficie_id": "nieve"},
+      {"x": -1220, "y": 55, "anchura_m": 14, "superficie_id": "hielo"},
+      {"x": -1330, "y": -25, "anchura_m": 14, "superficie_id": "hielo"},
+      {"x": -1440, "y": -110, "anchura_m": 15, "superficie_id": "nieve"},
+      {"x": -1555, "y": -135, "anchura_m": 15, "superficie_id": "nieve"},
+      {"x": -1670, "y": -85, "anchura_m": 14, "superficie_id": "hielo"},
+      {"x": -1775, "y": 5, "anchura_m": 14, "superficie_id": "hielo"},
+      {"x": -1885, "y": 80, "anchura_m": 15, "superficie_id": "nieve"},
+      {"x": -2000, "y": 105, "anchura_m": 15, "superficie_id": "nieve"},
+      {"x": -2115, "y": 65, "anchura_m": 16, "superficie_id": "nieve"},
+      {"x": -2225, "y": 35, "anchura_m": 16, "superficie_id": "nieve"}
+    ]
+  },
+  "zona_escape": {
+    "anchura_m": 7.0
+  },
+  "entorno_id": "nieve",
+  "categorias_vehiculos_recomendadas": [
+    "rally",
+    "todoterreno",
+    "motocicleta"
+  ]
+}
