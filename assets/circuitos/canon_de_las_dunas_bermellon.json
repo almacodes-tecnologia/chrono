@@ -1,0 +1,72 @@
+{
+  "id": "canon_de_las_dunas_bermellon",
+  "nombre": "Cañón de las Dunas Bermellón",
+  "pais": "Namibia",
+  "descripcion": "Travesía rápida sobre dunas de arena rojiza de grano fino con crestas abiertas y un breve afloramiento de roca roja en mitad del desierto.",
+  "categoria": "punto_a_punto",
+  "modalidad": "punto_a_punto",
+  "cerrada": false,
+  "recompensa_monedas": 140,
+  "precio": 0,
+  "requisitos_desbloqueo": {
+    "licencia_id": null
+  },
+  "nivel": 1,
+  "ruta": {
+    "puntos_ruta": [
+      {"x": 0, "y": 0, "anchura_m": 15, "superficie_id": "arena"},
+      {"x": 155, "y": 25, "anchura_m": 15, "superficie_id": "arena"},
+      {"x": 310, "y": 60, "anchura_m": 16, "superficie_id": "arena"},
+      {"x": 465, "y": 115, "anchura_m": 16, "superficie_id": "arena"},
+      {"x": 615, "y": 195, "anchura_m": 15, "superficie_id": "arena"},
+      {"x": 745, "y": 305, "anchura_m": 14, "superficie_id": "arena"},
+      {"x": 845, "y": 440, "anchura_m": 14, "superficie_id": "arena"},
+      {"x": 905, "y": 595, "anchura_m": 13, "superficie_id": "arena"},
+      {"x": 920, "y": 760, "anchura_m": 13, "superficie_id": "arena"},
+      {"x": 890, "y": 925, "anchura_m": 14, "superficie_id": "arena"},
+      {"x": 815, "y": 1075, "anchura_m": 14, "superficie_id": "arena"},
+      {"x": 695, "y": 1205, "anchura_m": 13, "superficie_id": "arena"},
+      {"x": 545, "y": 1305, "anchura_m": 14, "superficie_id": "arena"},
+      {"x": 380, "y": 1375, "anchura_m": 14, "superficie_id": "arena"},
+      {"x": 205, "y": 1415, "anchura_m": 15, "superficie_id": "arena"},
+      {"x": 25, "y": 1425, "anchura_m": 15, "superficie_id": "arena"},
+      {"x": -155, "y": 1405, "anchura_m": 14, "superficie_id": "arena"},
+      {"x": -325, "y": 1355, "anchura_m": 14, "superficie_id": "arena"},
+      {"x": -485, "y": 1385, "anchura_m": 13, "superficie_id": "roca"},
+      {"x": -625, "y": 1465, "anchura_m": 13, "superficie_id": "roca"},
+      {"x": -725, "y": 1585, "anchura_m": 13, "superficie_id": "roca"},
+      {"x": -775, "y": 1735, "anchura_m": 13, "superficie_id": "roca"},
+      {"x": -765, "y": 1895, "anchura_m": 14, "superficie_id": "arena"},
+      {"x": -705, "y": 2045, "anchura_m": 14, "superficie_id": "arena"},
+      {"x": -595, "y": 2175, "anchura_m": 15, "superficie_id": "arena"},
+      {"x": -455, "y": 2275, "anchura_m": 15, "superficie_id": "arena"},
+      {"x": -295, "y": 2345, "anchura_m": 16, "superficie_id": "arena"},
+      {"x": -125, "y": 2385, "anchura_m": 16, "superficie_id": "arena"},
+      {"x": 50, "y": 2395, "anchura_m": 15, "superficie_id": "arena"},
+      {"x": 225, "y": 2375, "anchura_m": 15, "superficie_id": "arena"},
+      {"x": 395, "y": 2325, "anchura_m": 14, "superficie_id": "arena"},
+      {"x": 555, "y": 2255, "anchura_m": 14, "superficie_id": "arena"},
+      {"x": 705, "y": 2165, "anchura_m": 13, "superficie_id": "arena"},
+      {"x": 855, "y": 2075, "anchura_m": 13, "superficie_id": "arena"},
+      {"x": 1015, "y": 2015, "anchura_m": 14, "superficie_id": "arena"},
+      {"x": 1185, "y": 1995, "anchura_m": 14, "superficie_id": "arena"},
+      {"x": 1355, "y": 2015, "anchura_m": 15, "superficie_id": "arena"},
+      {"x": 1515, "y": 2065, "anchura_m": 15, "superficie_id": "arena"},
+      {"x": 1665, "y": 2135, "anchura_m": 15, "superficie_id": "arena"},
+      {"x": 1805, "y": 2225, "anchura_m": 16, "superficie_id": "arena"},
+      {"x": 1935, "y": 2325, "anchura_m": 16, "superficie_id": "arena"},
+      {"x": 2065, "y": 2435, "anchura_m": 16, "superficie_id": "arena"},
+      {"x": 2195, "y": 2555, "anchura_m": 16, "superficie_id": "arena"}
+    ]
+  },
+  "zona_escape": {
+    "anchura_m": 7.0
+  },
+  "entorno_id": "dunas_rojas",
+  "categorias_vehiculos_recomendadas": [
+    "todoterreno",
+    "buggy",
+    "rally",
+    "camion"
+  ]
+}
