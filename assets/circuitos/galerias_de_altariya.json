@@ -1,0 +1,56 @@
+{
+  "id": "galerias_de_altamira_sur",
+  "nombre": "Galerías de Altamira Sur",
+  "pais": "España",
+  "descripcion": "Ruta subterránea entre galerías naturales y formaciones rocosas. Un recorrido irregular donde la roca y la tierra dominan el trazado.",
+  "categoria": "punto_a_punto",
+  "modalidad": "punto_a_punto",
+  "cerrada": false,
+  "recompensa_monedas": 100,
+  "precio": 0,
+  "requisitos_desbloqueo": {
+    "licencia_id": null
+  },
+  "nivel": 1,
+  "ruta": {
+    "puntos_ruta": [
+      {"x": 0, "y": 0, "anchura_m": 15, "superficie_id": "roca"},
+      {"x": -18, "y": -115, "anchura_m": 15, "superficie_id": "tierra"},
+      {"x": -5, "y": -230, "anchura_m": 14, "superficie_id": "roca"},
+      {"x": 16, "y": -345, "anchura_m": 14, "superficie_id": "tierra"},
+      {"x": 4, "y": -460, "anchura_m": 13, "superficie_id": "roca"},
+      {"x": -15, "y": -575, "anchura_m": 13, "superficie_id": "tierra"},
+      {"x": 10, "y": -690, "anchura_m": 14, "superficie_id": "roca"},
+      {"x": 38, "y": -805, "anchura_m": 14, "superficie_id": "tierra"},
+      {"x": 78, "y": -915, "anchura_m": 13, "superficie_id": "roca"},
+      {"x": 135, "y": -1015, "anchura_m": 13, "superficie_id": "tierra"},
+      {"x": 210, "y": -1095, "anchura_m": 14, "superficie_id": "roca"},
+      {"x": 300, "y": -1150, "anchura_m": 14, "superficie_id": "tierra"},
+      {"x": 400, "y": -1175, "anchura_m": 15, "superficie_id": "roca"},
+      {"x": 505, "y": -1165, "anchura_m": 15, "superficie_id": "tierra"},
+      {"x": 605, "y": -1120, "anchura_m": 14, "superficie_id": "roca"},
+      {"x": 695, "y": -1045, "anchura_m": 14, "superficie_id": "tierra"},
+      {"x": 765, "y": -945, "anchura_m": 13, "superficie_id": "roca"},
+      {"x": 815, "y": -835, "anchura_m": 13, "superficie_id": "tierra"},
+      {"x": 840, "y": -720, "anchura_m": 14, "superficie_id": "roca"},
+      {"x": 825, "y": -605, "anchura_m": 14, "superficie_id": "tierra"},
+      {"x": 850, "y": -490, "anchura_m": 14, "superficie_id": "roca"},
+      {"x": 820, "y": -375, "anchura_m": 13, "superficie_id": "tierra"},
+      {"x": 842, "y": -260, "anchura_m": 14, "superficie_id": "roca"},
+      {"x": 870, "y": -145, "anchura_m": 14, "superficie_id": "tierra"},
+      {"x": 845, "y": -30, "anchura_m": 15, "superficie_id": "roca"},
+      {"x": 865, "y": 85, "anchura_m": 15, "superficie_id": "tierra"},
+      {"x": 895, "y": 200, "anchura_m": 15, "superficie_id": "roca"},
+      {"x": 920, "y": 315, "anchura_m": 16, "superficie_id": "tierra"}
+    ]
+  },
+  "zona_escape": {
+    "anchura_m": 4.0
+  },
+  "entorno_id": "cuevas",
+  "categorias_vehiculos_recomendadas": [
+    "todoterreno",
+    "buggy",
+    "rally"
+  ]
+}
