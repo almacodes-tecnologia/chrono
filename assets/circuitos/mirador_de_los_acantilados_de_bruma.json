@@ -1,0 +1,73 @@
+{
+  "id": "mirador_de_los_acantilados_de_bruma",
+  "nombre": "Mirador de los Acantilados de Bruma",
+  "pais": "Portugal",
+  "descripcion": "Ruta costera técnica entre miradores y cortados sobre el mar, con giros cerrados, chicanes asimétricas y cambios constantes de adherencia.",
+  "categoria": "punto_a_punto",
+  "modalidad": "punto_a_punto",
+  "cerrada": false,
+  "recompensa_monedas": 140,
+  "precio": 0,
+  "requisitos_desbloqueo": {
+    "licencia_id": null
+  },
+  "nivel": 1,
+  "ruta": {
+    "puntos_ruta": [
+      {"x": 0, "y": 0, "anchura_m": 12, "superficie_id": "asfalto"},
+      {"x": 115, "y": -55, "anchura_m": 12, "superficie_id": "asfalto"},
+      {"x": 185, "y": -155, "anchura_m": 12, "superficie_id": "asfalto_rugoso"},
+      {"x": 165, "y": -275, "anchura_m": 12, "superficie_id": "asfalto_rugoso"},
+      {"x": 65, "y": -345, "anchura_m": 12, "superficie_id": "asfalto"},
+      {"x": -45, "y": -315, "anchura_m": 12, "superficie_id": "asfalto"},
+      {"x": -135, "y": -385, "anchura_m": 12, "superficie_id": "asfalto_rugoso"},
+      {"x": -165, "y": -505, "anchura_m": 12, "superficie_id": "asfalto"},
+      {"x": -85, "y": -605, "anchura_m": 12, "superficie_id": "asfalto"},
+      {"x": 45, "y": -635, "anchura_m": 12, "superficie_id": "asfalto_rugoso"},
+      {"x": 165, "y": -575, "anchura_m": 12, "superficie_id": "asfalto"},
+      {"x": 255, "y": -475, "anchura_m": 12, "superficie_id": "asfalto"},
+      {"x": 365, "y": -445, "anchura_m": 12, "superficie_id": "asfalto_rugoso"},
+      {"x": 465, "y": -515, "anchura_m": 12, "superficie_id": "asfalto_rugoso"},
+      {"x": 495, "y": -635, "anchura_m": 12, "superficie_id": "asfalto"},
+      {"x": 425, "y": -745, "anchura_m": 12, "superficie_id": "asfalto"},
+      {"x": 315, "y": -815, "anchura_m": 12, "superficie_id": "asfalto_rugoso"},
+      {"x": 285, "y": -935, "anchura_m": 12, "superficie_id": "asfalto"},
+      {"x": 365, "y": -1035, "anchura_m": 12, "superficie_id": "asfalto"},
+      {"x": 495, "y": -1065, "anchura_m": 12, "superficie_id": "asfalto_rugoso"},
+      {"x": 625, "y": -1005, "anchura_m": 12, "superficie_id": "asfalto"},
+      {"x": 715, "y": -895, "anchura_m": 12, "superficie_id": "asfalto"},
+      {"x": 825, "y": -855, "anchura_m": 12, "superficie_id": "asfalto_rugoso"},
+      {"x": 935, "y": -915, "anchura_m": 12, "superficie_id": "asfalto_rugoso"},
+      {"x": 985, "y": -1025, "anchura_m": 12, "superficie_id": "asfalto"},
+      {"x": 945, "y": -1145, "anchura_m": 12, "superficie_id": "asfalto"},
+      {"x": 845, "y": -1225, "anchura_m": 12, "superficie_id": "asfalto_rugoso"},
+      {"x": 725, "y": -1265, "anchura_m": 12, "superficie_id": "asfalto"},
+      {"x": 665, "y": -1365, "anchura_m": 12, "superficie_id": "asfalto"},
+      {"x": 695, "y": -1485, "anchura_m": 12, "superficie_id": "asfalto_rugoso"},
+      {"x": 795, "y": -1575, "anchura_m": 12, "superficie_id": "asfalto"},
+      {"x": 925, "y": -1605, "anchura_m": 12, "superficie_id": "asfalto"},
+      {"x": 1055, "y": -1565, "anchura_m": 12, "superficie_id": "asfalto_rugoso"},
+      {"x": 1155, "y": -1475, "anchura_m": 12, "superficie_id": "asfalto"},
+      {"x": 1265, "y": -1435, "anchura_m": 12, "superficie_id": "asfalto"},
+      {"x": 1375, "y": -1495, "anchura_m": 12, "superficie_id": "asfalto_rugoso"},
+      {"x": 1435, "y": -1605, "anchura_m": 12, "superficie_id": "asfalto_rugoso"},
+      {"x": 1405, "y": -1725, "anchura_m": 12, "superficie_id": "asfalto"},
+      {"x": 1315, "y": -1815, "anchura_m": 12, "superficie_id": "asfalto"},
+      {"x": 1275, "y": -1925, "anchura_m": 12, "superficie_id": "asfalto_rugoso"},
+      {"x": 1335, "y": -2035, "anchura_m": 12, "superficie_id": "asfalto"},
+      {"x": 1445, "y": -2095, "anchura_m": 12, "superficie_id": "asfalto"},
+      {"x": 1575, "y": -2085, "anchura_m": 12, "superficie_id": "asfalto_rugoso"},
+      {"x": 1685, "y": -2015, "anchura_m": 12, "superficie_id": "asfalto"},
+      {"x": 1785, "y": -1935, "anchura_m": 12, "superficie_id": "asfalto"}
+    ]
+  },
+  "zona_escape": {
+    "anchura_m": 5.0
+  },
+  "entorno_id": "parque_costero",
+  "categorias_vehiculos_recomendadas": [
+    "rally",
+    "todoterreno",
+    "motocicleta"
+  ]
+}
