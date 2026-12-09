@@ -1,0 +1,173 @@
+{
+  "id": "gran_parque_del_sol",
+  "nombre": "Gran Parque del Sol",
+  "pais": "España",
+  "descripcion": "Circuito de iniciación rápido y legible, con curvas amplias y asfalto uniforme.",
+  "categoria": "circuito",
+  "modalidad": "vueltas",
+  "cerrada": true,
+  "recompensa_monedas": 100,
+  "precio": 0,
+  "requisitos_desbloqueo": {
+    "licencia_id": null
+  },
+  "nivel": 1,
+  "ruta": {
+    "puntos_ruta": [
+      {
+        "x": 0,
+        "y": 0,
+        "anchura_m": 14,
+        "superficie_id": "asfalto"
+      },
+      {
+        "x": 95,
+        "y": -5,
+        "anchura_m": 14,
+        "superficie_id": "asfalto"
+      },
+      {
+        "x": 185,
+        "y": -10,
+        "anchura_m": 13,
+        "superficie_id": "asfalto"
+      },
+      {
+        "x": 265,
+        "y": 4,
+        "anchura_m": 13,
+        "superficie_id": "asfalto"
+      },
+      {
+        "x": 335,
+        "y": 28,
+        "anchura_m": 12,
+        "superficie_id": "asfalto_rugoso"
+      },
+      {
+        "x": 390,
+        "y": 68,
+        "anchura_m": 11,
+        "superficie_id": "asfalto_rugoso"
+      },
+      {
+        "x": 428,
+        "y": 120,
+        "anchura_m": 12,
+        "superficie_id": "asfalto"
+      },
+      {
+        "x": 446,
+        "y": 178,
+        "anchura_m": 12,
+        "superficie_id": "asfalto"
+      },
+      {
+        "x": 442,
+        "y": 238,
+        "anchura_m": 11,
+        "superficie_id": "asfalto"
+      },
+      {
+        "x": 412,
+        "y": 292,
+        "anchura_m": 11,
+        "superficie_id": "asfalto"
+      },
+      {
+        "x": 362,
+        "y": 336,
+        "anchura_m": 12,
+        "superficie_id": "asfalto"
+      },
+      {
+        "x": 302,
+        "y": 364,
+        "anchura_m": 13,
+        "superficie_id": "asfalto"
+      },
+      {
+        "x": 235,
+        "y": 380,
+        "anchura_m": 13,
+        "superficie_id": "asfalto"
+      },
+      {
+        "x": 165,
+        "y": 378,
+        "anchura_m": 13,
+        "superficie_id": "asfalto"
+      },
+      {
+        "x": 95,
+        "y": 364,
+        "anchura_m": 12,
+        "superficie_id": "asfalto"
+      },
+      {
+        "x": 32,
+        "y": 336,
+        "anchura_m": 11,
+        "superficie_id": "asfalto_rugoso"
+      },
+      {
+        "x": -22,
+        "y": 292,
+        "anchura_m": 10,
+        "superficie_id": "asfalto_rugoso"
+      },
+      {
+        "x": -54,
+        "y": 238,
+        "anchura_m": 11,
+        "superficie_id": "asfalto"
+      },
+      {
+        "x": -70,
+        "y": 180,
+        "anchura_m": 11,
+        "superficie_id": "asfalto"
+      },
+      {
+        "x": -66,
+        "y": 122,
+        "anchura_m": 12,
+        "superficie_id": "asfalto"
+      },
+      {
+        "x": -48,
+        "y": 68,
+        "anchura_m": 12,
+        "superficie_id": "asfalto"
+      },
+      {
+        "x": -24,
+        "y": 26,
+        "anchura_m": 13,
+        "superficie_id": "asfalto"
+      },
+      {
+        "x": -10,
+        "y": 8,
+        "anchura_m": 14,
+        "superficie_id": "asfalto"
+      },
+      {
+        "x": -2,
+        "y": 2,
+        "anchura_m": 14,
+        "superficie_id": "asfalto"
+      }
+    ]
+  },
+  "vueltas_por_defecto": 3,
+  "zona_escape": {
+    "anchura_m": 20.0
+  },
+  "entorno_id": "parque_costero",
+  "categorias_vehiculos_recomendadas": [
+    "compacto",
+    "deportivo",
+    "kart"
+  ]
+}
