@@ -1,0 +1,52 @@
+{
+  "id": "pradera_esmeralda",
+  "nombre": "Pradera Esmeralda",
+  "pais": "Reino Unido",
+  "descripcion": "Circuito entre praderas abiertas, con curvas amplias y algunas secciones de asfalto rugoso.",
+  "categoria": "circuito",
+  "modalidad": "vueltas",
+  "cerrada": true,
+  "recompensa_monedas": 100,
+  "precio": 0,
+  "requisitos_desbloqueo": {
+    "licencia_id": "license_a"
+  },
+  "nivel": 1,
+  "ruta": {
+    "puntos_ruta": [
+      {"x": 0, "y": 0, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 140, "y": -8, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 280, "y": -14, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 420, "y": -10, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 540, "y": 15, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 635, "y": 70, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": 695, "y": 155, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": 710, "y": 255, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 680, "y": 355, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 610, "y": 435, "anchura_m": 11, "superficie_id": "asfalto"},
+      {"x": 510, "y": 480, "anchura_m": 11, "superficie_id": "asfalto"},
+      {"x": 405, "y": 485, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": 310, "y": 465, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": 225, "y": 465, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 140, "y": 495, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 45, "y": 505, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": -45, "y": 475, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": -125, "y": 410, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": -175, "y": 320, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": -190, "y": 215, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": -175, "y": 115, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": -125, "y": 35, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": -55, "y": 5, "anchura_m": 10, "superficie_id": "asfalto"}
+    ]
+  },
+  "vueltas_por_defecto": 3,
+  "zona_escape": {
+    "anchura_m": 3.0
+  },
+  "entorno_id": "pradera",
+  "categorias_vehiculos_recomendadas": [
+    "compacto",
+    "deportivo",
+    "kart"
+  ]
+}
