@@ -1,0 +1,60 @@
+{
+  "id": "circuito_de_las_dunas_del_sur",
+  "nombre": "Circuito de las Dunas del Sur",
+  "pais": "Marruecos",
+  "descripcion": "Trazado extenso en pleno desierto entre dunas y pistas de apoyo, combinando secciones de arena suelta con tramos de asfalto rugoso.",
+  "categoria": "circuito",
+  "modalidad": "vueltas",
+  "cerrada": true,
+  "recompensa_monedas": 100,
+  "precio": 0,
+  "requisitos_desbloqueo": {
+    "licencia_id": "license_a"
+  },
+  "nivel": 1,
+  "ruta": {
+    "puntos_ruta": [
+      {"x": 0, "y": 0, "anchura_m": 15, "superficie_id": "asfalto_rugoso"},
+      {"x": 140, "y": -6, "anchura_m": 15, "superficie_id": "asfalto_rugoso"},
+      {"x": 280, "y": -15, "anchura_m": 14, "superficie_id": "arena"},
+      {"x": 415, "y": -5, "anchura_m": 14, "superficie_id": "arena"},
+      {"x": 540, "y": 32, "anchura_m": 13, "superficie_id": "asfalto_rugoso"},
+      {"x": 645, "y": 95, "anchura_m": 13, "superficie_id": "arena"},
+      {"x": 725, "y": 175, "anchura_m": 12, "superficie_id": "arena"},
+      {"x": 765, "y": 265, "anchura_m": 12, "superficie_id": "asfalto_rugoso"},
+      {"x": 755, "y": 355, "anchura_m": 13, "superficie_id": "arena"},
+      {"x": 700, "y": 430, "anchura_m": 13, "superficie_id": "arena"},
+      {"x": 615, "y": 475, "anchura_m": 13, "superficie_id": "asfalto_rugoso"},
+      {"x": 520, "y": 485, "anchura_m": 14, "superficie_id": "arena"},
+      {"x": 430, "y": 465, "anchura_m": 13, "superficie_id": "arena"},
+      {"x": 345, "y": 475, "anchura_m": 13, "superficie_id": "asfalto_rugoso"},
+      {"x": 265, "y": 520, "anchura_m": 12, "superficie_id": "arena"},
+      {"x": 185, "y": 580, "anchura_m": 12, "superficie_id": "arena"},
+      {"x": 95, "y": 625, "anchura_m": 13, "superficie_id": "asfalto_rugoso"},
+      {"x": 0, "y": 640, "anchura_m": 14, "superficie_id": "arena"},
+      {"x": -95, "y": 620, "anchura_m": 13, "superficie_id": "arena"},
+      {"x": -180, "y": 565, "anchura_m": 13, "superficie_id": "asfalto_rugoso"},
+      {"x": -245, "y": 485, "anchura_m": 12, "superficie_id": "arena"},
+      {"x": -285, "y": 390, "anchura_m": 12, "superficie_id": "arena"},
+      {"x": -295, "y": 290, "anchura_m": 13, "superficie_id": "asfalto_rugoso"},
+      {"x": -275, "y": 195, "anchura_m": 13, "superficie_id": "arena"},
+      {"x": -225, "y": 115, "anchura_m": 13, "superficie_id": "arena"},
+      {"x": -160, "y": 60, "anchura_m": 14, "superficie_id": "asfalto_rugoso"},
+      {"x": -115, "y": 32, "anchura_m": 14, "superficie_id": "arena"},
+      {"x": -75, "y": 15, "anchura_m": 15, "superficie_id": "asfalto_rugoso"},
+      {"x": -42, "y": 6, "anchura_m": 15, "superficie_id": "asfalto_rugoso"},
+      {"x": -20, "y": 2, "anchura_m": 15, "superficie_id": "arena"},
+      {"x": -8, "y": 1, "anchura_m": 15, "superficie_id": "asfalto_rugoso"}
+    ]
+  },
+  "vueltas_por_defecto": 3,
+  "zona_escape": {
+    "anchura_m": 4.0
+  },
+  "entorno_id": "desierto",
+  "categorias_vehiculos_recomendadas": [
+    "rally",
+    "todoterreno",
+    "motocicleta"
+  ]
+}
