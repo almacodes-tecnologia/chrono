@@ -1,0 +1,65 @@
+{
+  "id": "cornisa_de_punta_salada",
+  "nombre": "Cornisa de Punta Salada",
+  "pais": "España",
+  "descripcion": "Recorrido costero fluido por parque litoral, con curvas amplias y tramos enlazados que combinan asfalto firme y asfalto rugoso.",
+  "categoria": "punto_a_punto",
+  "modalidad": "punto_a_punto",
+  "cerrada": false,
+  "recompensa_monedas": 130,
+  "precio": 0,
+  "requisitos_desbloqueo": {
+    "licencia_id": null
+  },
+  "nivel": 1,
+  "ruta": {
+    "puntos_ruta": [
+      {"x": 0, "y": 0, "anchura_m": 13, "superficie_id": "asfalto"},
+      {"x": 145, "y": 20, "anchura_m": 13, "superficie_id": "asfalto"},
+      {"x": 285, "y": 75, "anchura_m": 13, "superficie_id": "asfalto"},
+      {"x": 405, "y": 165, "anchura_m": 13, "superficie_id": "asfalto"},
+      {"x": 495, "y": 285, "anchura_m": 13, "superficie_id": "asfalto_rugoso"},
+      {"x": 545, "y": 425, "anchura_m": 13, "superficie_id": "asfalto_rugoso"},
+      {"x": 555, "y": 575, "anchura_m": 13, "superficie_id": "asfalto_rugoso"},
+      {"x": 525, "y": 725, "anchura_m": 13, "superficie_id": "asfalto"},
+      {"x": 455, "y": 865, "anchura_m": 13, "superficie_id": "asfalto"},
+      {"x": 355, "y": 985, "anchura_m": 13, "superficie_id": "asfalto"},
+      {"x": 235, "y": 1085, "anchura_m": 13, "superficie_id": "asfalto"},
+      {"x": 105, "y": 1165, "anchura_m": 13, "superficie_id": "asfalto_rugoso"},
+      {"x": -25, "y": 1235, "anchura_m": 13, "superficie_id": "asfalto_rugoso"},
+      {"x": -145, "y": 1325, "anchura_m": 13, "superficie_id": "asfalto"},
+      {"x": -245, "y": 1445, "anchura_m": 13, "superficie_id": "asfalto"},
+      {"x": -315, "y": 1585, "anchura_m": 13, "superficie_id": "asfalto"},
+      {"x": -345, "y": 1735, "anchura_m": 13, "superficie_id": "asfalto_rugoso"},
+      {"x": -335, "y": 1885, "anchura_m": 13, "superficie_id": "asfalto_rugoso"},
+      {"x": -285, "y": 2035, "anchura_m": 13, "superficie_id": "asfalto"},
+      {"x": -195, "y": 2165, "anchura_m": 13, "superficie_id": "asfalto"},
+      {"x": -75, "y": 2265, "anchura_m": 13, "superficie_id": "asfalto"},
+      {"x": 65, "y": 2335, "anchura_m": 13, "superficie_id": "asfalto_rugoso"},
+      {"x": 215, "y": 2375, "anchura_m": 13, "superficie_id": "asfalto_rugoso"},
+      {"x": 375, "y": 2395, "anchura_m": 13, "superficie_id": "asfalto"},
+      {"x": 535, "y": 2415, "anchura_m": 13, "superficie_id": "asfalto"},
+      {"x": 685, "y": 2465, "anchura_m": 13, "superficie_id": "asfalto"},
+      {"x": 815, "y": 2545, "anchura_m": 13, "superficie_id": "asfalto_rugoso"},
+      {"x": 915, "y": 2655, "anchura_m": 13, "superficie_id": "asfalto_rugoso"},
+      {"x": 975, "y": 2785, "anchura_m": 13, "superficie_id": "asfalto"},
+      {"x": 995, "y": 2925, "anchura_m": 13, "superficie_id": "asfalto"},
+      {"x": 975, "y": 3065, "anchura_m": 13, "superficie_id": "asfalto"},
+      {"x": 915, "y": 3195, "anchura_m": 13, "superficie_id": "asfalto_rugoso"},
+      {"x": 825, "y": 3315, "anchura_m": 13, "superficie_id": "asfalto_rugoso"},
+      {"x": 715, "y": 3415, "anchura_m": 13, "superficie_id": "asfalto"},
+      {"x": 595, "y": 3495, "anchura_m": 13, "superficie_id": "asfalto"},
+      {"x": 465, "y": 3555, "anchura_m": 13, "superficie_id": "asfalto"},
+      {"x": 325, "y": 3595, "anchura_m": 13, "superficie_id": "asfalto"}
+    ]
+  },
+  "zona_escape": {
+    "anchura_m": 6.0
+  },
+  "entorno_id": "parque_costero",
+  "categorias_vehiculos_recomendadas": [
+    "rally",
+    "todoterreno",
+    "buggy"
+  ]
+}
