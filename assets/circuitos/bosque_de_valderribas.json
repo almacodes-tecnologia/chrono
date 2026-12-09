@@ -33,7 +33,7 @@
       {"x": 625, "y": 2115, "anchura_m": 11, "superficie_id": "tierra"},
       {"x": 775, "y": 2165, "anchura_m": 12, "superficie_id": "grava"},
       {"x": 930, "y": 2205, "anchura_m": 12, "superficie_id": "grava"},
-      {"x": 1085, "y": 2160, "superficie_id": 11, "superficie_id": "tierra"},
+      {"x": 1085, "y": 2160, "anchura_m": 11, "superficie_id": "tierra"},
       {"x": 1225, "y": 2085, "anchura_m": 11, "superficie_id": "tierra"},
       {"x": 1335, "y": 2165, "anchura_m": 10, "superficie_id": "grava"},
       {"x": 1390, "y": 2310, "anchura_m": 11, "superficie_id": "tierra"},
