@@ -1,0 +1,60 @@
+{
+  "id": "circuito_de_cabo_ventoso",
+  "nombre": "Cabo Ventoso",
+  "pais": "Portugal",
+  "descripcion": "Circuito cerrado junto al litoral con curvas enlazadas, horquillas de frenada y un sector de asfalto ancho para adelantar antes de volver a meta.",
+  "categoria": "circuito",
+  "modalidad": "vueltas",
+  "cerrada": true,
+  "recompensa_monedas": 110,
+  "precio": 0,
+  "requisitos_desbloqueo": {
+    "licencia_id": "license_a"
+  },
+  "nivel": 1,
+  "ruta": {
+    "puntos_ruta": [
+      {"x": 0, "y": 0, "anchura_m": 15, "superficie_id": "asfalto"},
+      {"x": 110, "y": 15, "anchura_m": 15, "superficie_id": "asfalto"},
+      {"x": 220, "y": 40, "anchura_m": 15, "superficie_id": "asfalto"},
+      {"x": 315, "y": 95, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": 385, "y": 180, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": 410, "y": 285, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 375, "y": 385, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 295, "y": 450, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": 205, "y": 475, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 155, "y": 555, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 175, "y": 655, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": 255, "y": 725, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 345, "y": 795, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 375, "y": 895, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": 335, "y": 990, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 240, "y": 1045, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 130, "y": 1055, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": 25, "y": 1015, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": -55, "y": 935, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": -105, "y": 835, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": -185, "y": 775, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": -295, "y": 765, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": -395, "y": 715, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": -455, "y": 620, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": -465, "y": 505, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": -415, "y": 400, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": -325, "y": 325, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": -245, "y": 250, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": -215, "y": 150, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": -165, "y": 65, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": -85, "y": 15, "anchura_m": 10, "superficie_id": "asfalto"}
+    ]
+  },
+  "vueltas_por_defecto": 3,
+  "zona_escape": {
+    "anchura_m": 4.0
+  },
+  "entorno_id": "parque_costero",
+  "categorias_vehiculos_recomendadas": [
+    "compacto",
+    "deportivo",
+    "kart"
+  ]
+}
