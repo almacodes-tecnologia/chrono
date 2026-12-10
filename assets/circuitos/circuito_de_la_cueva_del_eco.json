@@ -1,0 +1,47 @@
+{
+  "id": "circuito_de_la_cueva_del_eco",
+  "nombre": "Cueva del Eco",
+  "pais": "Eslovenia",
+  "descripcion": "Circuito subterráneo corto y técnico entre estalagmitas y taludes de grava, con giros cerrados y cambios de adherencia.",
+  "categoria": "circuito",
+  "modalidad": "vueltas",
+  "cerrada": true,
+  "recompensa_monedas": 110,
+  "precio": 0,
+  "requisitos_desbloqueo": {
+    "licencia_id": "license_a"
+  },
+  "nivel": 1,
+  "ruta": {
+    "puntos_ruta": [
+      {"x": 0, "y": 0, "anchura_m": 10, "superficie_id": "roca"},
+      {"x": 115, "y": 20, "anchura_m": 10, "superficie_id": "roca"},
+      {"x": 215, "y": 85, "anchura_m": 10, "superficie_id": "grava"},
+      {"x": 275, "y": 185, "anchura_m": 10, "superficie_id": "grava"},
+      {"x": 265, "y": 295, "anchura_m": 10, "superficie_id": "roca"},
+      {"x": 195, "y": 375, "anchura_m": 10, "superficie_id": "roca"},
+      {"x": 95, "y": 395, "anchura_m": 10, "superficie_id": "grava"},
+      {"x": 5, "y": 345, "anchura_m": 10, "superficie_id": "roca"},
+      {"x": -75, "y": 375, "anchura_m": 10, "superficie_id": "roca"},
+      {"x": -135, "y": 465, "anchura_m": 10, "superficie_id": "grava"},
+      {"x": -135, "y": 575, "anchura_m": 10, "superficie_id": "roca"},
+      {"x": -65, "y": 655, "anchura_m": 10, "superficie_id": "roca"},
+      {"x": 45, "y": 675, "anchura_m": 10, "superficie_id": "grava"},
+      {"x": 145, "y": 625, "anchura_m": 10, "superficie_id": "roca"},
+      {"x": 215, "y": 535, "anchura_m": 10, "superficie_id": "roca"},
+      {"x": 235, "y": 415, "anchura_m": 10, "superficie_id": "roca"},
+      {"x": 165, "y": 275, "anchura_m": 10, "superficie_id": "grava"},
+      {"x": 75, "y": 115, "anchura_m": 10, "superficie_id": "roca"}
+    ]
+  },
+  "vueltas_por_defecto": 3,
+  "zona_escape": {
+    "anchura_m": 6.0
+  },
+  "entorno_id": "cuevas",
+  "categorias_vehiculos_recomendadas": [
+    "todoterreno",
+    "buggy",
+    "rally"
+  ]
+}
