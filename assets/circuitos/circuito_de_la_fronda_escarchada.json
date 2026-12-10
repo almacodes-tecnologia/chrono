@@ -34,4 +34,25 @@
       {"x": -600, "y": -1340, "anchura_m": 10, "superficie_id": "tierra"},
       {"x": -440, "y": -1440, "anchura_m": 11, "superficie_id": "tierra"},
       {"x": -250, "y": -1485, "anchura_m": 11, "superficie_id": "tierra"},
-      {"x": -60, "y": -1455, "anchura_m": 10, "superficie_id": "nie
+      {"x": -60, "y": -1455, "anchura_m": 10, "superficie_id": "nieve"},
+      {"x": 115, "y": -1355, "anchura_m": 10, "superficie_id": "nieve"},
+      {"x": 260, "y": -1210, "anchura_m": 11, "superficie_id": "tierra"},
+      {"x": 435, "y": -1135, "anchura_m": 11, "superficie_id": "tierra"},
+      {"x": 610, "y": -1105, "anchura_m": 12, "superficie_id": "tierra"},
+      {"x": 755, "y": -990, "anchura_m": 12, "superficie_id": "tierra"},
+      {"x": 785, "y": -800, "anchura_m": 11, "superficie_id": "tierra"},
+      {"x": 650, "y": -595, "anchura_m": 12, "superficie_id": "tierra"},
+      {"x": 345, "y": -305, "anchura_m": 12, "superficie_id": "tierra"}
+    ]
+  },
+  "vueltas_por_defecto": 3,
+  "zona_escape": {
+    "anchura_m": 5.0
+  },
+  "entorno_id": "bosque",
+  "categorias_vehiculos_recomendadas": [
+    "rally",
+    "todoterreno",
+    "buggy"
+  ]
+}
