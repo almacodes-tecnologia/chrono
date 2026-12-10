@@ -1,0 +1,55 @@
+{
+  "id": "circuito_de_los_montes_bermejos",
+  "nombre": "Montes Bermejos",
+  "pais": "Andorra",
+  "descripcion": "Circuito cerrado de montaña íntegramente sobre tierra, con curvas amplias de ladera, cambios de ritmo y apoyos exigentes.",
+  "categoria": "circuito",
+  "modalidad": "vueltas",
+  "cerrada": true,
+  "recompensa_monedas": 115,
+  "precio": 0,
+  "requisitos_desbloqueo": {
+    "licencia_id": "license_a"
+  },
+  "nivel": 1,
+  "ruta": {
+    "puntos_ruta": [
+      {"x": 0, "y": 0, "anchura_m": 13, "superficie_id": "tierra"},
+      {"x": 125, "y": 20, "anchura_m": 13, "superficie_id": "tierra"},
+      {"x": 245, "y": 65, "anchura_m": 12, "superficie_id": "tierra"},
+      {"x": 345, "y": 145, "anchura_m": 12, "superficie_id": "tierra"},
+      {"x": 405, "y": 255, "anchura_m": 11, "superficie_id": "tierra"},
+      {"x": 415, "y": 375, "anchura_m": 11, "superficie_id": "tierra"},
+      {"x": 365, "y": 485, "anchura_m": 10, "superficie_id": "tierra"},
+      {"x": 265, "y": 555, "anchura_m": 11, "superficie_id": "tierra"},
+      {"x": 145, "y": 585, "anchura_m": 12, "superficie_id": "tierra"},
+      {"x": 25, "y": 565, "anchura_m": 12, "superficie_id": "tierra"},
+      {"x": -85, "y": 525, "anchura_m": 11, "superficie_id": "tierra"},
+      {"x": -185, "y": 575, "anchura_m": 10, "superficie_id": "tierra"},
+      {"x": -255, "y": 675, "anchura_m": 10, "superficie_id": "tierra"},
+      {"x": -275, "y": 795, "anchura_m": 11, "superficie_id": "tierra"},
+      {"x": -225, "y": 905, "anchura_m": 11, "superficie_id": "tierra"},
+      {"x": -125, "y": 975, "anchura_m": 12, "superficie_id": "tierra"},
+      {"x": -15, "y": 985, "anchura_m": 12, "superficie_id": "tierra"},
+      {"x": 85, "y": 935, "anchura_m": 11, "superficie_id": "tierra"},
+      {"x": 145, "y": 835, "anchura_m": 11, "superficie_id": "tierra"},
+      {"x": 245, "y": 785, "anchura_m": 12, "superficie_id": "tierra"},
+      {"x": 365, "y": 795, "anchura_m": 12, "superficie_id": "tierra"},
+      {"x": 455, "y": 735, "anchura_m": 13, "superficie_id": "tierra"},
+      {"x": 485, "y": 625, "anchura_m": 13, "superficie_id": "tierra"},
+      {"x": 435, "y": 515, "anchura_m": 13, "superficie_id": "tierra"},
+      {"x": 315, "y": 425, "anchura_m": 14, "superficie_id": "tierra"},
+      {"x": 165, "y": 285, "anchura_m": 14, "superficie_id": "tierra"}
+    ]
+  },
+  "vueltas_por_defecto": 3,
+  "zona_escape": {
+    "anchura_m": 5
+  },
+  "entorno_id": "montana",
+  "categorias_vehiculos_recomendadas": [
+    "rally",
+    "todoterreno",
+    "buggy"
+  ]
+}
