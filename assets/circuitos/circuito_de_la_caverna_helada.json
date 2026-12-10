@@ -1,0 +1,59 @@
+{
+  "id": "circuito_de_la_caverna_helada",
+  "nombre": "Caverna Helada",
+  "pais": "Noruega",
+  "descripcion": "Circuito cerrado en caverna fría que alterna piedra húmeda con placas de hielo en curvas técnicas y cambios de rasante.",
+  "categoria": "circuito",
+  "modalidad": "vueltas",
+  "cerrada": true,
+  "recompensa_monedas": 135,
+  "precio": 0,
+  "requisitos_desbloqueo": {
+    "licencia_id": "license_a"
+  },
+  "nivel": 1,
+  "ruta": {
+    "puntos_ruta": [
+      {"x": 0, "y": 0, "anchura_m": 10, "superficie_id": "roca"},
+      {"x": 115, "y": -25, "anchura_m": 10, "superficie_id": "roca"},
+      {"x": 225, "y": -85, "anchura_m": 10, "superficie_id": "hielo"},
+      {"x": 315, "y": -175, "anchura_m": 10, "superficie_id": "hielo"},
+      {"x": 365, "y": -295, "anchura_m": 10, "superficie_id": "roca"},
+      {"x": 355, "y": -425, "anchura_m": 10, "superficie_id": "roca"},
+      {"x": 285, "y": -535, "anchura_m": 10, "superficie_id": "hielo"},
+      {"x": 175, "y": -605, "anchura_m": 10, "superficie_id": "roca"},
+      {"x": 55, "y": -625, "anchura_m": 10, "superficie_id": "roca"},
+      {"x": 25, "y": -735, "anchura_m": 10, "superficie_id": "hielo"},
+      {"x": 105, "y": -835, "anchura_m": 10, "superficie_id": "hielo"},
+      {"x": 235, "y": -885, "anchura_m": 10, "superficie_id": "roca"},
+      {"x": 385, "y": -915, "anchura_m": 10, "superficie_id": "roca"},
+      {"x": 535, "y": -905, "anchura_m": 10, "superficie_id": "hielo"},
+      {"x": 665, "y": -845, "anchura_m": 10, "superficie_id": "roca"},
+      {"x": 765, "y": -745, "anchura_m": 10, "superficie_id": "roca"},
+      {"x": 815, "y": -615, "anchura_m": 10, "superficie_id": "hielo"},
+      {"x": 805, "y": -475, "anchura_m": 10, "superficie_id": "roca"},
+      {"x": 735, "y": -345, "anchura_m": 10, "superficie_id": "roca"},
+      {"x": 615, "y": -245, "anchura_m": 10, "superficie_id": "hielo"},
+      {"x": 465, "y": -185, "anchura_m": 10, "superficie_id": "roca"},
+      {"x": 345, "y": -115, "anchura_m": 10, "superficie_id": "roca"},
+      {"x": 315, "y": -5, "anchura_m": 10, "superficie_id": "hielo"},
+      {"x": 365, "y": 105, "anchura_m": 10, "superficie_id": "roca"},
+      {"x": 385, "y": 225, "anchura_m": 10, "superficie_id": "roca"},
+      {"x": 325, "y": 325, "anchura_m": 10, "superficie_id": "hielo"},
+      {"x": 215, "y": 355, "anchura_m": 10, "superficie_id": "roca"},
+      {"x": 115, "y": 295, "anchura_m": 10, "superficie_id": "roca"},
+      {"x": 55, "y": 175, "anchura_m": 10, "superficie_id": "roca"},
+      {"x": 20, "y": 75, "anchura_m": 10, "superficie_id": "roca"}
+    ]
+  },
+  "vueltas_por_defecto": 3,
+  "zona_escape": {
+    "anchura_m": 4.0
+  },
+  "entorno_id": "cuevas",
+  "categorias_vehiculos_recomendadas": [
+    "rally",
+    "todoterreno",
+    "buggy"
+  ]
+}
