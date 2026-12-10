@@ -1,0 +1,57 @@
+{
+  "id": "circuito_de_los_montes_escarcha",
+  "nombre": "Montes de Escarcha",
+  "pais": "Austria",
+  "descripcion": "Circuito cerrado de alta montaña que alterna tramos de tierra con sectores nevados en las zonas altas y umbrías.",
+  "categoria": "circuito",
+  "modalidad": "vueltas",
+  "cerrada": true,
+  "recompensa_monedas": 120,
+  "precio": 0,
+  "requisitos_desbloqueo": {
+    "licencia_id": "license_a"
+  },
+  "nivel": 1,
+  "ruta": {
+    "puntos_ruta": [
+      {"x": 0, "y": 0, "anchura_m": 13, "superficie_id": "tierra"},
+      {"x": 120, "y": -35, "anchura_m": 13, "superficie_id": "tierra"},
+      {"x": 235, "y": -95, "anchura_m": 12, "superficie_id": "tierra"},
+      {"x": 335, "y": -185, "anchura_m": 11, "superficie_id": "tierra"},
+      {"x": 415, "y": -295, "anchura_m": 11, "superficie_id": "tierra"},
+      {"x": 465, "y": -415, "anchura_m": 12, "superficie_id": "tierra"},
+      {"x": 465, "y": -545, "anchura_m": 11, "superficie_id": "nieve"},
+      {"x": 415, "y": -665, "anchura_m": 10, "superficie_id": "nieve"},
+      {"x": 315, "y": -755, "anchura_m": 10, "superficie_id": "nieve"},
+      {"x": 195, "y": -795, "anchura_m": 11, "superficie_id": "nieve"},
+      {"x": 75, "y": -775, "anchura_m": 12, "superficie_id": "nieve"},
+      {"x": -35, "y": -715, "anchura_m": 11, "superficie_id": "nieve"},
+      {"x": -135, "y": -645, "anchura_m": 10, "superficie_id": "nieve"},
+      {"x": -235, "y": -685, "anchura_m": 10, "superficie_id": "nieve"},
+      {"x": -295, "y": -785, "anchura_m": 11, "superficie_id": "nieve"},
+      {"x": -295, "y": -905, "anchura_m": 11, "superficie_id": "nieve"},
+      {"x": -235, "y": -1015, "anchura_m": 12, "superficie_id": "nieve"},
+      {"x": -125, "y": -1085, "anchura_m": 12, "superficie_id": "nieve"},
+      {"x": 5, "y": -1105, "anchura_m": 13, "superficie_id": "nieve"},
+      {"x": 135, "y": -1065, "anchura_m": 12, "superficie_id": "tierra"},
+      {"x": 245, "y": -985, "anchura_m": 12, "superficie_id": "tierra"},
+      {"x": 345, "y": -875, "anchura_m": 11, "superficie_id": "tierra"},
+      {"x": 455, "y": -835, "anchura_m": 11, "superficie_id": "tierra"},
+      {"x": 565, "y": -765, "anchura_m": 12, "superficie_id": "tierra"},
+      {"x": 625, "y": -655, "anchura_m": 12, "superficie_id": "tierra"},
+      {"x": 585, "y": -525, "anchura_m": 13, "superficie_id": "tierra"},
+      {"x": 445, "y": -385, "anchura_m": 14, "superficie_id": "tierra"},
+      {"x": 225, "y": -185, "anchura_m": 14, "superficie_id": "tierra"}
+    ]
+  },
+  "vueltas_por_defecto": 3,
+  "zona_escape": {
+    "anchura_m": 5
+  },
+  "entorno_id": "montana",
+  "categorias_vehiculos_recomendadas": [
+    "rally",
+    "todoterreno",
+    "buggy"
+  ]
+}
