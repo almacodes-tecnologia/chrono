@@ -1,0 +1,59 @@
+{
+  "id": "circuito_del_pico_de_nieve_alta",
+  "nombre": "Pico de Nieve Alta",
+  "pais": "Suiza",
+  "descripcion": "Circuito cerrado alpino cubierto de nieve compacta, con giros asimétricos, tramos de enlace largos y cambios de apoyo constantes.",
+  "categoria": "circuito",
+  "modalidad": "vueltas",
+  "cerrada": true,
+  "recompensa_monedas": 125,
+  "precio": 0,
+  "requisitos_desbloqueo": {
+    "licencia_id": "license_a"
+  },
+  "nivel": 1,
+  "ruta": {
+    "puntos_ruta": [
+      {"x": 0, "y": 0, "anchura_m": 12, "superficie_id": "nieve"},
+      {"x": -115, "y": -25, "anchura_m": 12, "superficie_id": "nieve"},
+      {"x": -225, "y": -85, "anchura_m": 11, "superficie_id": "nieve"},
+      {"x": -315, "y": -175, "anchura_m": 11, "superficie_id": "nieve"},
+      {"x": -365, "y": -295, "anchura_m": 10, "superficie_id": "nieve"},
+      {"x": -355, "y": -425, "anchura_m": 10, "superficie_id": "nieve"},
+      {"x": -285, "y": -535, "anchura_m": 11, "superficie_id": "nieve"},
+      {"x": -175, "y": -605, "anchura_m": 11, "superficie_id": "nieve"},
+      {"x": -55, "y": -625, "anchura_m": 12, "superficie_id": "nieve"},
+      {"x": -25, "y": -735, "anchura_m": 10, "superficie_id": "nieve"},
+      {"x": -105, "y": -835, "anchura_m": 10, "superficie_id": "nieve"},
+      {"x": -235, "y": -885, "anchura_m": 11, "superficie_id": "nieve"},
+      {"x": -385, "y": -915, "anchura_m": 11, "superficie_id": "nieve"},
+      {"x": -535, "y": -905, "anchura_m": 12, "superficie_id": "nieve"},
+      {"x": -675, "y": -855, "anchura_m": 11, "superficie_id": "nieve"},
+      {"x": -795, "y": -765, "anchura_m": 11, "superficie_id": "nieve"},
+      {"x": -885, "y": -645, "anchura_m": 10, "superficie_id": "nieve"},
+      {"x": -935, "y": -505, "anchura_m": 10, "superficie_id": "nieve"},
+      {"x": -945, "y": -355, "anchura_m": 11, "superficie_id": "nieve"},
+      {"x": -915, "y": -205, "anchura_m": 11, "superficie_id": "nieve"},
+      {"x": -845, "y": -75, "anchura_m": 12, "superficie_id": "nieve"},
+      {"x": -735, "y": 25, "anchura_m": 12, "superficie_id": "nieve"},
+      {"x": -595, "y": 85, "anchura_m": 12, "superficie_id": "nieve"},
+      {"x": -445, "y": 105, "anchura_m": 13, "superficie_id": "nieve"},
+      {"x": -315, "y": 165, "anchura_m": 12, "superficie_id": "nieve"},
+      {"x": -215, "y": 255, "anchura_m": 11, "superficie_id": "nieve"},
+      {"x": -125, "y": 325, "anchura_m": 11, "superficie_id": "nieve"},
+      {"x": -35, "y": 315, "anchura_m": 12, "superficie_id": "nieve"},
+      {"x": 25, "y": 235, "anchura_m": 12, "superficie_id": "nieve"},
+      {"x": 35, "y": 125, "anchura_m": 13, "superficie_id": "nieve"}
+    ]
+  },
+  "vueltas_por_defecto": 3,
+  "zona_escape": {
+    "anchura_m": 5.0
+  },
+  "entorno_id": "montana",
+  "categorias_vehiculos_recomendadas": [
+    "rally",
+    "todoterreno",
+    "motocicleta"
+  ]
+}
