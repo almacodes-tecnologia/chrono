@@ -1,0 +1,59 @@
+{
+  "id": "circuito_de_la_refineria_de_valdemorillo",
+  "nombre": "Refinería de Valdemorillo",
+  "pais": "España",
+  "descripcion": "Circuito cerrado en zona fabril sobre asfalto rugoso, con curvas de radio desigual, cambios bruscos de apoyo y tramos técnicos enlazados.",
+  "categoria": "circuito",
+  "modalidad": "vueltas",
+  "cerrada": true,
+  "recompensa_monedas": 120,
+  "precio": 0,
+  "requisitos_desbloqueo": {
+    "licencia_id": "license_a"
+  },
+  "nivel": 1,
+  "ruta": {
+    "puntos_ruta": [
+      {"x": 0, "y": 0, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": 115, "y": -35, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": 225, "y": -95, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": 315, "y": -185, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": 375, "y": -295, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": 395, "y": -415, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": 365, "y": -535, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": 285, "y": -635, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": 175, "y": -705, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": 55, "y": -735, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": -65, "y": -715, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": -165, "y": -645, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": -235, "y": -545, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": -345, "y": -525, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": -445, "y": -585, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": -495, "y": -695, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": -485, "y": -815, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": -415, "y": -925, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": -305, "y": -995, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": -175, "y": -1025, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": -45, "y": -1005, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": 75, "y": -935, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": 175, "y": -835, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": 295, "y": -785, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": 415, "y": -765, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": 515, "y": -685, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": 535, "y": -555, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": 455, "y": -415, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": 315, "y": -265, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": 155, "y": -115, "anchura_m": 10, "superficie_id": "asfalto_rugoso"}
+    ]
+  },
+  "vueltas_por_defecto": 3,
+  "zona_escape": {
+    "anchura_m": 6.0
+  },
+  "entorno_id": "industrial",
+  "categorias_vehiculos_recomendadas": [
+    "compacto",
+    "deportivo",
+    "rally"
+  ]
+}
