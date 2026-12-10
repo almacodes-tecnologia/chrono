@@ -26,12 +26,16 @@
       {"x": 280, "y": 1070, "anchura_m": 10, "superficie_id": "grava"},
       {"x": 80, "y": 1010, "anchura_m": 10, "superficie_id": "roca"},
       {"x": -60, "y": 870, "anchura_m": 10, "superficie_id": "roca"},
-      {"x": -110, "y": 670, "anchura_m": 10, "superficie_id": "grava"},
-      {"x": -40, "y": 480, "anchura_m": 10, "superficie_id": "roca"},
-      {"x": 130, "y": 410, "anchura_m": 10, "superficie_id": "roca"},
-      {"x": 280, "y": 470, "anchura_m": 10, "superficie_id": "roca"},
-      {"x": 310, "y": 330, "anchura_m": 10, "superficie_id": "grava"},
-      {"x": 160, "y": 160, "anchura_m": 10, "superficie_id": "roca"}
+      {"x": -220, "y": 790, "anchura_m": 10, "superficie_id": "grava"},
+      {"x": -400, "y": 760, "anchura_m": 10, "superficie_id": "roca"},
+      {"x": -560, "y": 650, "anchura_m": 10, "superficie_id": "roca"},
+      {"x": -630, "y": 470, "anchura_m": 10, "superficie_id": "grava"},
+      {"x": -560, "y": 290, "anchura_m": 10, "superficie_id": "roca"},
+      {"x": -380, "y": 190, "anchura_m": 10, "superficie_id": "roca"},
+      {"x": -190, "y": 210, "anchura_m": 10, "superficie_id": "roca"},
+      {"x": -40, "y": 340, "anchura_m": 10, "superficie_id": "grava"},
+      {"x": 140, "y": 330, "anchura_m": 10, "superficie_id": "roca"},
+      {"x": 210, "y": 160, "anchura_m": 10, "superficie_id": "roca"}
     ]
   },
   "vueltas_por_defecto": 3,
