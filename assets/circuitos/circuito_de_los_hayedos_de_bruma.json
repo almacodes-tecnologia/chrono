@@ -1,0 +1,61 @@
+{
+  "id": "circuito_de_los_hayedos_de_bruma",
+  "nombre": "Hayedos de Bruma",
+  "pais": "Alemania",
+  "descripcion": "Circuito cerrado de carretera forestal sobre asfalto rugoso, con curvas amplias de apoyo, giros técnicos y transiciones de ritmo variadas.",
+  "categoria": "circuito",
+  "modalidad": "vueltas",
+  "cerrada": true,
+  "recompensa_monedas": 125,
+  "precio": 0,
+  "requisitos_desbloqueo": {
+    "licencia_id": "license_a"
+  },
+  "nivel": 1,
+  "ruta": {
+    "puntos_ruta": [
+      {"x": 0, "y": 0, "anchura_m": 11, "superficie_id": "asfalto_rugoso"},
+      {"x": 240, "y": 0, "anchura_m": 12, "superficie_id": "asfalto_rugoso"},
+      {"x": 480, "y": 40, "anchura_m": 11, "superficie_id": "asfalto_rugoso"},
+      {"x": 700, "y": 130, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": 880, "y": 270, "anchura_m": 9, "superficie_id": "asfalto_rugoso"},
+      {"x": 1010, "y": 460, "anchura_m": 9, "superficie_id": "asfalto_rugoso"},
+      {"x": 1070, "y": 680, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": 1050, "y": 900, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": 950, "y": 1100, "anchura_m": 9, "superficie_id": "asfalto_rugoso"},
+      {"x": 780, "y": 1250, "anchura_m": 9, "superficie_id": "asfalto_rugoso"},
+      {"x": 570, "y": 1320, "anchura_m": 8, "superficie_id": "asfalto_rugoso"},
+      {"x": 380, "y": 1360, "anchura_m": 8, "superficie_id": "asfalto_rugoso"},
+      {"x": 240, "y": 1480, "anchura_m": 9, "superficie_id": "asfalto_rugoso"},
+      {"x": 180, "y": 1660, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": 210, "y": 1850, "anchura_m": 11, "superficie_id": "asfalto_rugoso"},
+      {"x": 330, "y": 2000, "anchura_m": 11, "superficie_id": "asfalto_rugoso"},
+      {"x": 520, "y": 2080, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": 730, "y": 2070, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": 920, "y": 1980, "anchura_m": 9, "superficie_id": "asfalto_rugoso"},
+      {"x": 1060, "y": 1820, "anchura_m": 9, "superficie_id": "asfalto_rugoso"},
+      {"x": 1250, "y": 1790, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": 1440, "y": 1830, "anchura_m": 11, "superficie_id": "asfalto_rugoso"},
+      {"x": 1590, "y": 1940, "anchura_m": 11, "superficie_id": "asfalto_rugoso"},
+      {"x": 1670, "y": 2110, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": 1660, "y": 2300, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": 1560, "y": 2460, "anchura_m": 11, "superficie_id": "asfalto_rugoso"},
+      {"x": 1390, "y": 2560, "anchura_m": 11, "superficie_id": "asfalto_rugoso"},
+      {"x": 1180, "y": 2580, "anchura_m": 12, "superficie_id": "asfalto_rugoso"},
+      {"x": 970, "y": 2510, "anchura_m": 11, "superficie_id": "asfalto_rugoso"},
+      {"x": 760, "y": 2420, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": 480, "y": 2450, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": 200, "y": 2320, "anchura_m": 11, "superficie_id": "asfalto_rugoso"}
+    ]
+  },
+  "vueltas_por_defecto": 3,
+  "zona_escape": {
+    "anchura_m": 4.0
+  },
+  "entorno_id": "bosque",
+  "categorias_vehiculos_recomendadas": [
+    "rally",
+    "compacto",
+    "deportivo"
+  ]
+}

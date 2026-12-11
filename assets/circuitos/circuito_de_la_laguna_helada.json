@@ -1,0 +1,53 @@
+{
+  "id": "circuito_de_la_laguna_helada",
+  "nombre": "Laguna Helada",
+  "pais": "Finlandia",
+  "descripcion": "Circuito cerrado de bosque invernal alrededor de una laguna helada, combinando nieve compacta y placas de hielo en curvas de apoyo delicado.",
+  "categoria": "circuito",
+  "modalidad": "vueltas",
+  "cerrada": true,
+  "recompensa_monedas": 125,
+  "precio": 0,
+  "requisitos_desbloqueo": {
+    "licencia_id": "license_a"
+  },
+  "nivel": 1,
+  "ruta": {
+    "puntos_ruta": [
+      {"x": 0, "y": 0, "anchura_m": 11, "superficie_id": "nieve"},
+      {"x": 165, "y": 10, "anchura_m": 12, "superficie_id": "nieve"},
+      {"x": 325, "y": 55, "anchura_m": 11, "superficie_id": "hielo"},
+      {"x": 465, "y": 140, "anchura_m": 10, "superficie_id": "hielo"},
+      {"x": 575, "y": 265, "anchura_m": 10, "superficie_id": "nieve"},
+      {"x": 635, "y": 420, "anchura_m": 11, "superficie_id": "nieve"},
+      {"x": 635, "y": 590, "anchura_m": 10, "superficie_id": "hielo"},
+      {"x": 575, "y": 750, "anchura_m": 9, "superficie_id": "nieve"},
+      {"x": 465, "y": 890, "anchura_m": 10, "superficie_id": "nieve"},
+      {"x": 315, "y": 995, "anchura_m": 11, "superficie_id": "hielo"},
+      {"x": 145, "y": 1055, "anchura_m": 10, "superficie_id": "nieve"},
+      {"x": -35, "y": 1070, "anchura_m": 9, "superficie_id": "nieve"},
+      {"x": -210, "y": 1035, "anchura_m": 9, "superficie_id": "hielo"},
+      {"x": -365, "y": 950, "anchura_m": 10, "superficie_id": "nieve"},
+      {"x": -485, "y": 825, "anchura_m": 10, "superficie_id": "nieve"},
+      {"x": -555, "y": 665, "anchura_m": 11, "superficie_id": "hielo"},
+      {"x": -565, "y": 490, "anchura_m": 11, "superficie_id": "nieve"},
+      {"x": -515, "y": 325, "anchura_m": 10, "superficie_id": "nieve"},
+      {"x": -415, "y": 185, "anchura_m": 10, "superficie_id": "hielo"},
+      {"x": -285, "y": 85, "anchura_m": 11, "superficie_id": "nieve"},
+      {"x": -140, "y": 25, "anchura_m": 11, "superficie_id": "nieve"},
+      {"x": -45, "y": 5, "anchura_m": 12, "superficie_id": "hielo"},
+      {"x": -15, "y": 0, "anchura_m": 12, "superficie_id": "nieve"},
+      {"x": -5, "y": 0, "anchura_m": 12, "superficie_id": "nieve"}
+    ]
+  },
+  "vueltas_por_defecto": 3,
+  "zona_escape": {
+    "anchura_m": 5
+  },
+  "entorno_id": "bosque",
+  "categorias_vehiculos_recomendadas": [
+    "rally",
+    "todoterreno",
+    "motocicleta"
+  ]
+}

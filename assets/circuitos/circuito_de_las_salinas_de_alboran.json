@@ -1,0 +1,56 @@
+{
+  "id": "circuito_de_las_salinas_de_alboran",
+  "nombre": "Las Salinas de Alborán",
+  "pais": "España",
+  "descripcion": "Circuito cerrado en planicie desértica sobre asfalto firme, con tramos rápidos de aceleración, curvas amplias y cambios de apoyo variados.",
+  "categoria": "circuito",
+  "modalidad": "vueltas",
+  "cerrada": true,
+  "recompensa_monedas": 130,
+  "precio": 0,
+  "requisitos_desbloqueo": {
+    "licencia_id": "license_a"
+  },
+  "nivel": 1,
+  "ruta": {
+    "puntos_ruta": [
+      {"x": 0, "y": 0, "anchura_m": 15, "superficie_id": "asfalto"},
+      {"x": 165, "y": 15, "anchura_m": 15, "superficie_id": "asfalto"},
+      {"x": 325, "y": 50, "anchura_m": 14, "superficie_id": "asfalto"},
+      {"x": 465, "y": 120, "anchura_m": 13, "superficie_id": "asfalto"},
+      {"x": 575, "y": 225, "anchura_m": 13, "superficie_id": "asfalto"},
+      {"x": 635, "y": 360, "anchura_m": 12, "superficie_id": "asfalto"},
+      {"x": 615, "y": 500, "anchura_m": 12, "superficie_id": "asfalto"},
+      {"x": 525, "y": 605, "anchura_m": 13, "superficie_id": "asfalto"},
+      {"x": 395, "y": 655, "anchura_m": 13, "superficie_id": "asfalto"},
+      {"x": 255, "y": 645, "anchura_m": 14, "superficie_id": "asfalto"},
+      {"x": 125, "y": 685, "anchura_m": 13, "superficie_id": "asfalto"},
+      {"x": 35, "y": 785, "anchura_m": 12, "superficie_id": "asfalto"},
+      {"x": 15, "y": 915, "anchura_m": 13, "superficie_id": "asfalto"},
+      {"x": 75, "y": 1035, "anchura_m": 13, "superficie_id": "asfalto"},
+      {"x": 25, "y": 1155, "anchura_m": 12, "superficie_id": "asfalto"},
+      {"x": -95, "y": 1225, "anchura_m": 13, "superficie_id": "asfalto"},
+      {"x": -245, "y": 1235, "anchura_m": 14, "superficie_id": "asfalto"},
+      {"x": -385, "y": 1175, "anchura_m": 14, "superficie_id": "asfalto"},
+      {"x": -495, "y": 1065, "anchura_m": 13, "superficie_id": "asfalto"},
+      {"x": -555, "y": 915, "anchura_m": 13, "superficie_id": "asfalto"},
+      {"x": -545, "y": 755, "anchura_m": 13, "superficie_id": "asfalto"},
+      {"x": -475, "y": 605, "anchura_m": 14, "superficie_id": "asfalto"},
+      {"x": -375, "y": 475, "anchura_m": 14, "superficie_id": "asfalto"},
+      {"x": -325, "y": 335, "anchura_m": 14, "superficie_id": "asfalto"},
+      {"x": -315, "y": 185, "anchura_m": 15, "superficie_id": "asfalto"},
+      {"x": -245, "y": 65, "anchura_m": 15, "superficie_id": "asfalto"},
+      {"x": -125, "y": 15, "anchura_m": 15, "superficie_id": "asfalto"}
+    ]
+  },
+  "vueltas_por_defecto": 3,
+  "zona_escape": {
+    "anchura_m": 6.0
+  },
+  "entorno_id": "desierto",
+  "categorias_vehiculos_recomendadas": [
+    "deportivo",
+    "compacto",
+    "motocicleta"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "trazado_de_punta_algarrobo",
+  "nombre": "Trazado de Punta Algarrobo",
+  "pais": "Italia",
+  "descripcion": "Circuito costero compacto y técnico con variantes enlazadas, apoyos exigentes y un tramo de asfalto más ancho antes de encarar la entrada a meta.",
+  "categoria": "circuito",
+  "modalidad": "vueltas",
+  "cerrada": true,
+  "recompensa_monedas": 110,
+  "precio": 0,
+  "requisitos_desbloqueo": {
+    "licencia_id": "license_a"
+  },
+  "nivel": 1,
+  "ruta": {
+    "puntos_ruta": [
+      {"x": 0, "y": 0, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 110, "y": 20, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 205, "y": 75, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": 265, "y": 165, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 275, "y": 275, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 225, "y": 370, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": 135, "y": 425, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 155, "y": 525, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 245, "y": 585, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": 315, "y": 665, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 310, "y": 775, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 230, "y": 850, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": 115, "y": 865, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 10, "y": 815, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": -65, "y": 725, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": -155, "y": 675, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": -265, "y": 685, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": -355, "y": 625, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": -395, "y": 515, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": -365, "y": 400, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": -275, "y": 315, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": -205, "y": 225, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": -215, "y": 120, "anchura_m": 15, "superficie_id": "asfalto"},
+      {"x": -155, "y": 40, "anchura_m": 15, "superficie_id": "asfalto"},
+      {"x": -75, "y": 5, "anchura_m": 15, "superficie_id": "asfalto"}
+    ]
+  },
+  "vueltas_por_defecto": 3,
+  "zona_escape": {
+    "anchura_m": 6.0
+  },
+  "entorno_id": "parque_costero",
+  "categorias_vehiculos_recomendadas": [
+    "compacto",
+    "deportivo",
+    "kart"
+  ]
+}

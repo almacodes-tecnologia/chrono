@@ -1,0 +1,51 @@
+{
+  "id": "circuito_de_la_cueva_del_eco",
+  "nombre": "Cueva del Eco",
+  "pais": "Eslovenia",
+  "descripcion": "Circuito subterráneo corto y técnico entre estalagmitas y taludes de grava, con giros cerrados y cambios de adherencia.",
+  "categoria": "circuito",
+  "modalidad": "vueltas",
+  "cerrada": true,
+  "recompensa_monedas": 110,
+  "precio": 0,
+  "requisitos_desbloqueo": {
+    "licencia_id": "license_a"
+  },
+  "nivel": 1,
+  "ruta": {
+    "puntos_ruta": [
+      {"x": 0, "y": 0, "anchura_m": 10, "superficie_id": "roca"},
+      {"x": 220, "y": -20, "anchura_m": 10, "superficie_id": "roca"},
+      {"x": 440, "y": 20, "anchura_m": 10, "superficie_id": "grava"},
+      {"x": 640, "y": 130, "anchura_m": 10, "superficie_id": "grava"},
+      {"x": 780, "y": 300, "anchura_m": 10, "superficie_id": "roca"},
+      {"x": 840, "y": 510, "anchura_m": 10, "superficie_id": "roca"},
+      {"x": 810, "y": 730, "anchura_m": 10, "superficie_id": "grava"},
+      {"x": 690, "y": 920, "anchura_m": 10, "superficie_id": "roca"},
+      {"x": 500, "y": 1040, "anchura_m": 10, "superficie_id": "roca"},
+      {"x": 280, "y": 1070, "anchura_m": 10, "superficie_id": "grava"},
+      {"x": 80, "y": 1010, "anchura_m": 10, "superficie_id": "roca"},
+      {"x": -60, "y": 870, "anchura_m": 10, "superficie_id": "roca"},
+      {"x": -220, "y": 790, "anchura_m": 10, "superficie_id": "grava"},
+      {"x": -400, "y": 760, "anchura_m": 10, "superficie_id": "roca"},
+      {"x": -560, "y": 650, "anchura_m": 10, "superficie_id": "roca"},
+      {"x": -630, "y": 470, "anchura_m": 10, "superficie_id": "grava"},
+      {"x": -560, "y": 290, "anchura_m": 10, "superficie_id": "roca"},
+      {"x": -380, "y": 190, "anchura_m": 10, "superficie_id": "roca"},
+      {"x": -190, "y": 210, "anchura_m": 10, "superficie_id": "roca"},
+      {"x": -40, "y": 340, "anchura_m": 10, "superficie_id": "grava"},
+      {"x": 140, "y": 330, "anchura_m": 10, "superficie_id": "roca"},
+      {"x": 210, "y": 160, "anchura_m": 10, "superficie_id": "roca"}
+    ]
+  },
+  "vueltas_por_defecto": 3,
+  "zona_escape": {
+    "anchura_m": 6.0
+  },
+  "entorno_id": "cuevas",
+  "categorias_vehiculos_recomendadas": [
+    "todoterreno",
+    "buggy",
+    "rally"
+  ]
+}

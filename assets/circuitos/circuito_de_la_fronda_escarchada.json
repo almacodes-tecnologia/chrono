@@ -1,0 +1,58 @@
+{
+  "id": "circuito_de_la_fronda_escarchada",
+  "nombre": "Fronda Escarchada",
+  "pais": "Suecia",
+  "descripcion": "Circuito cerrado forestal de ritmo cambiante que mezcla pistas de tierra con tramos nevados entre árboles y claros estrechos.",
+  "categoria": "circuito",
+  "modalidad": "vueltas",
+  "cerrada": true,
+  "recompensa_monedas": 120,
+  "precio": 0,
+  "requisitos_desbloqueo": {
+    "licencia_id": "license_a"
+  },
+  "nivel": 1,
+  "ruta": {
+    "puntos_ruta": [
+      {"x": 0, "y": 0, "anchura_m": 11, "superficie_id": "tierra"},
+      {"x": 240, "y": -10, "anchura_m": 11, "superficie_id": "tierra"},
+      {"x": 480, "y": 30, "anchura_m": 10, "superficie_id": "tierra"},
+      {"x": 700, "y": 120, "anchura_m": 10, "superficie_id": "nieve"},
+      {"x": 890, "y": 260, "anchura_m": 9, "superficie_id": "nieve"},
+      {"x": 1040, "y": 440, "anchura_m": 9, "superficie_id": "tierra"},
+      {"x": 1140, "y": 650, "anchura_m": 10, "superficie_id": "tierra"},
+      {"x": 1180, "y": 880, "anchura_m": 9, "superficie_id": "nieve"},
+      {"x": 1150, "y": 1110, "anchura_m": 8, "superficie_id": "nieve"},
+      {"x": 1050, "y": 1320, "anchura_m": 9, "superficie_id": "tierra"},
+      {"x": 880, "y": 1490, "anchura_m": 10, "superficie_id": "tierra"},
+      {"x": 660, "y": 1600, "anchura_m": 9, "superficie_id": "nieve"},
+      {"x": 420, "y": 1640, "anchura_m": 8, "superficie_id": "nieve"},
+      {"x": 190, "y": 1610, "anchura_m": 9, "superficie_id": "tierra"},
+      {"x": 0, "y": 1520, "anchura_m": 10, "superficie_id": "tierra"},
+      {"x": -140, "y": 1380, "anchura_m": 10, "superficie_id": "nieve"},
+      {"x": -230, "y": 1200, "anchura_m": 9, "superficie_id": "nieve"},
+      {"x": -380, "y": 1120, "anchura_m": 10, "superficie_id": "tierra"},
+      {"x": -560, "y": 1110, "anchura_m": 11, "superficie_id": "tierra"},
+      {"x": -700, "y": 1090, "anchura_m": 11, "superficie_id": "tierra"},
+      {"x": -850, "y": 860, "anchura_m": 10, "superficie_id": "nieve"},
+      {"x": -950, "y": 630, "anchura_m": 10, "superficie_id": "nieve"},
+      {"x": -870, "y": 450, "anchura_m": 11, "superficie_id": "tierra"},
+      {"x": -760, "y": 260, "anchura_m": 11, "superficie_id": "tierra"},
+      {"x": -580, "y": 120, "anchura_m": 12, "superficie_id": "tierra"},
+      {"x": -370, "y": 30, "anchura_m": 12, "superficie_id": "tierra"},
+      {"x": -180, "y": -10, "anchura_m": 11, "superficie_id": "tierra"},
+      {"x": -70, "y": -15, "anchura_m": 12, "superficie_id": "tierra"},
+      {"x": -20, "y": -5, "anchura_m": 12, "superficie_id": "tierra"}
+    ]
+  },
+  "vueltas_por_defecto": 3,
+  "zona_escape": {
+    "anchura_m": 5.0
+  },
+  "entorno_id": "bosque",
+  "categorias_vehiculos_recomendadas": [
+    "rally",
+    "todoterreno",
+    "buggy"
+  ]
+}

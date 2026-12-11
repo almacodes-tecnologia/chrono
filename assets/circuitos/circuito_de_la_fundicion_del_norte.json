@@ -1,0 +1,57 @@
+{
+  "id": "circuito_de_la_fundicion_del_norte",
+  "nombre": "Fundición del Norte",
+  "pais": "Bélgica",
+  "descripcion": "Circuito cerrado entre instalaciones fabriles sobre asfalto firme, con curvas enlazadas, horquillas de frenada y cambios de ritmo limpios.",
+  "categoria": "circuito",
+  "modalidad": "vueltas",
+  "cerrada": true,
+  "recompensa_monedas": 115,
+  "precio": 0,
+  "requisitos_desbloqueo": {
+    "licencia_id": "license_a"
+  },
+  "nivel": 1,
+  "ruta": {
+    "puntos_ruta": [
+      {"x": 0, "y": 0, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 180, "y": 0, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 360, "y": 20, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 520, "y": 90, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 640, "y": 210, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 690, "y": 370, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 650, "y": 530, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 530, "y": 650, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 370, "y": 690, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 220, "y": 670, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 140, "y": 770, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 160, "y": 920, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 260, "y": 1040, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 420, "y": 1080, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 580, "y": 1030, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 690, "y": 920, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 840, "y": 910, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 980, "y": 980, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 1080, "y": 1110, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 1060, "y": 1270, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 940, "y": 1380, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 770, "y": 1390, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 620, "y": 1310, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 460, "y": 1270, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 280, "y": 1290, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 110, "y": 1230, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": -20, "y": 1080, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": -60, "y": 860, "anchura_m": 10, "superficie_id": "asfalto"}
+    ]
+  },
+  "vueltas_por_defecto": 3,
+  "zona_escape": {
+    "anchura_m": 5.0
+  },
+  "entorno_id": "industrial",
+  "categorias_vehiculos_recomendadas": [
+    "compacto",
+    "deportivo",
+    "kart"
+  ]
+}

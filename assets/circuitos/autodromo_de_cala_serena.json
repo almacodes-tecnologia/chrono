@@ -1,0 +1,58 @@
+{
+  "id": "autodromo_de_cala_serena",
+  "nombre": "Autódromo de Cala Serena",
+  "pais": "España",
+  "descripcion": "Trazado cerrado de ritmo variado entre pinares y calas, combinando curvas amplias, chicanes suaves y un sector de asfalto ancho.",
+  "categoria": "circuito",
+  "modalidad": "vueltas",
+  "cerrada": true,
+  "recompensa_monedas": 110,
+  "precio": 0,
+  "requisitos_desbloqueo": {
+    "licencia_id": "license_a"
+  },
+  "nivel": 1,
+  "ruta": {
+    "puntos_ruta": [
+      {"x": 0, "y": 0, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 95, "y": -55, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 205, "y": -85, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": 325, "y": -75, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 435, "y": -30, "anchura_m": 15, "superficie_id": "asfalto"},
+      {"x": 545, "y": 25, "anchura_m": 15, "superficie_id": "asfalto"},
+      {"x": 645, "y": 95, "anchura_m": 15, "superficie_id": "asfalto"},
+      {"x": 715, "y": 190, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": 745, "y": 300, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": 725, "y": 415, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 655, "y": 510, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 550, "y": 565, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": 435, "y": 575, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 325, "y": 545, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 235, "y": 485, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": 155, "y": 435, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 65, "y": 445, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": -15, "y": 505, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": -75, "y": 595, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": -165, "y": 655, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": -275, "y": 665, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": -385, "y": 615, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": -465, "y": 525, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": -505, "y": 410, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": -495, "y": 290, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": -435, "y": 180, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": -335, "y": 100, "anchura_m": 10, "superficie_id": "asfalto_rugoso"},
+      {"x": -215, "y": 55, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": -100, "y": 30, "anchura_m": 10, "superficie_id": "asfalto"}
+    ]
+  },
+  "vueltas_por_defecto": 3,
+  "zona_escape": {
+    "anchura_m": 4.0
+  },
+  "entorno_id": "parque_costero",
+  "categorias_vehiculos_recomendadas": [
+    "compacto",
+    "deportivo",
+    "kart"
+  ]
+}

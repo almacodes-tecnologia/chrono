@@ -1,0 +1,70 @@
+{
+  "id": "circuito_urbano_de_villa_aurora",
+  "nombre": "Villa Aurora",
+  "pais": "Francia",
+  "descripcion": "Extenso circuito urbano cerrado inspirado en trazados de monoplazas y motos, con rectas rápidas, encadenamientos técnicos y horquillas exigentes.",
+  "categoria": "circuito",
+  "modalidad": "vueltas",
+  "cerrada": true,
+  "recompensa_monedas": 160,
+  "precio": 0,
+  "requisitos_desbloqueo": {
+    "licencia_id": "license_a"
+  },
+  "nivel": 1,
+  "ruta": {
+    "puntos_ruta": [
+      {"x": 0, "y": 0, "anchura_m": 16, "superficie_id": "asfalto"},
+      {"x": 200, "y": 10, "anchura_m": 16, "superficie_id": "asfalto"},
+      {"x": 400, "y": 20, "anchura_m": 15, "superficie_id": "asfalto"},
+      {"x": 575, "y": 95, "anchura_m": 14, "superficie_id": "asfalto"},
+      {"x": 685, "y": 235, "anchura_m": 14, "superficie_id": "asfalto"},
+      {"x": 665, "y": 395, "anchura_m": 14, "superficie_id": "asfalto"},
+      {"x": 545, "y": 495, "anchura_m": 15, "superficie_id": "asfalto"},
+      {"x": 385, "y": 495, "anchura_m": 15, "superficie_id": "asfalto"},
+      {"x": 255, "y": 575, "anchura_m": 14, "superficie_id": "asfalto"},
+      {"x": 215, "y": 725, "anchura_m": 14, "superficie_id": "asfalto"},
+      {"x": 275, "y": 875, "anchura_m": 14, "superficie_id": "asfalto"},
+      {"x": 215, "y": 1025, "anchura_m": 14, "superficie_id": "asfalto"},
+      {"x": 75, "y": 1115, "anchura_m": 15, "superficie_id": "asfalto"},
+      {"x": -95, "y": 1125, "anchura_m": 15, "superficie_id": "asfalto"},
+      {"x": -245, "y": 1055, "anchura_m": 14, "superficie_id": "asfalto"},
+      {"x": -335, "y": 915, "anchura_m": 14, "superficie_id": "asfalto"},
+      {"x": -365, "y": 755, "anchura_m": 14, "superficie_id": "asfalto"},
+      {"x": -485, "y": 705, "anchura_m": 14, "superficie_id": "asfalto"},
+      {"x": -615, "y": 765, "anchura_m": 14, "superficie_id": "asfalto"},
+      {"x": -665, "y": 905, "anchura_m": 14, "superficie_id": "asfalto"},
+      {"x": -605, "y": 1055, "anchura_m": 14, "superficie_id": "asfalto"},
+      {"x": -665, "y": 1195, "anchura_m": 14, "superficie_id": "asfalto"},
+      {"x": -805, "y": 1265, "anchura_m": 15, "superficie_id": "asfalto"},
+      {"x": -965, "y": 1245, "anchura_m": 15, "superficie_id": "asfalto"},
+      {"x": -1095, "y": 1145, "anchura_m": 14, "superficie_id": "asfalto"},
+      {"x": -1165, "y": 995, "anchura_m": 14, "superficie_id": "asfalto"},
+      {"x": -1155, "y": 825, "anchura_m": 14, "superficie_id": "asfalto"},
+      {"x": -1065, "y": 675, "anchura_m": 14, "superficie_id": "asfalto"},
+      {"x": -1105, "y": 515, "anchura_m": 14, "superficie_id": "asfalto"},
+      {"x": -1215, "y": 405, "anchura_m": 14, "superficie_id": "asfalto"},
+      {"x": -1255, "y": 255, "anchura_m": 14, "superficie_id": "asfalto"},
+      {"x": -1185, "y": 115, "anchura_m": 15, "superficie_id": "asfalto"},
+      {"x": -1035, "y": 45, "anchura_m": 15, "superficie_id": "asfalto"},
+      {"x": -875, "y": 75, "anchura_m": 15, "superficie_id": "asfalto"},
+      {"x": -745, "y": 155, "anchura_m": 15, "superficie_id": "asfalto"},
+      {"x": -615, "y": 145, "anchura_m": 15, "superficie_id": "asfalto"},
+      {"x": -515, "y": 55, "anchura_m": 15, "superficie_id": "asfalto"},
+      {"x": -385, "y": -5, "anchura_m": 16, "superficie_id": "asfalto"},
+      {"x": -225, "y": -15, "anchura_m": 16, "superficie_id": "asfalto"},
+      {"x": -105, "y": -8, "anchura_m": 16, "superficie_id": "asfalto"}
+    ]
+  },
+  "vueltas_por_defecto": 3,
+  "zona_escape": {
+    "anchura_m": 6.0
+  },
+  "entorno_id": "urbano",
+  "categorias_vehiculos_recomendadas": [
+    "deportivo",
+    "motocicleta",
+    "compacto",
+    "kart"
+  ]
+}

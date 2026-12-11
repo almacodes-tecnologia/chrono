@@ -1,0 +1,59 @@
+{
+  "id": "circuito_de_los_astilleros_de_ria_brava",
+  "nombre": "Astilleros de Ría Brava",
+  "pais": "Países Bajos",
+  "descripcion": "Circuito cerrado de entorno industrial mayoritariamente asfaltado, con un breve paso sobre grava que rompe la adherencia en plena vuelta.",
+  "categoria": "circuito",
+  "modalidad": "vueltas",
+  "cerrada": true,
+  "recompensa_monedas": 120,
+  "precio": 0,
+  "requisitos_desbloqueo": {
+    "licencia_id": "license_a"
+  },
+  "nivel": 1,
+  "ruta": {
+    "puntos_ruta": [
+      {"x": 0, "y": 0, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 250, "y": -30, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 500, "y": 15, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 730, "y": 125, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 925, "y": 295, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 1075, "y": 510, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 1170, "y": 755, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 1205, "y": 1020, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 1175, "y": 1290, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 1085, "y": 1545, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 935, "y": 1770, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 735, "y": 1950, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 495, "y": 2070, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 235, "y": 2120, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": -25, "y": 2095, "anchura_m": 10, "superficie_id": "grava"},
+      {"x": -260, "y": 1995, "anchura_m": 10, "superficie_id": "grava"},
+      {"x": -455, "y": 1825, "anchura_m": 10, "superficie_id": "grava"},
+      {"x": -595, "y": 1595, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": -665, "y": 1330, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": -660, "y": 1055, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": -580, "y": 795, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": -430, "y": 565, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": -220, "y": 395, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 25, "y": 315, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 280, "y": 335, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 505, "y": 445, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 655, "y": 625, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 695, "y": 845, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 605, "y": 1035, "anchura_m": 10, "superficie_id": "asfalto"},
+      {"x": 415, "y": 1125, "anchura_m": 10, "superficie_id": "asfalto"}
+    ]
+  },
+  "vueltas_por_defecto": 3,
+  "zona_escape": {
+    "anchura_m": 4.0
+  },
+  "entorno_id": "industrial",
+  "categorias_vehiculos_recomendadas": [
+    "compacto",
+    "deportivo",
+    "rally"
+  ]
+}
