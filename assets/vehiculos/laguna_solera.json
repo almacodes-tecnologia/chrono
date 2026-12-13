@@ -1,0 +1,108 @@
+{
+  "id": "laguna_solera",
+  "nombre": "Laguna Solera",
+  "descripcion": "Pequeño de líneas francas y chasis terco, hecho para devorar kilómetros de carretera secundaria cuando cae la tarde.",
+  "categoria": "compacto",
+  "fabricante": "Laguna",
+  "pais": "España",
+  "precio": 0,
+  "vehiculo_inicial": false,
+  "requisitos_desbloqueo": {
+    "licencia_id": null,
+    "circuitos_completados_ids": [],
+    "campeonato_id": null
+  },
+  "rendimiento": {
+    "potencia_kw": 74,
+    "peso_kg": 920,
+    "aerodinamica": 50,
+    "resistencia_superficies": {
+      "asfalto": 1.0,
+      "asfalto_rugoso": 1.05,
+      "grava": 1.19,
+      "tierra": 1.24,
+      "arena": 1.39,
+      "hierba": 1.3,
+      "barro": 1.43,
+      "nieve": 1.38,
+      "hielo": 1.5,
+      "roca": 1.48
+    },
+    "agarre_en_superficies": {
+      "asfalto": 0.99,
+      "asfalto_rugoso": 1.0,
+      "grava": 0.74,
+      "tierra": 0.89,
+      "arena": 0.63,
+      "hierba": 0.95,
+      "barro": 0.75,
+      "nieve": 0.84,
+      "hielo": 0.58,
+      "roca": 0.84
+    },
+    "penalizacion_fuera_pista": 0.32
+  },
+  "manejo": {
+    "respuesta_direccion": 70,
+    "multiplicador_giro": 0.98,
+    "eficacia_frenada": null
+  },
+  "dimensiones": {
+    "longitud_m": 3.78,
+    "anchura_m": 1.7,
+    "altura_m": 1.46,
+    "escala_visual": 1.0
+  },
+  "visual": {
+    "tipo_renderizado": "coche",
+    "vista": "cenital",
+    "estilo": "compacto",
+    "proporciones": {
+      "anchura": 0.45,
+      "posicion_cabina": 0.5
+    },
+    "carroceria": {
+      "forma": "compacta",
+      "morro": "corto_recto",
+      "trasera": "corta_redondeada",
+      "aleron": null,
+      "paragolpes": "reforzado",
+      "pasos_rueda": null,
+      "faldones": "discretos"
+    },
+    "cristales": {
+      "parabrisas": "convencional",
+      "luneta_trasera": "estrecha",
+      "marco": "oscuro"
+    },
+    "ruedas": {
+      "tipo": "seis_radios",
+      "color_neumatico": null,
+      "color_llanta": null,
+      "tamano": 0.155,
+      "descubiertas": false
+    },
+    "faros": {
+      "tipo": "convencionales",
+      "forma": "redonda",
+      "auxiliares": true
+    },
+    "colores": {
+      "principal": "#2F5E4E",
+      "secundario": "#EFECE4",
+      "acento": "#8C6D46",
+      "cristales": "#1E2D36",
+      "faros": "#FFF3C4",
+      "neumaticos": "#15171A",
+      "llantas": "#B8BDC4"
+    },
+    "acabado": {
+      "contorno": true,
+      "nivel_detalle": 3
+    },
+    "accesorios": [
+      "faldillas_barro",
+      "faros_delanteros_extra"
+    ]
+  }
+}
