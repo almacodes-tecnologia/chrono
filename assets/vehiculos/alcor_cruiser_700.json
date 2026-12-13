@@ -19,32 +19,32 @@
     "aerodinamica": 25,
     "resistencia_superficies": {
       "asfalto": 1.0,
-      "asfalto_rugoso": 1.20,
+      "asfalto_rugoso": 1.05,
       "grava": 2.8,
-      "tierra": 1.9,
+      "tierra": 1.35,
       "arena": 2.85,
-      "hierba": 1.75,
+      "hierba": 1.55,
       "barro": 2.1,
       "nieve": 2.1,
       "hielo": 2.0,
-      "roca": 2.0
+      "roca": 1.77
     },
     "agarre_en_superficies": {
     "asfalto": 1.0,
-    "asfalto_rugoso": 0.95,
-    "grava": 0.71,
-    "tierra": 0.83,
-    "arena": 0.68,
-    "hierba": 0.88,
-    "barro": 0.65,
-    "nieve": 0.60,
-    "hielo": 0.50,
-    "roca": 0.95
+    "asfalto_rugoso": 0.99,
+    "grava": 0.79,
+    "tierra": 0.92,
+    "arena": 0.67,
+    "hierba": 0.90,
+    "barro": 0.67,
+    "nieve": 0.69,
+    "hielo": 0.55,
+    "roca": 0.90
   },
     "penalizacion_fuera_pista": 0.35
   },
   "manejo": {
-    "respuesta_direccion": 42,
+    "respuesta_direccion": 38,
     "multiplicador_giro": 0.55
   },
   "dimensiones": {
