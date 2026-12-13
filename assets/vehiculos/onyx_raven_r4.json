@@ -1,0 +1,111 @@
+{
+  "id": "onyx_raven_r4",
+  "nombre": "Onyx Raven R4",
+  "descripcion": "Coche de rally de estampa oscura y pisada quirúrgica, diseñado para apurar frenadas sobre grava suelta y asfalto húmedo.",
+  "categoria": "rally",
+  "fabricante": "Onyx",
+  "pais": "Reino Unido",
+  "precio": 0,
+  "vehiculo_inicial": false,
+  "requisitos_desbloqueo": {
+    "licencia_id": null,
+    "circuitos_completados_ids": [],
+    "campeonato_id": null
+  },
+  "rendimiento": {
+    "potencia_kw": 204,
+    "peso_kg": 1175,
+    "aerodinamica": 67,
+    "resistencia_superficies": {
+      "asfalto": 1.04,
+      "asfalto_rugoso": 0.97,
+      "grava": 0.86,
+      "tierra": 0.84,
+      "arena": 1.11,
+      "hierba": 1.03,
+      "barro": 0.94,
+      "nieve": 0.93,
+      "hielo": 1.16,
+      "roca": 1.08
+    },
+    "agarre_en_superficies": {
+      "asfalto": 1.03,
+      "asfalto_rugoso": 1.01,
+      "grava": 0.87,
+      "tierra": 1.01,
+      "arena": 0.82,
+      "hierba": 0.98,
+      "barro": 0.85,
+      "nieve": 0.84,
+      "hielo": 0.68,
+      "roca": 0.9
+    },
+    "penalizacion_fuera_pista": 0.23
+  },
+  "manejo": {
+    "respuesta_direccion": 91,
+    "multiplicador_giro": 1.19,
+    "eficacia_frenada": null
+  },
+  "dimensiones": {
+    "longitud_m": 4.2,
+    "anchura_m": 1.87,
+    "altura_m": 1.45,
+    "escala_visual": 1.01
+  },
+  "visual": {
+    "tipo_renderizado": "coche",
+    "vista": "cenital",
+    "estilo": "rally",
+    "proporciones": {
+      "anchura": 0.5,
+      "posicion_cabina": 0.45
+    },
+    "carroceria": {
+      "forma": "rally_ensanchada",
+      "morro": "afilado",
+      "trasera": "compacta",
+      "aleron": "elevado",
+      "paragolpes": "competicion",
+      "pasos_rueda": "ensanchados",
+      "faldones": "deportivos"
+    },
+    "cristales": {
+      "parabrisas": "inclinado",
+      "luneta_trasera": "convencional",
+      "marco": "oscuro"
+    },
+    "ruedas": {
+      "tipo": "rally_multirradio",
+      "color_neumatico": "#15171A",
+      "color_llanta": "#C9A24D",
+      "tamano": 0.19,
+      "descubiertas": false
+    },
+    "faros": {
+      "tipo": "rally",
+      "forma": "rasgada",
+      "auxiliares": true
+    },
+    "colores": {
+      "principal": "#1A1D24",
+      "secundario": "#4A5260",
+      "acento": "#C9A24D",
+      "cristales": "#16222F",
+      "faros": "#F2F7FF",
+      "neumaticos": "#15171A",
+      "llantas": "#C9A24D"
+    },
+    "acabado": {
+      "contorno": true,
+      "nivel_detalle": 4
+    },
+    "accesorios": [
+      "decoracion_competicion",
+      "aleron_trasero_elevado",
+      "faros_auxiliares",
+      "pasos_rueda_ensanchados",
+      "toma_techo_rally"
+    ]
+  }
+}

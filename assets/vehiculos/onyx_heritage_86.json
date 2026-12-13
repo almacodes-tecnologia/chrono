@@ -1,0 +1,110 @@
+{
+  "id": "onyx_heritage_86",
+  "nombre": "Onyx Heritage 86",
+  "descripcion": "Clásico de rally corto y nervudo, con batalla contenida y un tren trasero juguetón que pide cruzar el coche antes de cada vértice.",
+  "categoria": "rally",
+  "fabricante": "Onyx",
+  "pais": "Reino Unido",
+  "precio": 0,
+  "vehiculo_inicial": false,
+  "requisitos_desbloqueo": {
+    "licencia_id": null,
+    "circuitos_completados_ids": [],
+    "campeonato_id": null
+  },
+  "rendimiento": {
+    "potencia_kw": 186,
+    "peso_kg": 1060,
+    "aerodinamica": 56,
+    "resistencia_superficies": {
+      "asfalto": 1.09,
+      "asfalto_rugoso": 0.99,
+      "grava": 0.85,
+      "tierra": 0.82,
+      "arena": 1.09,
+      "hierba": 1.02,
+      "barro": 0.92,
+      "nieve": 0.95,
+      "hielo": 1.19,
+      "roca": 1.09
+    },
+    "agarre_en_superficies": {
+      "asfalto": 0.98,
+      "asfalto_rugoso": 1.0,
+      "grava": 0.88,
+      "tierra": 1.02,
+      "arena": 0.83,
+      "hierba": 0.99,
+      "barro": 0.87,
+      "nieve": 0.82,
+      "hielo": 0.65,
+      "roca": 0.9
+    },
+    "penalizacion_fuera_pista": 0.22
+  },
+  "manejo": {
+    "respuesta_direccion": 92,
+    "multiplicador_giro": 1.22,
+    "eficacia_frenada": null
+  },
+  "dimensiones": {
+    "longitud_m": 3.98,
+    "anchura_m": 1.82,
+    "altura_m": 1.44,
+    "escala_visual": 0.98
+  },
+  "visual": {
+    "tipo_renderizado": "coche",
+    "vista": "cenital",
+    "estilo": "rally",
+    "proporciones": {
+      "anchura": 0.48,
+      "posicion_cabina": 0.48
+    },
+    "carroceria": {
+      "forma": "rally_ensanchada",
+      "morro": "corto_recto",
+      "trasera": "compacta",
+      "aleron": "pequeno",
+      "paragolpes": "competicion",
+      "pasos_rueda": "ensanchados",
+      "faldones": "discretos"
+    },
+    "cristales": {
+      "parabrisas": "convencional",
+      "luneta_trasera": "amplia",
+      "marco": "oscuro"
+    },
+    "ruedas": {
+      "tipo": "rally_multirradio",
+      "color_neumatico": "#17191D",
+      "color_llanta": "#EFE8D8",
+      "tamano": 0.185,
+      "descubiertas": false
+    },
+    "faros": {
+      "tipo": "rally",
+      "forma": "redonda",
+      "auxiliares": true
+    },
+    "colores": {
+      "principal": "#1B4332",
+      "secundario": "#EFE8D8",
+      "acento": "#B83B2B",
+      "cristales": "#1D2C3A",
+      "faros": "#FFF3C4",
+      "neumaticos": "#17191D",
+      "llantas": "#EFE8D8"
+    },
+    "acabado": {
+      "contorno": true,
+      "nivel_detalle": 4
+    },
+    "accesorios": [
+      "decoracion_competicion",
+      "faros_auxiliares",
+      "pasos_rueda_ensanchados",
+      "faldillas_barro"
+    ]
+  }
+}

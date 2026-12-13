@@ -1,0 +1,111 @@
+{
+  "id": "solaris_kaze_rx",
+  "nombre": "Solaris Kaze RX",
+  "descripcion": "Bestia de tracción total y paso ancho, nacida para cruzar de lado entre pistas forestales y barrancos polvorientos.",
+  "categoria": "rally",
+  "fabricante": "Solaris",
+  "pais": "Japón",
+  "precio": 0,
+  "vehiculo_inicial": false,
+  "requisitos_desbloqueo": {
+    "licencia_id": null,
+    "circuitos_completados_ids": [],
+    "campeonato_id": null
+  },
+  "rendimiento": {
+    "potencia_kw": 205,
+    "peso_kg": 1210,
+    "aerodinamica": 65,
+    "resistencia_superficies": {
+      "asfalto": 1.06,
+      "asfalto_rugoso": 0.98,
+      "grava": 0.85,
+      "tierra": 0.82,
+      "arena": 1.08,
+      "hierba": 1.02,
+      "barro": 0.93,
+      "nieve": 0.97,
+      "hielo": 1.22,
+      "roca": 1.09
+    },
+    "agarre_en_superficies": {
+      "asfalto": 1.01,
+      "asfalto_rugoso": 1.01,
+      "grava": 0.88,
+      "tierra": 1.02,
+      "arena": 0.84,
+      "hierba": 0.99,
+      "barro": 0.86,
+      "nieve": 0.8,
+      "hielo": 0.64,
+      "roca": 0.91
+    },
+    "penalizacion_fuera_pista": 0.22
+  },
+  "manejo": {
+    "respuesta_direccion": 90,
+    "multiplicador_giro": 1.19,
+    "eficacia_frenada": null
+  },
+  "dimensiones": {
+    "longitud_m": 4.24,
+    "anchura_m": 1.88,
+    "altura_m": 1.46,
+    "escala_visual": 1.01
+  },
+  "visual": {
+    "tipo_renderizado": "coche",
+    "vista": "cenital",
+    "estilo": "rally",
+    "proporciones": {
+      "anchura": 0.5,
+      "posicion_cabina": 0.45
+    },
+    "carroceria": {
+      "forma": "rally_ensanchada",
+      "morro": "afilado",
+      "trasera": "compacta",
+      "aleron": "elevado",
+      "paragolpes": "competicion",
+      "pasos_rueda": "ensanchados",
+      "faldones": "deportivos"
+    },
+    "cristales": {
+      "parabrisas": "inclinado",
+      "luneta_trasera": "convencional",
+      "marco": "oscuro"
+    },
+    "ruedas": {
+      "tipo": "rally_multirradio",
+      "color_neumatico": "#16181C",
+      "color_llanta": "#D8B24C",
+      "tamano": 0.195,
+      "descubiertas": false
+    },
+    "faros": {
+      "tipo": "rally",
+      "forma": "rasgada",
+      "auxiliares": true
+    },
+    "colores": {
+      "principal": "#1B3B7A",
+      "secundario": "#F4F1EA",
+      "acento": "#E8A325",
+      "cristales": "#1A2A3A",
+      "faros": "#FFF5D6",
+      "neumaticos": "#16181C",
+      "llantas": "#D8B24C"
+    },
+    "acabado": {
+      "contorno": true,
+      "nivel_detalle": 4
+    },
+    "accesorios": [
+      "decoracion_competicion",
+      "aleron_trasero_elevado",
+      "faros_auxiliares",
+      "pasos_rueda_ensanchados",
+      "toma_techo_rally"
+    ]
+  }
+}

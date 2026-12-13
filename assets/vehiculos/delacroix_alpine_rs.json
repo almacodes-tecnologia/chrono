@@ -1,0 +1,110 @@
+{
+  "id": "delacroix_alpine_rs",
+  "nombre": "Delacroix Alpine RS",
+  "descripcion": "Compacto de rally afilado y ágil, nacido para enlazar curvas cerradas entre bosques y puertos de montaña a ritmo vivo.",
+  "categoria": "rally",
+  "fabricante": "Delacroix",
+  "pais": "Francia",
+  "precio": 0,
+  "vehiculo_inicial": false,
+  "requisitos_desbloqueo": {
+    "licencia_id": null,
+    "circuitos_completados_ids": [],
+    "campeonato_id": null
+  },
+  "rendimiento": {
+    "potencia_kw": 200,
+    "peso_kg": 1155,
+    "aerodinamica": 66,
+    "resistencia_superficies": {
+      "asfalto": 1.05,
+      "asfalto_rugoso": 0.99,
+      "grava": 0.87,
+      "tierra": 0.84,
+      "arena": 1.13,
+      "hierba": 1.04,
+      "barro": 0.95,
+      "nieve": 0.91,
+      "hielo": 1.14,
+      "roca": 1.11
+    },
+    "agarre_en_superficies": {
+      "asfalto": 1.02,
+      "asfalto_rugoso": 1.0,
+      "grava": 0.86,
+      "tierra": 1.0,
+      "arena": 0.81,
+      "hierba": 0.99,
+      "barro": 0.84,
+      "nieve": 0.86,
+      "hielo": 0.7,
+      "roca": 0.88
+    },
+    "penalizacion_fuera_pista": 0.24
+  },
+  "manejo": {
+    "respuesta_direccion": 91,
+    "multiplicador_giro": 1.2,
+    "eficacia_frenada": null
+  },
+  "dimensiones": {
+    "longitud_m": 4.14,
+    "anchura_m": 1.84,
+    "altura_m": 1.45,
+    "escala_visual": 1.0
+  },
+  "visual": {
+    "tipo_renderizado": "coche",
+    "vista": "cenital",
+    "estilo": "rally",
+    "proporciones": {
+      "anchura": 0.49,
+      "posicion_cabina": 0.46
+    },
+    "carroceria": {
+      "forma": "rally_ensanchada",
+      "morro": "afilado",
+      "trasera": "compacta",
+      "aleron": "elevado",
+      "paragolpes": "competicion",
+      "pasos_rueda": "ensanchados",
+      "faldones": "deportivos"
+    },
+    "cristales": {
+      "parabrisas": "inclinado",
+      "luneta_trasera": "convencional",
+      "marco": "oscuro"
+    },
+    "ruedas": {
+      "tipo": "rally_multirradio",
+      "color_neumatico": "#17191D",
+      "color_llanta": "#DCE2E8",
+      "tamano": 0.19,
+      "descubiertas": false
+    },
+    "faros": {
+      "tipo": "rally",
+      "forma": "rasgada",
+      "auxiliares": true
+    },
+    "colores": {
+      "principal": "#1E5BB8",
+      "secundario": "#F4F1EA",
+      "acento": "#D93829",
+      "cristales": "#1A2938",
+      "faros": "#FFF5D6",
+      "neumaticos": "#17191D",
+      "llantas": "#DCE2E8"
+    },
+    "acabado": {
+      "contorno": true,
+      "nivel_detalle": 4
+    },
+    "accesorios": [
+      "decoracion_competicion",
+      "aleron_trasero_elevado",
+      "faros_auxiliares",
+      "pasos_rueda_ensanchados"
+    ]
+  }
+}

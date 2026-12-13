@@ -1,0 +1,111 @@
+{
+  "id": "duna_sahara_r",
+  "nombre": "Duna Sahara R",
+  "descripcion": "Coche de rally de suspensión generosa y pisada firme, hecho para tragar arena suelta, roderas y caminos castigados sin pestañear.",
+  "categoria": "rally",
+  "fabricante": "Duna",
+  "pais": "Portugal",
+  "precio": 0,
+  "vehiculo_inicial": false,
+  "requisitos_desbloqueo": {
+    "licencia_id": null,
+    "circuitos_completados_ids": [],
+    "campeonato_id": null
+  },
+  "rendimiento": {
+    "potencia_kw": 194,
+    "peso_kg": 1235,
+    "aerodinamica": 60,
+    "resistencia_superficies": {
+      "asfalto": 1.1,
+      "asfalto_rugoso": 0.96,
+      "grava": 0.84,
+      "tierra": 0.82,
+      "arena": 0.96,
+      "hierba": 1.01,
+      "barro": 0.92,
+      "nieve": 0.98,
+      "hielo": 1.24,
+      "roca": 1.02
+    },
+    "agarre_en_superficies": {
+      "asfalto": 0.98,
+      "asfalto_rugoso": 1.01,
+      "grava": 0.89,
+      "tierra": 1.0,
+      "arena": 0.91,
+      "hierba": 0.97,
+      "barro": 0.86,
+      "nieve": 0.79,
+      "hielo": 0.63,
+      "roca": 0.93
+    },
+    "penalizacion_fuera_pista": 0.21
+  },
+  "manejo": {
+    "respuesta_direccion": 86,
+    "multiplicador_giro": 1.15,
+    "eficacia_frenada": null
+  },
+  "dimensiones": {
+    "longitud_m": 4.21,
+    "anchura_m": 1.87,
+    "altura_m": 1.5,
+    "escala_visual": 1.02
+  },
+  "visual": {
+    "tipo_renderizado": "coche",
+    "vista": "cenital",
+    "estilo": "rally",
+    "proporciones": {
+      "anchura": 0.5,
+      "posicion_cabina": 0.47
+    },
+    "carroceria": {
+      "forma": "rally_ensanchada",
+      "morro": "reforzado",
+      "trasera": "compacta",
+      "aleron": "elevado",
+      "paragolpes": "competicion",
+      "pasos_rueda": "ensanchados",
+      "faldones": "reforzados"
+    },
+    "cristales": {
+      "parabrisas": "inclinado",
+      "luneta_trasera": "convencional",
+      "marco": "oscuro"
+    },
+    "ruedas": {
+      "tipo": "rally_multirradio",
+      "color_neumatico": "#16181C",
+      "color_llanta": "#B88A44",
+      "tamano": 0.2,
+      "descubiertas": false
+    },
+    "faros": {
+      "tipo": "rally",
+      "forma": "cuadrada",
+      "auxiliares": true
+    },
+    "colores": {
+      "principal": "#D49B35",
+      "secundario": "#4A3222",
+      "acento": "#F3ECE0",
+      "cristales": "#1A2936",
+      "faros": "#FFF4D2",
+      "neumaticos": "#16181C",
+      "llantas": "#B88A44"
+    },
+    "acabado": {
+      "contorno": true,
+      "nivel_detalle": 4
+    },
+    "accesorios": [
+      "decoracion_competicion",
+      "aleron_trasero_elevado",
+      "faros_auxiliares",
+      "pasos_rueda_ensanchados",
+      "faldillas_barro"
+    ]
+  }
+}

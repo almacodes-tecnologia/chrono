@@ -1,0 +1,111 @@
+{
+  "id": "nordvik_valkyrie_rs",
+  "nombre": "Nordvik Valkyrie RS",
+  "descripcion": "Coche de rally nórdico de trazo agresivo y tracción implacable, templado para volar sobre pistas heladas y caminos forestales.",
+  "categoria": "rally",
+  "fabricante": "Nordvik",
+  "pais": "Noruega",
+  "precio": 0,
+  "vehiculo_inicial": false,
+  "requisitos_desbloqueo": {
+    "licencia_id": null,
+    "circuitos_completados_ids": [],
+    "campeonato_id": null
+  },
+  "rendimiento": {
+    "potencia_kw": 208,
+    "peso_kg": 1195,
+    "aerodinamica": 68,
+    "resistencia_superficies": {
+      "asfalto": 1.07,
+      "asfalto_rugoso": 0.99,
+      "grava": 0.87,
+      "tierra": 0.85,
+      "arena": 1.14,
+      "hierba": 1.04,
+      "barro": 0.95,
+      "nieve": 0.84,
+      "hielo": 1.02,
+      "roca": 1.11
+    },
+    "agarre_en_superficies": {
+      "asfalto": 1.0,
+      "asfalto_rugoso": 1.0,
+      "grava": 0.86,
+      "tierra": 0.99,
+      "arena": 0.8,
+      "hierba": 0.98,
+      "barro": 0.85,
+      "nieve": 0.92,
+      "hielo": 0.78,
+      "roca": 0.88
+    },
+    "penalizacion_fuera_pista": 0.23
+  },
+  "manejo": {
+    "respuesta_direccion": 90,
+    "multiplicador_giro": 1.18,
+    "eficacia_frenada": null
+  },
+  "dimensiones": {
+    "longitud_m": 4.23,
+    "anchura_m": 1.88,
+    "altura_m": 1.47,
+    "escala_visual": 1.01
+  },
+  "visual": {
+    "tipo_renderizado": "coche",
+    "vista": "cenital",
+    "estilo": "rally",
+    "proporciones": {
+      "anchura": 0.5,
+      "posicion_cabina": 0.45
+    },
+    "carroceria": {
+      "forma": "rally_ensanchada",
+      "morro": "afilado",
+      "trasera": "compacta",
+      "aleron": "elevado",
+      "paragolpes": "competicion",
+      "pasos_rueda": "ensanchados",
+      "faldones": "deportivos"
+    },
+    "cristales": {
+      "parabrisas": "inclinado",
+      "luneta_trasera": "convencional",
+      "marco": "oscuro"
+    },
+    "ruedas": {
+      "tipo": "rally_multirradio",
+      "color_neumatico": "#16181C",
+      "color_llanta": "#F2F4F7",
+      "tamano": 0.195,
+      "descubiertas": false
+    },
+    "faros": {
+      "tipo": "rally",
+      "forma": "rasgada",
+      "auxiliares": true
+    },
+    "colores": {
+      "principal": "#1B365D",
+      "secundario": "#F2F4F7",
+      "acento": "#FF5A1F",
+      "cristales": "#1A2A3A",
+      "faros": "#F2F7FF",
+      "neumaticos": "#16181C",
+      "llantas": "#F2F4F7"
+    },
+    "acabado": {
+      "contorno": true,
+      "nivel_detalle": 4
+    },
+    "accesorios": [
+      "decoracion_competicion",
+      "aleron_trasero_elevado",
+      "faros_auxiliares",
+      "pasos_rueda_ensanchados",
+      "toma_techo_rally"
+    ]
+  }
+}

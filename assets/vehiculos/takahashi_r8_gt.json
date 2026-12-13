@@ -1,0 +1,109 @@
+{
+  "id": "takahashi_r8_gt",
+  "nombre": "Takahashi R8 GT",
+  "descripcion": "Cupé de respuesta afilada y paso por curva directo, hecho para enlazar horquillas y rectas cortas con precisión de relojero.",
+  "categoria": "deportivo",
+  "fabricante": "Takahashi",
+  "pais": "Japón",
+  "precio": 0,
+  "vehiculo_inicial": false,
+  "requisitos_desbloqueo": {
+    "licencia_id": null,
+    "circuitos_completados_ids": [],
+    "campeonato_id": null
+  },
+  "rendimiento": {
+    "potencia_kw": 206,
+    "peso_kg": 1145,
+    "aerodinamica": 86,
+    "resistencia_superficies": {
+      "asfalto": 1.0,
+      "asfalto_rugoso": 1.22,
+      "grava": 2.38,
+      "tierra": 1.95,
+      "arena": 2.66,
+      "hierba": 1.98,
+      "barro": 2.25,
+      "nieve": 2.0,
+      "hielo": 1.82,
+      "roca": 1.9
+    },
+    "agarre_en_superficies": {
+      "asfalto": 1.03,
+      "asfalto_rugoso": 0.94,
+      "grava": 0.71,
+      "tierra": 0.82,
+      "arena": 0.6,
+      "hierba": 0.89,
+      "barro": 0.63,
+      "nieve": 0.62,
+      "hielo": 0.53,
+      "roca": 0.76
+    },
+    "penalizacion_fuera_pista": 0.5
+  },
+  "manejo": {
+    "respuesta_direccion": 85,
+    "multiplicador_giro": 0.97,
+    "eficacia_frenada": 86
+  },
+  "dimensiones": {
+    "longitud_m": 4.44,
+    "anchura_m": 1.88,
+    "altura_m": 1.21,
+    "escala_visual": 1.05
+  },
+  "visual": {
+    "tipo_renderizado": "coche",
+    "vista": "cenital",
+    "estilo": "gran_turismo",
+    "proporciones": {
+      "anchura": 0.49,
+      "posicion_cabina": 0.45
+    },
+    "carroceria": {
+      "forma": "deportiva_alargada",
+      "morro": "muy_afilado",
+      "trasera": "ancha",
+      "aleron": "deportivo",
+      "paragolpes": "aerodinamico",
+      "pasos_rueda": "marcados",
+      "faldones": "deportivos"
+    },
+    "cristales": {
+      "parabrisas": "inclinado",
+      "luneta_trasera": "estrecha",
+      "marco": "oscuro"
+    },
+    "ruedas": {
+      "tipo": "deportivas_multirradio",
+      "color_neumatico": null,
+      "color_llanta": null,
+      "tamano": 0.175,
+      "descubiertas": false
+    },
+    "faros": {
+      "tipo": "alargados",
+      "forma": "afilada",
+      "auxiliares": false
+    },
+    "colores": {
+      "principal": "#C82832",
+      "secundario": "#F4EFE6",
+      "acento": "#232830",
+      "cristales": "#192634",
+      "faros": "#F2F7FF",
+      "neumaticos": "#15171A",
+      "llantas": "#B8C0C8"
+    },
+    "acabado": {
+      "contorno": true,
+      "nivel_detalle": 4
+    },
+    "accesorios": [
+      "escape_trasero",
+      "aleron_deportivo",
+      "tomas_aire_capo"
+    ]
+  }
+}
