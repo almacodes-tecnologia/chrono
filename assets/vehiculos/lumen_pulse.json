@@ -1,0 +1,105 @@
+{
+  "id": "lumen_pulse",
+  "nombre": "Lumen Pulse",
+  "descripcion": "Coche eléctrico de ciudad con silueta limpia y entrega silenciosa, diseñado para colarse entre el tráfico sin llamar la atención.",
+  "categoria": "compacto",
+  "fabricante": "Lumen",
+  "pais": "Estados Unidos",
+  "precio": 0,
+  "vehiculo_inicial": false,
+  "requisitos_desbloqueo": {
+    "licencia_id": null,
+    "circuitos_completados_ids": [],
+    "campeonato_id": null
+  },
+  "rendimiento": {
+    "potencia_kw": 68,
+    "peso_kg": 1140,
+    "aerodinamica": 61,
+    "resistencia_superficies": {
+      "asfalto": 1.0,
+      "asfalto_rugoso": 1.09,
+      "grava": 1.28,
+      "tierra": 1.33,
+      "arena": 1.49,
+      "hierba": 1.38,
+      "barro": 1.52,
+      "nieve": 1.43,
+      "hielo": 1.55,
+      "roca": 1.58
+    },
+    "agarre_en_superficies": {
+      "asfalto": 1.01,
+      "asfalto_rugoso": 0.96,
+      "grava": 0.66,
+      "tierra": 0.82,
+      "arena": 0.56,
+      "hierba": 0.9,
+      "barro": 0.68,
+      "nieve": 0.78,
+      "hielo": 0.54,
+      "roca": 0.78
+    },
+    "penalizacion_fuera_pista": 0.37
+  },
+  "manejo": {
+    "respuesta_direccion": 74,
+    "multiplicador_giro": 1.01,
+    "eficacia_frenada": null
+  },
+  "dimensiones": {
+    "longitud_m": 3.81,
+    "anchura_m": 1.74,
+    "altura_m": 1.49,
+    "escala_visual": 1.0
+  },
+  "visual": {
+    "tipo_renderizado": "coche",
+    "vista": "cenital",
+    "estilo": "compacto",
+    "proporciones": {
+      "anchura": 0.47,
+      "posicion_cabina": 0.45
+    },
+    "carroceria": {
+      "forma": "compacta",
+      "morro": "suave_cerrado",
+      "trasera": "corta_redondeada",
+      "aleron": null,
+      "paragolpes": "integrado",
+      "pasos_rueda": null,
+      "faldones": null
+    },
+    "cristales": {
+      "parabrisas": "inclinado",
+      "luneta_trasera": "amplia",
+      "marco": "oscuro"
+    },
+    "ruedas": {
+      "tipo": "cuatro_radios",
+      "color_neumatico": null,
+      "color_llanta": null,
+      "tamano": 0.16,
+      "descubiertas": false
+    },
+    "faros": {
+      "tipo": "led",
+      "forma": "estrecha",
+      "auxiliares": false
+    },
+    "colores": {
+      "principal": "#E5B82B",
+      "secundario": "#F2F4F7",
+      "acento": "#1C2128",
+      "cristales": "#1D2C3A",
+      "faros": "#EAF6FF",
+      "neumaticos": "#15171A",
+      "llantas": "#CFD5DD"
+    },
+    "acabado": {
+      "contorno": true,
+      "nivel_detalle": 3
+    },
+    "accesorios": []
+  }
+}
