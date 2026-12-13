@@ -1,0 +1,109 @@
+{
+  "id": "zentauri_apex_gt",
+  "nombre": "Zentauri Apex GT",
+  "descripcion": "Cupé de hombros anchos y pisada aplomada, concebido para devorar curvas rápidas con una precisión fría y implacable.",
+  "categoria": "deportivo",
+  "fabricante": "Zentauri",
+  "pais": "Suiza",
+  "precio": 0,
+  "vehiculo_inicial": false,
+  "requisitos_desbloqueo": {
+    "licencia_id": null,
+    "circuitos_completados_ids": [],
+    "campeonato_id": null
+  },
+  "rendimiento": {
+    "potencia_kw": 210,
+    "peso_kg": 1190,
+    "aerodinamica": 88,
+    "resistencia_superficies": {
+      "asfalto": 1.0,
+      "asfalto_rugoso": 1.26,
+      "grava": 2.48,
+      "tierra": 2.05,
+      "arena": 2.78,
+      "hierba": 2.08,
+      "barro": 2.35,
+      "nieve": 2.08,
+      "hielo": 1.88,
+      "roca": 1.98
+    },
+    "agarre_en_superficies": {
+      "asfalto": 1.04,
+      "asfalto_rugoso": 0.93,
+      "grava": 0.69,
+      "tierra": 0.8,
+      "arena": 0.58,
+      "hierba": 0.87,
+      "barro": 0.61,
+      "nieve": 0.6,
+      "hielo": 0.51,
+      "roca": 0.74
+    },
+    "penalizacion_fuera_pista": 0.55
+  },
+  "manejo": {
+    "respuesta_direccion": 84,
+    "multiplicador_giro": 0.96,
+    "eficacia_frenada": 88
+  },
+  "dimensiones": {
+    "longitud_m": 4.46,
+    "anchura_m": 1.92,
+    "altura_m": 1.2,
+    "escala_visual": 1.06
+  },
+  "visual": {
+    "tipo_renderizado": "coche",
+    "vista": "cenital",
+    "estilo": "gran_turismo",
+    "proporciones": {
+      "anchura": 0.5,
+      "posicion_cabina": 0.46
+    },
+    "carroceria": {
+      "forma": "deportiva_alargada",
+      "morro": "afilado",
+      "trasera": "muy_ancha",
+      "aleron": "deportivo_alto",
+      "paragolpes": "aerodinamico",
+      "pasos_rueda": "marcados",
+      "faldones": "deportivos"
+    },
+    "cristales": {
+      "parabrisas": "inclinado",
+      "luneta_trasera": "estrecha",
+      "marco": "oscuro"
+    },
+    "ruedas": {
+      "tipo": "deportivas_multirradio",
+      "color_neumatico": null,
+      "color_llanta": null,
+      "tamano": 0.18,
+      "descubiertas": false
+    },
+    "faros": {
+      "tipo": "alargados",
+      "forma": "estrecha",
+      "auxiliares": false
+    },
+    "colores": {
+      "principal": "#1E3A5F",
+      "secundario": "#DCE2E8",
+      "acento": "#E06D3B",
+      "cristales": "#162433",
+      "faros": "#EAF6FF",
+      "neumaticos": "#15171A",
+      "llantas": "#C4CCD4"
+    },
+    "acabado": {
+      "contorno": true,
+      "nivel_detalle": 4
+    },
+    "accesorios": [
+      "escape_trasero",
+      "aleron_deportivo",
+      "difusor_trasero"
+    ]
+  }
+}

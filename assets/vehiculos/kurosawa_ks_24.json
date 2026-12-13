@@ -1,0 +1,111 @@
+{
+  "id": "kurosawa_ks_24",
+  "nombre": "Kurosawa KS-24",
+  "descripcion": "Monoplaza de tacto afilado y mecánica obediente, nacido para clavar el vértice de cada curva sin malgastar un gramo de tracción.",
+  "categoria": "formula",
+  "fabricante": "Kurosawa",
+  "pais": "Japón",
+  "precio": 0,
+  "vehiculo_inicial": false,
+  "requisitos_desbloqueo": {
+    "licencia_id": null,
+    "circuitos_completados_ids": [],
+    "campeonato_id": null
+  },
+  "rendimiento": {
+    "potencia_kw": 532,
+    "peso_kg": 796,
+    "aerodinamica": 97,
+    "resistencia_superficies": {
+      "asfalto": 1.0,
+      "asfalto_rugoso": 1.78,
+      "grava": 4.55,
+      "tierra": 3.45,
+      "arena": 3.75,
+      "hierba": 2.68,
+      "barro": 4.45,
+      "nieve": 3.85,
+      "hielo": 1.88,
+      "roca": 4.65
+    },
+    "agarre_en_superficies": {
+      "asfalto": 1.03,
+      "asfalto_rugoso": 0.92,
+      "grava": 0.58,
+      "tierra": 0.68,
+      "arena": 0.6,
+      "hierba": 0.72,
+      "barro": 0.52,
+      "nieve": 0.52,
+      "hielo": 0.42,
+      "roca": 0.8
+    },
+    "penalizacion_fuera_pista": 2.12
+  },
+  "manejo": {
+    "respuesta_direccion": 98,
+    "multiplicador_giro": 1.22,
+    "eficacia_frenada": null
+  },
+  "dimensiones": {
+    "longitud_m": 5.36,
+    "anchura_m": 2.0,
+    "altura_m": 0.94,
+    "escala_visual": 1.0
+  },
+  "visual": {
+    "tipo_renderizado": "coche",
+    "vista": "cenital",
+    "estilo": "formula",
+    "proporciones": {
+      "anchura": 0.42,
+      "posicion_cabina": 0.54
+    },
+    "carroceria": {
+      "forma": "monoplaza",
+      "morro": "estrecho_largo",
+      "trasera": "muy_estrecha",
+      "aleron": "delantero_y_trasero",
+      "paragolpes": null,
+      "pasos_rueda": null,
+      "faldones": null
+    },
+    "cristales": {
+      "parabrisas": "visera_cabina",
+      "luneta_trasera": null,
+      "marco": "oscuro"
+    },
+    "ruedas": {
+      "tipo": "formula_descubiertas",
+      "color_neumatico": null,
+      "color_llanta": null,
+      "tamano": 0.22,
+      "descubiertas": true
+    },
+    "faros": {
+      "tipo": null,
+      "forma": null,
+      "auxiliares": false
+    },
+    "colores": {
+      "principal": "#F5F2EB",
+      "secundario": "#D92B2B",
+      "acento": "#16263B",
+      "cristales": "#15212E",
+      "faros": null,
+      "neumaticos": "#16181C",
+      "llantas": "#16263B"
+    },
+    "acabado": {
+      "contorno": true,
+      "nivel_detalle": 4
+    },
+    "accesorios": [
+      "aleron_delantero",
+      "aleron_trasero",
+      "cabina_abierta",
+      "ruedas_descubiertas",
+      "toma_aire_superior"
+    ]
+  }
+}

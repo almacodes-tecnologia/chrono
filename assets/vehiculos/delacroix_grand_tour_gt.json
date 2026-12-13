@@ -1,0 +1,108 @@
+{
+  "id": "delacroix_grand_tour_gt",
+  "nombre": "Delacroix Grand Tour GT",
+  "descripcion": "Gran turismo de paso largo y modales señoriales, pensado para cruzar regiones enteras a ritmo alto sin perder compostura.",
+  "categoria": "deportivo",
+  "fabricante": "Delacroix",
+  "pais": "Francia",
+  "precio": 0,
+  "vehiculo_inicial": false,
+  "requisitos_desbloqueo": {
+    "licencia_id": null,
+    "circuitos_completados_ids": [],
+    "campeonato_id": null
+  },
+  "rendimiento": {
+    "potencia_kw": 202,
+    "peso_kg": 1220,
+    "aerodinamica": 84,
+    "resistencia_superficies": {
+      "asfalto": 1.0,
+      "asfalto_rugoso": 1.18,
+      "grava": 2.25,
+      "tierra": 1.86,
+      "arena": 2.55,
+      "hierba": 1.9,
+      "barro": 2.15,
+      "nieve": 1.9,
+      "hielo": 1.75,
+      "roca": 1.82
+    },
+    "agarre_en_superficies": {
+      "asfalto": 1.01,
+      "asfalto_rugoso": 0.96,
+      "grava": 0.74,
+      "tierra": 0.85,
+      "arena": 0.63,
+      "hierba": 0.92,
+      "barro": 0.66,
+      "nieve": 0.66,
+      "hielo": 0.56,
+      "roca": 0.79
+    },
+    "penalizacion_fuera_pista": 0.46
+  },
+  "manejo": {
+    "respuesta_direccion": 79,
+    "multiplicador_giro": 0.93,
+    "eficacia_frenada": 84
+  },
+  "dimensiones": {
+    "longitud_m": 4.56,
+    "anchura_m": 1.88,
+    "altura_m": 1.25,
+    "escala_visual": 1.06
+  },
+  "visual": {
+    "tipo_renderizado": "coche",
+    "vista": "cenital",
+    "estilo": "gran_turismo",
+    "proporciones": {
+      "anchura": 0.49,
+      "posicion_cabina": 0.44
+    },
+    "carroceria": {
+      "forma": "deportiva_alargada",
+      "morro": "afilado",
+      "trasera": "ancha",
+      "aleron": "integrado_deportivo",
+      "paragolpes": "aerodinamico",
+      "pasos_rueda": "marcados",
+      "faldones": "deportivos"
+    },
+    "cristales": {
+      "parabrisas": "inclinado",
+      "luneta_trasera": "media",
+      "marco": "oscuro"
+    },
+    "ruedas": {
+      "tipo": "deportivas_multirradio",
+      "color_neumatico": null,
+      "color_llanta": null,
+      "tamano": 0.175,
+      "descubiertas": false
+    },
+    "faros": {
+      "tipo": "alargados",
+      "forma": "afilada",
+      "auxiliares": false
+    },
+    "colores": {
+      "principal": "#6E2336",
+      "secundario": "#F3ECE0",
+      "acento": "#C5CCD4",
+      "cristales": "#1B2938",
+      "faros": "#FFF5D8",
+      "neumaticos": "#16181C",
+      "llantas": "#D5D9DE"
+    },
+    "acabado": {
+      "contorno": true,
+      "nivel_detalle": 4
+    },
+    "accesorios": [
+      "escape_trasero",
+      "aleron_deportivo"
+    ]
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "id": "soren_sr_07",
+  "nombre": "Soren SR-07",
+  "descripcion": "Monoplaza nórdico de trazo limpio y paso por curva quirúrgico, concebido para exprimir cada milímetro del piano sin perder compostura.",
+  "categoria": "formula",
+  "fabricante": "Soren",
+  "pais": "Dinamarca",
+  "precio": 0,
+  "vehiculo_inicial": false,
+  "requisitos_desbloqueo": {
+    "licencia_id": null,
+    "circuitos_completados_ids": [],
+    "campeonato_id": null
+  },
+  "rendimiento": {
+    "potencia_kw": 540,
+    "peso_kg": 798,
+    "aerodinamica": 98,
+    "resistencia_superficies": {
+      "asfalto": 1.0,
+      "asfalto_rugoso": 1.85,
+      "grava": 4.7,
+      "tierra": 3.6,
+      "arena": 3.9,
+      "hierba": 2.8,
+      "barro": 4.6,
+      "nieve": 4.0,
+      "hielo": 1.95,
+      "roca": 4.8
+    },
+    "agarre_en_superficies": {
+      "asfalto": 1.03,
+      "asfalto_rugoso": 0.9,
+      "grava": 0.55,
+      "tierra": 0.65,
+      "arena": 0.57,
+      "hierba": 0.69,
+      "barro": 0.49,
+      "nieve": 0.5,
+      "hielo": 0.4,
+      "roca": 0.77
+    },
+    "penalizacion_fuera_pista": 2.25
+  },
+  "manejo": {
+    "respuesta_direccion": 98,
+    "multiplicador_giro": 1.23,
+    "eficacia_frenada": null
+  },
+  "dimensiones": {
+    "longitud_m": 5.42,
+    "anchura_m": 2.0,
+    "altura_m": 0.94,
+    "escala_visual": 1.0
+  },
+  "visual": {
+    "tipo_renderizado": "coche",
+    "vista": "cenital",
+    "estilo": "formula",
+    "proporciones": {
+      "anchura": 0.41,
+      "posicion_cabina": 0.53
+    },
+    "carroceria": {
+      "forma": "monoplaza",
+      "morro": "estrecho_largo",
+      "trasera": "muy_estrecha",
+      "aleron": "delantero_y_trasero",
+      "paragolpes": null,
+      "pasos_rueda": null,
+      "faldones": null
+    },
+    "cristales": {
+      "parabrisas": "visera_cabina",
+      "luneta_trasera": null,
+      "marco": "oscuro"
+    },
+    "ruedas": {
+      "tipo": "formula_descubiertas",
+      "color_neumatico": null,
+      "color_llanta": null,
+      "tamano": 0.225,
+      "descubiertas": true
+    },
+    "faros": {
+      "tipo": null,
+      "forma": null,
+      "auxiliares": false
+    },
+    "colores": {
+      "principal": "#EAECEF",
+      "secundario": "#C81E2B",
+      "acento": "#181B20",
+      "cristales": "#16222F",
+      "faros": null,
+      "neumaticos": "#16181C",
+      "llantas": "#B41C28"
+    },
+    "acabado": {
+      "contorno": true,
+      "nivel_detalle": 4
+    },
+    "accesorios": [
+      "aleron_delantero",
+      "aleron_trasero",
+      "cabina_abierta",
+      "ruedas_descubiertas",
+      "toma_aire_superior"
+    ]
+  }
+}

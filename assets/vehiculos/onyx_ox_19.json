@@ -1,0 +1,111 @@
+{
+  "id": "onyx_ox_19",
+  "nombre": "Onyx OX-19",
+  "descripcion": "Monoplaza de pulso firme y pintura oscura sin estridencias, hecho para atacar los pianos con cabeza fría vuelta tras vuelta.",
+  "categoria": "formula",
+  "fabricante": "Onyx",
+  "pais": "Reino Unido",
+  "precio": 0,
+  "vehiculo_inicial": false,
+  "requisitos_desbloqueo": {
+    "licencia_id": null,
+    "circuitos_completados_ids": [],
+    "campeonato_id": null
+  },
+  "rendimiento": {
+    "potencia_kw": 538,
+    "peso_kg": 800,
+    "aerodinamica": 97,
+    "resistencia_superficies": {
+      "asfalto": 1.0,
+      "asfalto_rugoso": 1.82,
+      "grava": 4.65,
+      "tierra": 3.55,
+      "arena": 3.85,
+      "hierba": 2.75,
+      "barro": 4.55,
+      "nieve": 3.95,
+      "hielo": 1.92,
+      "roca": 4.75
+    },
+    "agarre_en_superficies": {
+      "asfalto": 1.02,
+      "asfalto_rugoso": 0.91,
+      "grava": 0.56,
+      "tierra": 0.66,
+      "arena": 0.58,
+      "hierba": 0.7,
+      "barro": 0.5,
+      "nieve": 0.5,
+      "hielo": 0.4,
+      "roca": 0.78
+    },
+    "penalizacion_fuera_pista": 2.2
+  },
+  "manejo": {
+    "respuesta_direccion": 97,
+    "multiplicador_giro": 1.21,
+    "eficacia_frenada": null
+  },
+  "dimensiones": {
+    "longitud_m": 5.4,
+    "anchura_m": 2.0,
+    "altura_m": 0.95,
+    "escala_visual": 1.0
+  },
+  "visual": {
+    "tipo_renderizado": "coche",
+    "vista": "cenital",
+    "estilo": "formula",
+    "proporciones": {
+      "anchura": 0.42,
+      "posicion_cabina": 0.54
+    },
+    "carroceria": {
+      "forma": "monoplaza",
+      "morro": "muy_afilado",
+      "trasera": "estrecha",
+      "aleron": "delantero_y_trasero",
+      "paragolpes": null,
+      "pasos_rueda": null,
+      "faldones": null
+    },
+    "cristales": {
+      "parabrisas": "visera_cabina",
+      "luneta_trasera": null,
+      "marco": "oscuro"
+    },
+    "ruedas": {
+      "tipo": "formula_descubiertas",
+      "color_neumatico": null,
+      "color_llanta": null,
+      "tamano": 0.22,
+      "descubiertas": true
+    },
+    "faros": {
+      "tipo": null,
+      "forma": null,
+      "auxiliares": false
+    },
+    "colores": {
+      "principal": "#17191E",
+      "secundario": "#E8E2D5",
+      "acento": "#C9A24D",
+      "cristales": "#16202B",
+      "faros": null,
+      "neumaticos": "#141619",
+      "llantas": "#C9A24D"
+    },
+    "acabado": {
+      "contorno": true,
+      "nivel_detalle": 4
+    },
+    "accesorios": [
+      "aleron_delantero",
+      "aleron_trasero",
+      "cabina_abierta",
+      "ruedas_descubiertas",
+      "halo_cabina"
+    ]
+  }
+}

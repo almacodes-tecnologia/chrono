@@ -1,11 +1,11 @@
 
 {
-  "id": "zefir_utility_90",
-  "nombre": "Zefir Utility 90",
+  "id": "kaelen_utility_90",
+  "nombre": "Kaelen Utility 90",
   "descripcion": "Furgoneta comercial de gran capacidad con carrocería cerrada y techo elevado.",
   "categoria": "furgoneta",
-  "fabricante": "Zefir",
-  "pais": "Portugal",
+  "fabricante": "kaelen",
+  "pais": "Austria",
   "precio": 0,
   "vehiculo_inicial": false,
   "requisitos_desbloqueo": {

@@ -1,0 +1,110 @@
+{
+  "id": "vexler_vx_88",
+  "nombre": "Vexler VX-88",
+  "descripcion": "Monoplaza ligero de vieja escuela, con menos ayudas aerodinámicas y un nervio puro que exige manos rápidas en cada salida de curva.",
+  "categoria": "formula",
+  "fabricante": "Vexler",
+  "pais": "Alemania",
+  "precio": 0,
+  "vehiculo_inicial": false,
+  "requisitos_desbloqueo": {
+    "licencia_id": null,
+    "circuitos_completados_ids": [],
+    "campeonato_id": null
+  },
+  "rendimiento": {
+    "potencia_kw": 495,
+    "peso_kg": 640,
+    "aerodinamica": 88,
+    "resistencia_superficies": {
+      "asfalto": 1.0,
+      "asfalto_rugoso": 1.65,
+      "grava": 4.35,
+      "tierra": 3.3,
+      "arena": 3.6,
+      "hierba": 2.55,
+      "barro": 4.25,
+      "nieve": 3.7,
+      "hielo": 1.82,
+      "roca": 4.45
+    },
+    "agarre_en_superficies": {
+      "asfalto": 0.97,
+      "asfalto_rugoso": 0.92,
+      "grava": 0.59,
+      "tierra": 0.69,
+      "arena": 0.61,
+      "hierba": 0.73,
+      "barro": 0.53,
+      "nieve": 0.53,
+      "hielo": 0.43,
+      "roca": 0.8
+    },
+    "penalizacion_fuera_pista": 1.98
+  },
+  "manejo": {
+    "respuesta_direccion": 94,
+    "multiplicador_giro": 1.26,
+    "eficacia_frenada": null
+  },
+  "dimensiones": {
+    "longitud_m": 4.65,
+    "anchura_m": 2.08,
+    "altura_m": 0.98,
+    "escala_visual": 0.97
+  },
+  "visual": {
+    "tipo_renderizado": "coche",
+    "vista": "cenital",
+    "estilo": "formula",
+    "proporciones": {
+      "anchura": 0.45,
+      "posicion_cabina": 0.57
+    },
+    "carroceria": {
+      "forma": "monoplaza_clasico",
+      "morro": "corto_afilado",
+      "trasera": "ancha_baja",
+      "aleron": "delantero_y_trasero",
+      "paragolpes": null,
+      "pasos_rueda": null,
+      "faldones": null
+    },
+    "cristales": {
+      "parabrisas": "visera_cabina",
+      "luneta_trasera": null,
+      "marco": "oscuro"
+    },
+    "ruedas": {
+      "tipo": "formula_descubiertas",
+      "color_neumatico": null,
+      "color_llanta": null,
+      "tamano": 0.215,
+      "descubiertas": true
+    },
+    "faros": {
+      "tipo": null,
+      "forma": null,
+      "auxiliares": false
+    },
+    "colores": {
+      "principal": "#C9D0D8",
+      "secundario": "#F26419",
+      "acento": "#1C2B42",
+      "cristales": "#1B2836",
+      "faros": null,
+      "neumaticos": "#17191D",
+      "llantas": "#D4A843"
+    },
+    "acabado": {
+      "contorno": true,
+      "nivel_detalle": 4
+    },
+    "accesorios": [
+      "aleron_delantero",
+      "aleron_trasero",
+      "cabina_abierta",
+      "ruedas_descubiertas"
+    ]
+  }
+}

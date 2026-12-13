@@ -1,0 +1,112 @@
+{
+  "id": "vexler_vx_12",
+  "nombre": "Vexler VX-12",
+  "descripcion": "Monoplaza de vanguardia con carga aerodinámica brutal, diseñado para pegarse al asfalto en los virajes más rápidos.",
+  "categoria": "formula",
+  "fabricante": "Vexler",
+  "pais": "Alemania",
+  "precio": 0,
+  "vehiculo_inicial": false,
+  "requisitos_desbloqueo": {
+    "licencia_id": null,
+    "circuitos_completados_ids": [],
+    "campeonato_id": null
+  },
+  "rendimiento": {
+    "potencia_kw": 550,
+    "peso_kg": 798,
+    "aerodinamica": 99,
+    "resistencia_superficies": {
+      "asfalto": 1.0,
+      "asfalto_rugoso": 1.88,
+      "grava": 4.75,
+      "tierra": 3.65,
+      "arena": 3.95,
+      "hierba": 2.85,
+      "barro": 4.65,
+      "nieve": 4.05,
+      "hielo": 1.98,
+      "roca": 4.85
+    },
+    "agarre_en_superficies": {
+      "asfalto": 1.04,
+      "asfalto_rugoso": 0.89,
+      "grava": 0.54,
+      "tierra": 0.64,
+      "arena": 0.56,
+      "hierba": 0.68,
+      "barro": 0.48,
+      "nieve": 0.49,
+      "hielo": 0.39,
+      "roca": 0.76
+    },
+    "penalizacion_fuera_pista": 2.3
+  },
+  "manejo": {
+    "respuesta_direccion": 99,
+    "multiplicador_giro": 1.24,
+    "eficacia_frenada": null
+  },
+  "dimensiones": {
+    "longitud_m": 5.48,
+    "anchura_m": 2.0,
+    "altura_m": 0.95,
+    "escala_visual": 1.0
+  },
+  "visual": {
+    "tipo_renderizado": "coche",
+    "vista": "cenital",
+    "estilo": "formula",
+    "proporciones": {
+      "anchura": 0.42,
+      "posicion_cabina": 0.52
+    },
+    "carroceria": {
+      "forma": "monoplaza",
+      "morro": "muy_afilado",
+      "trasera": "muy_estrecha",
+      "aleron": "delantero_y_trasero",
+      "paragolpes": null,
+      "pasos_rueda": null,
+      "faldones": null
+    },
+    "cristales": {
+      "parabrisas": "visera_cabina",
+      "luneta_trasera": null,
+      "marco": "oscuro"
+    },
+    "ruedas": {
+      "tipo": "formula_descubiertas",
+      "color_neumatico": null,
+      "color_llanta": null,
+      "tamano": 0.225,
+      "descubiertas": true
+    },
+    "faros": {
+      "tipo": null,
+      "forma": null,
+      "auxiliares": false
+    },
+    "colores": {
+      "principal": "#1B1E23",
+      "secundario": "#7CE832",
+      "acento": "#D8DEE6",
+      "cristales": "#15202B",
+      "faros": null,
+      "neumaticos": "#15171A",
+      "llantas": "#7CE832"
+    },
+    "acabado": {
+      "contorno": true,
+      "nivel_detalle": 4
+    },
+    "accesorios": [
+      "aleron_delantero",
+      "aleron_trasero",
+      "cabina_abierta",
+      "ruedas_descubiertas",
+      "halo_cabina",
+      "toma_aire_superior"
+    ]
+  }
+}
