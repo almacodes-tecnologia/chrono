@@ -1,0 +1,107 @@
+{
+  "id": "laguna_viva",
+  "nombre": "Laguna Viva",
+  "descripcion": "Un utilitario ágil y con nervio, pensado para quienes ya dominan lo básico y buscan apurar frenadas y enlazar curvas con soltura.",
+  "categoria": "compacto",
+  "fabricante": "Laguna",
+  "pais": "España",
+  "precio": 0,
+  "vehiculo_inicial": false,
+  "requisitos_desbloqueo": {
+    "licencia_id": null,
+    "circuitos_completados_ids": [],
+    "campeonato_id": null
+  },
+  "rendimiento": {
+    "potencia_kw": 86,
+    "peso_kg": 965,
+    "aerodinamica": 58,
+    "resistencia_superficies": {
+      "asfalto": 1.0,
+      "asfalto_rugoso": 1.06,
+      "grava": 1.24,
+      "tierra": 1.26,
+      "arena": 1.44,
+      "hierba": 1.33,
+      "barro": 1.46,
+      "nieve": 1.41,
+      "hielo": 1.53,
+      "roca": 1.52
+    },
+    "agarre_en_superficies": {
+      "asfalto": 1.02,
+      "asfalto_rugoso": 0.99,
+      "grava": 0.69,
+      "tierra": 0.85,
+      "arena": 0.59,
+      "hierba": 0.92,
+      "barro": 0.71,
+      "nieve": 0.8,
+      "hielo": 0.56,
+      "roca": 0.81
+    },
+    "penalizacion_fuera_pista": 0.35
+  },
+  "manejo": {
+    "respuesta_direccion": 76,
+    "multiplicador_giro": 1.03,
+    "eficacia_frenada": null
+  },
+  "dimensiones": {
+    "longitud_m": 3.92,
+    "anchura_m": 1.75,
+    "altura_m": 1.44,
+    "escala_visual": 1.0
+  },
+  "visual": {
+    "tipo_renderizado": "coche",
+    "vista": "cenital",
+    "estilo": "compacto",
+    "proporciones": {
+      "anchura": 0.48,
+      "posicion_cabina": 0.46
+    },
+    "carroceria": {
+      "forma": "compacta",
+      "morro": "afilado_redondeado",
+      "trasera": "inclinada",
+      "aleron": "integrado",
+      "paragolpes": "deportivo_suave",
+      "pasos_rueda": "marcados",
+      "faldones": null
+    },
+    "cristales": {
+      "parabrisas": "inclinado",
+      "luneta_trasera": "media",
+      "marco": "oscuro"
+    },
+    "ruedas": {
+      "tipo": "multirradio",
+      "color_neumatico": null,
+      "color_llanta": null,
+      "tamano": 0.17,
+      "descubiertas": false
+    },
+    "faros": {
+      "tipo": "convencionales",
+      "forma": "rasgada",
+      "auxiliares": false
+    },
+    "colores": {
+      "principal": "#E05A2B",
+      "secundario": "#F7F3EB",
+      "acento": "#23272E",
+      "cristales": "#1F3140",
+      "faros": "#FFF6D6",
+      "neumaticos": "#16181C",
+      "llantas": "#C4C9D0"
+    },
+    "acabado": {
+      "contorno": true,
+      "nivel_detalle": 3
+    },
+    "accesorios": [
+      "antena_techo"
+    ]
+  }
+}
