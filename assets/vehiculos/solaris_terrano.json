@@ -1,0 +1,108 @@
+{
+  "id": "solaris_terrano",
+  "nombre": "Solaris Terrano",
+  "descripcion": "Compacto sobreelevado de porte robusto, pensado para saltar del asfalto a los caminos rotos sin cambiar el ritmo.",
+  "categoria": "compacto",
+  "fabricante": "Solaris",
+  "pais": "Japón",
+  "precio": 0,
+  "vehiculo_inicial": false,
+  "requisitos_desbloqueo": {
+    "licencia_id": null,
+    "circuitos_completados_ids": [],
+    "campeonato_id": null
+  },
+  "rendimiento": {
+    "potencia_kw": 84,
+    "peso_kg": 1090,
+    "aerodinamica": 47,
+    "resistencia_superficies": {
+      "asfalto": 1.02,
+      "asfalto_rugoso": 1.04,
+      "grava": 1.15,
+      "tierra": 1.19,
+      "arena": 1.34,
+      "hierba": 1.26,
+      "barro": 1.38,
+      "nieve": 1.34,
+      "hielo": 1.48,
+      "roca": 1.41
+    },
+    "agarre_en_superficies": {
+      "asfalto": 0.96,
+      "asfalto_rugoso": 0.99,
+      "grava": 0.78,
+      "tierra": 0.92,
+      "arena": 0.67,
+      "hierba": 0.96,
+      "barro": 0.79,
+      "nieve": 0.86,
+      "hielo": 0.6,
+      "roca": 0.88
+    },
+    "penalizacion_fuera_pista": 0.27
+  },
+  "manejo": {
+    "respuesta_direccion": 68,
+    "multiplicador_giro": 0.97,
+    "eficacia_frenada": null
+  },
+  "dimensiones": {
+    "longitud_m": 4.02,
+    "anchura_m": 1.81,
+    "altura_m": 1.58,
+    "escala_visual": 1.04
+  },
+  "visual": {
+    "tipo_renderizado": "coche",
+    "vista": "cenital",
+    "estilo": "compacto",
+    "proporciones": {
+      "anchura": 0.51,
+      "posicion_cabina": 0.49
+    },
+    "carroceria": {
+      "forma": "compacta_elevada",
+      "morro": "alto_recto",
+      "trasera": "corta_recta",
+      "aleron": "pequeno",
+      "paragolpes": "reforzado",
+      "pasos_rueda": "marcados",
+      "faldones": "reforzados"
+    },
+    "cristales": {
+      "parabrisas": "convencional",
+      "luneta_trasera": "media",
+      "marco": "oscuro"
+    },
+    "ruedas": {
+      "tipo": "cinco_radios",
+      "color_neumatico": null,
+      "color_llanta": null,
+      "tamano": 0.18,
+      "descubiertas": false
+    },
+    "faros": {
+      "tipo": "convencionales",
+      "forma": "cuadrada",
+      "auxiliares": true
+    },
+    "colores": {
+      "principal": "#C96A3B",
+      "secundario": "#EDE6D8",
+      "acento": "#2B2D2F",
+      "cristales": "#22303C",
+      "faros": "#FFF4D2",
+      "neumaticos": "#17181B",
+      "llantas": "#9EA5AE"
+    },
+    "acabado": {
+      "contorno": true,
+      "nivel_detalle": 3
+    },
+    "accesorios": [
+      "barras_techo",
+      "faldillas_barro"
+    ]
+  }
+}
