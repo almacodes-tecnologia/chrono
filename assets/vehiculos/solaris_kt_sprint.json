@@ -1,0 +1,70 @@
+{
+  "id": "solaris_kt_sprint",
+  "nombre": "Solaris KT Sprint",
+  "descripcion": "Kart sprint de chasis reactivo y aceleración viva, pensado para rodar con fluidez y atacar pianos a fondo en circuitos técnicos.",
+  "categoria": "kart",
+  "fabricante": "Solaris",
+  "pais": "Polonia",
+  "precio": 0,
+  "vehiculo_inicial": false,
+  "requisitos_desbloqueo": {
+    "licencia_id": null,
+    "circuitos_completados_ids": [],
+    "campeonato_id": null
+  },
+  "rendimiento": {
+    "potencia_kw": 36,
+    "peso_kg": 172,
+    "aerodinamica": 38,
+    "resistencia_superficies": {
+      "asfalto": 1.0,
+      "asfalto_rugoso": 1.11,
+      "grava": 1.78,
+      "tierra": 1.22,
+      "arena": 2.52,
+      "hierba": 1.82,
+      "barro": 2.42,
+      "nieve": 2.72,
+      "hielo": 2.82,
+      "roca": 1.37
+    },
+    "agarre_en_superficies": {
+      "asfalto": 1.01,
+      "asfalto_rugoso": 1.01,
+      "grava": 0.78,
+      "tierra": 0.97,
+      "arena": 0.72,
+      "hierba": 0.97,
+      "barro": 0.73,
+      "nieve": 0.72,
+      "hielo": 0.64,
+      "roca": 0.98
+    },
+    "penalizacion_fuera_pista": 0.91
+  },
+  "manejo": {
+    "respuesta_direccion": 98,
+    "multiplicador_giro": 1.46
+  },
+  "dimensiones": {
+    "longitud_m": 1.9,
+    "anchura_m": 1.37,
+    "altura_m": 0.66,
+    "escala_visual": 1.01
+  },
+  "visual": {
+    "tipo_renderizado": "especial",
+    "estilo": "kart",
+    "color_principal": "#1F56B5",
+    "color_secundario": "#F4F6F9",
+    "color_acento": "#FF6B2B",
+    "detalles": [
+      "chasis tubular bajo",
+      "morro aerodinamico",
+      "pontones laterales",
+      "asiento individual",
+      "motor trasero descubierto",
+      "cuatro ruedas pequeñas"
+    ]
+  }
+}
