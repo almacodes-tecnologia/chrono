@@ -1,0 +1,71 @@
+{
+  "id": "fabara_kt250",
+  "nombre": "Fabara KT-250",
+  "descripcion": "Superkart de 250 cc de altas prestaciones, con mayor velocidad punta, carga aerodinámica y una respuesta explosiva a la salida de cada curva.",
+  "categoria": "kart",
+  "fabricante": "Fabara",
+  "pais": "España",
+  "precio": 0,
+  "vehiculo_inicial": false,
+  "requisitos_desbloqueo": {
+    "licencia_id": null,
+    "circuitos_completados_ids": [],
+    "campeonato_id": null
+  },
+  "rendimiento": {
+    "potencia_kw": 48,
+    "peso_kg": 185,
+    "aerodinamica": 42,
+    "resistencia_superficies": {
+      "asfalto": 1.0,
+      "asfalto_rugoso": 1.13,
+      "grava": 1.82,
+      "tierra": 1.25,
+      "arena": 2.58,
+      "hierba": 1.85,
+      "barro": 2.48,
+      "nieve": 2.75,
+      "hielo": 2.85,
+      "roca": 1.4
+    },
+    "agarre_en_superficies": {
+      "asfalto": 1.03,
+      "asfalto_rugoso": 1.01,
+      "grava": 0.77,
+      "tierra": 0.96,
+      "arena": 0.71,
+      "hierba": 0.96,
+      "barro": 0.72,
+      "nieve": 0.71,
+      "hielo": 0.63,
+      "roca": 0.98
+    },
+    "penalizacion_fuera_pista": 0.92
+  },
+  "manejo": {
+    "respuesta_direccion": 99,
+    "multiplicador_giro": 1.48
+  },
+  "dimensiones": {
+    "longitud_m": 1.98,
+    "anchura_m": 1.4,
+    "altura_m": 0.68,
+    "escala_visual": 1.03
+  },
+  "visual": {
+    "tipo_renderizado": "especial",
+    "estilo": "kart",
+    "color_principal": "#1E2228",
+    "color_secundario": "#D92D35",
+    "color_acento": "#F4D03F",
+    "detalles": [
+      "chasis tubular bajo",
+      "morro aerodinamico",
+      "pontones laterales",
+      "asiento individual",
+      "motor trasero descubierto",
+      "aleron trasero compacto",
+      "cuatro ruedas pequeñas"
+    ]
+  }
+}
