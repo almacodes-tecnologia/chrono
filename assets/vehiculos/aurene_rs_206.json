@@ -1,0 +1,96 @@
+{
+  "id": "aurene_rs_206",
+  "nombre": "Aurene RS-206",
+  "descripcion": "Deportivo compacto francés de chasis vivaz y tacto limpio, diseñado para enlazar curvas de montaña con soltura y ritmo.",
+  "categoria": "deportivo",
+  "fabricante": "Aurene",
+  "pais": "Francia",
+  "precio": 0,
+  "vehiculo_inicial": false,
+  "requisitos_desbloqueo": {
+    "licencia_id": null,
+    "circuitos_completados_ids": [],
+    "campeonato_id": null
+  },
+  "rendimiento": {
+    "potencia_kw": 158,
+    "peso_kg": 1110,
+    "aerodinamica": 72,
+    "resistencia_superficies": {
+      "asfalto": 1.0,
+      "asfalto_rugoso": 1.1,
+      "grava": 2.25,
+      "tierra": 1.84,
+      "arena": 2.45,
+      "hierba": 1.92,
+      "barro": 2.14,
+      "nieve": 1.96,
+      "hielo": 1.95,
+      "roca": 1.88
+    },
+    "penalizacion_fuera_pista": 0.39
+  },
+  "manejo": {
+    "respuesta_direccion": 85,
+    "multiplicador_giro": 1.1,
+    "eficacia_frenada": null
+  },
+  "dimensiones": {
+    "longitud_m": 4.12,
+    "anchura_m": 1.83,
+    "altura_m": 1.38,
+    "escala_visual": 1.01
+  },
+  "visual": {
+    "tipo_renderizado": "coche",
+    "vista": "cenital",
+    "estilo": "deportivo",
+    "proporciones": {
+      "anchura": 0.48,
+      "posicion_cabina": 0.48
+    },
+    "carroceria": {
+      "forma": "compacta_deportiva",
+      "morro": "afilado",
+      "trasera": "compacta",
+      "aleron": "deportivo",
+      "paragolpes": "agresivo",
+      "pasos_rueda": "marcados",
+      "faldones": "deportivos"
+    },
+    "cristales": {
+      "parabrisas": "inclinado",
+      "luneta_trasera": "amplia",
+      "marco": "oscuro"
+    },
+    "ruedas": {
+      "tipo": "deportivas_cinco_radios",
+      "color_neumatico": null,
+      "color_llanta": null,
+      "tamano": 0.175,
+      "descubiertas": false
+    },
+    "faros": {
+      "tipo": "deportivos",
+      "forma": "afilada",
+      "auxiliares": false
+    },
+    "colores": {
+      "principal": "#2448A8",
+      "secundario": "#F2EFE9",
+      "acento": "#D93829",
+      "cristales": "#1D2C3B",
+      "faros": "#FFF5D6",
+      "neumaticos": "#17191D",
+      "llantas": "#E2E6EC"
+    },
+    "acabado": {
+      "contorno": true,
+      "nivel_detalle": 4
+    },
+    "accesorios": [
+      "aleron_trasero_deportivo",
+      "escape_trasero"
+    ]
+  }
+}
