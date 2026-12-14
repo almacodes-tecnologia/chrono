@@ -13,24 +13,24 @@
     "campeonato_id": null
   },
   "rendimiento": {
-    "potencia_kw": 194,
+    "potencia_kw": 191,
     "peso_kg": 1235,
     "aerodinamica": 60,
     "resistencia_superficies": {
-      "asfalto": 1.1,
-      "asfalto_rugoso": 0.96,
-      "grava": 0.84,
-      "tierra": 0.82,
-      "arena": 0.96,
-      "hierba": 1.01,
-      "barro": 0.92,
-      "nieve": 0.98,
+      "asfalto": 1.0,
+      "asfalto_rugoso": 1.0,
+      "grava": 1.50,
+      "tierra": 1.02,
+      "arena": 1.61,
+      "hierba": 1.03,
+      "barro": 1.32,
+      "nieve": 1.39,
       "hielo": 1.24,
       "roca": 1.02
     },
     "agarre_en_superficies": {
-      "asfalto": 0.98,
-      "asfalto_rugoso": 1.01,
+      "asfalto": 1.0,
+      "asfalto_rugoso": 1.0,
       "grava": 0.89,
       "tierra": 1.0,
       "arena": 0.91,
@@ -40,7 +40,7 @@
       "hielo": 0.63,
       "roca": 0.93
     },
-    "penalizacion_fuera_pista": 0.21
+    "penalizacion_fuera_pista": 0.40
   },
   "manejo": {
     "respuesta_direccion": 86,
