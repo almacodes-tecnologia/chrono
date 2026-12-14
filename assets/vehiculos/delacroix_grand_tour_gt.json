@@ -2,7 +2,7 @@
   "id": "delacroix_grand_tour_gt",
   "nombre": "Delacroix Grand Tour GT",
   "descripcion": "Gran turismo de paso largo y modales señoriales, pensado para cruzar regiones enteras a ritmo alto sin perder compostura.",
-  "categoria": "deportivo",
+  "categoria": "gran_turismo",
   "fabricante": "Delacroix",
   "pais": "Francia",
   "precio": 0,
@@ -13,45 +13,45 @@
     "campeonato_id": null
   },
   "rendimiento": {
-    "potencia_kw": 202,
-    "peso_kg": 1220,
-    "aerodinamica": 84,
+    "potencia_kw": 242,
+    "peso_kg": 1510,
+    "aerodinamica": 85,
     "resistencia_superficies": {
-      "asfalto": 1.0,
-      "asfalto_rugoso": 1.18,
-      "grava": 2.25,
-      "tierra": 1.86,
-      "arena": 2.55,
-      "hierba": 1.9,
-      "barro": 2.15,
-      "nieve": 1.9,
-      "hielo": 1.75,
-      "roca": 1.82
+      "asfalto": 0.96,
+      "asfalto_rugoso": 1.04,
+      "grava": 1.34,
+      "tierra": 1.47,
+      "arena": 1.61,
+      "hierba": 1.54,
+      "barro": 1.71,
+      "nieve": 1.64,
+      "hielo": 1.77,
+      "roca": 1.81
     },
     "agarre_en_superficies": {
-      "asfalto": 1.01,
-      "asfalto_rugoso": 0.96,
-      "grava": 0.74,
-      "tierra": 0.85,
-      "arena": 0.63,
-      "hierba": 0.92,
+      "asfalto": 1.0,
+      "asfalto_rugoso": 0.99,
+      "grava": 0.72,
+      "tierra": 0.83,
+      "arena": 0.62,
+      "hierba": 0.87,
       "barro": 0.66,
-      "nieve": 0.66,
-      "hielo": 0.56,
-      "roca": 0.79
+      "nieve": 0.62,
+      "hielo": 0.58,
+      "roca": 0.88
     },
     "penalizacion_fuera_pista": 0.46
   },
   "manejo": {
-    "respuesta_direccion": 79,
+    "respuesta_direccion": 75,
     "multiplicador_giro": 0.93,
-    "eficacia_frenada": 84
+    "eficacia_frenada": null
   },
   "dimensiones": {
-    "longitud_m": 4.56,
-    "anchura_m": 1.88,
-    "altura_m": 1.25,
-    "escala_visual": 1.06
+    "longitud_m": 4.86,
+    "anchura_m": 1.94,
+    "altura_m": 1.33,
+    "escala_visual": 1.01
   },
   "visual": {
     "tipo_renderizado": "coche",
@@ -59,31 +59,31 @@
     "estilo": "gran_turismo",
     "proporciones": {
       "anchura": 0.49,
-      "posicion_cabina": 0.44
+      "posicion_cabina": 0.45
     },
     "carroceria": {
-      "forma": "deportiva_alargada",
-      "morro": "afilado",
-      "trasera": "ancha",
-      "aleron": "integrado_deportivo",
-      "paragolpes": "aerodinamico",
-      "pasos_rueda": "marcados",
-      "faldones": "deportivos"
+      "forma": "gran_turismo_alargado",
+      "morro": "largo_redondeado",
+      "trasera": "ancha_elevada",
+      "aleron": "integrado",
+      "paragolpes": "deportivo",
+      "pasos_rueda": "ensanchados",
+      "faldones": "laterales"
     },
     "cristales": {
-      "parabrisas": "inclinado",
-      "luneta_trasera": "media",
+      "parabrisas": "panoramico_inclinado",
+      "luneta_trasera": "amplia",
       "marco": "oscuro"
     },
     "ruedas": {
-      "tipo": "deportivas_multirradio",
+      "tipo": "gt_multirradio",
       "color_neumatico": null,
       "color_llanta": null,
-      "tamano": 0.175,
+      "tamano": 0.18,
       "descubiertas": false
     },
     "faros": {
-      "tipo": "alargados",
+      "tipo": "gt_alargados",
       "forma": "afilada",
       "auxiliares": false
     },
@@ -102,7 +102,8 @@
     },
     "accesorios": [
       "escape_trasero",
-      "aleron_deportivo"
+      "aleron_integrado",
+      "difusor_trasero"
     ]
   }
 }
