@@ -15,22 +15,22 @@
   "rendimiento": {
     "potencia_kw": 242,
     "peso_kg": 1510,
-    "aerodinamica": 85,
+    "aerodinamica": 77,
     "resistencia_superficies": {
-      "asfalto": 0.96,
-      "asfalto_rugoso": 1.04,
-      "grava": 1.34,
-      "tierra": 1.47,
-      "arena": 1.61,
-      "hierba": 1.54,
-      "barro": 1.71,
-      "nieve": 1.64,
-      "hielo": 1.77,
+      "asfalto": 1.0,
+      "asfalto_rugoso": 1.30,
+      "grava": 3.34,
+      "tierra": 1.90,
+      "arena": 2.90,
+      "hierba": 1.94,
+      "barro": 2.21,
+      "nieve": 2.64,
+      "hielo": 1.97,
       "roca": 1.81
     },
     "agarre_en_superficies": {
       "asfalto": 1.0,
-      "asfalto_rugoso": 0.99,
+      "asfalto_rugoso": 0.90,
       "grava": 0.72,
       "tierra": 0.83,
       "arena": 0.62,
@@ -40,7 +40,7 @@
       "hielo": 0.58,
       "roca": 0.88
     },
-    "penalizacion_fuera_pista": 0.46
+    "penalizacion_fuera_pista": 0.88
   },
   "manejo": {
     "respuesta_direccion": 75,
