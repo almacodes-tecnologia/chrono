@@ -20,12 +20,12 @@
     "resistencia_superficies": {
       "asfalto": 1.0,
       "asfalto_rugoso": 1.35,
-      "grava": 3.13,
-      "tierra": 2.88,
-      "arena": 4.05,
-      "hierba": 2.75,
-      "barro": 3.79,
-      "nieve": 3.90,
+      "grava": 2.13,
+      "tierra": 1.88,
+      "arena": 2.05,
+      "hierba": 1.75,
+      "barro": 1.79,
+      "nieve": 2.90,
       "hielo": 1.85,
       "roca": 2.0
     },
