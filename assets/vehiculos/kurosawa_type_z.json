@@ -18,17 +18,29 @@
     "aerodinamica": 74,
     "resistencia_superficies": {
       "asfalto": 1.0,
-      "asfalto_rugoso": 1.12,
+      "asfalto_rugoso": 1.20,
       "grava": 2.3,
       "tierra": 1.88,
-      "arena": 2.5,
+      "arena": 2.7,
       "hierba": 1.95,
-      "barro": 2.18,
-      "nieve": 1.98,
+      "barro": 2.32,
+      "nieve": 2.31,
       "hielo": 1.97,
-      "roca": 1.9
+      "roca": 1.74
     },
-    "penalizacion_fuera_pista": 0.41
+ "agarre_en_superficies": {
+      "asfalto": 1.0,
+      "asfalto_rugoso": 1.21,
+      "grava": 0.71,
+      "tierra": 0.82,
+      "arena": 0.71,
+      "hierba": 0.91,
+      "barro": 0.72,
+      "nieve": 0.71,
+      "hielo": 0.46,
+      "roca": 0.77
+    },
+    "penalizacion_fuera_pista": 0.87
   },
   "manejo": {
     "respuesta_direccion": 87,
