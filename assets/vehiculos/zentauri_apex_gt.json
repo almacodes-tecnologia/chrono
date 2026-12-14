@@ -1,8 +1,8 @@
 {
   "id": "zentauri_apex_gt",
   "nombre": "Zentauri Apex GT",
-  "descripcion": "Cupé de hombros anchos y pisada aplomada, concebido para devorar curvas rápidas con una precisión fría y implacable.",
-  "categoria": "deportivo",
+  "descripcion": "Gran turismo de hombros anchos y paso aplomado, concebido para devorar curvas rápidas y tramos largos con una precisión fría e implacable.",
+  "categoria": "gran_turismo",
   "fabricante": "Zentauri",
   "pais": "Suiza",
   "precio": 0,
@@ -13,45 +13,45 @@
     "campeonato_id": null
   },
   "rendimiento": {
-    "potencia_kw": 210,
-    "peso_kg": 1190,
-    "aerodinamica": 88,
+    "potencia_kw": 252,
+    "peso_kg": 1460,
+    "aerodinamica": 89,
     "resistencia_superficies": {
-      "asfalto": 1.0,
-      "asfalto_rugoso": 1.26,
-      "grava": 2.48,
-      "tierra": 2.05,
-      "arena": 2.78,
-      "hierba": 2.08,
-      "barro": 2.35,
-      "nieve": 2.08,
-      "hielo": 1.88,
-      "roca": 1.98
+      "asfalto": 0.96,
+      "asfalto_rugoso": 1.04,
+      "grava": 1.38,
+      "tierra": 1.5,
+      "arena": 1.65,
+      "hierba": 1.58,
+      "barro": 1.74,
+      "nieve": 1.66,
+      "hielo": 1.79,
+      "roca": 1.84
     },
     "agarre_en_superficies": {
-      "asfalto": 1.04,
-      "asfalto_rugoso": 0.93,
+      "asfalto": 1.02,
+      "asfalto_rugoso": 0.98,
       "grava": 0.69,
       "tierra": 0.8,
-      "arena": 0.58,
-      "hierba": 0.87,
-      "barro": 0.61,
+      "arena": 0.59,
+      "hierba": 0.85,
+      "barro": 0.63,
       "nieve": 0.6,
-      "hielo": 0.51,
-      "roca": 0.74
+      "hielo": 0.55,
+      "roca": 0.85
     },
-    "penalizacion_fuera_pista": 0.55
+    "penalizacion_fuera_pista": 0.5
   },
   "manejo": {
-    "respuesta_direccion": 84,
+    "respuesta_direccion": 80,
     "multiplicador_giro": 0.96,
-    "eficacia_frenada": 88
+    "eficacia_frenada": null
   },
   "dimensiones": {
-    "longitud_m": 4.46,
-    "anchura_m": 1.92,
-    "altura_m": 1.2,
-    "escala_visual": 1.06
+    "longitud_m": 4.78,
+    "anchura_m": 1.95,
+    "altura_m": 1.3,
+    "escala_visual": 1.02
   },
   "visual": {
     "tipo_renderizado": "coche",
@@ -62,29 +62,29 @@
       "posicion_cabina": 0.46
     },
     "carroceria": {
-      "forma": "deportiva_alargada",
-      "morro": "afilado",
-      "trasera": "muy_ancha",
-      "aleron": "deportivo_alto",
-      "paragolpes": "aerodinamico",
-      "pasos_rueda": "marcados",
-      "faldones": "deportivos"
+      "forma": "gran_turismo_alargado",
+      "morro": "largo_redondeado",
+      "trasera": "ancha_elevada",
+      "aleron": "integrado",
+      "paragolpes": "deportivo",
+      "pasos_rueda": "ensanchados",
+      "faldones": "laterales"
     },
     "cristales": {
-      "parabrisas": "inclinado",
-      "luneta_trasera": "estrecha",
+      "parabrisas": "panoramico_inclinado",
+      "luneta_trasera": "amplia",
       "marco": "oscuro"
     },
     "ruedas": {
-      "tipo": "deportivas_multirradio",
+      "tipo": "gt_multirradio",
       "color_neumatico": null,
       "color_llanta": null,
       "tamano": 0.18,
       "descubiertas": false
     },
     "faros": {
-      "tipo": "alargados",
-      "forma": "estrecha",
+      "tipo": "gt_alargados",
+      "forma": "afilada",
       "auxiliares": false
     },
     "colores": {
@@ -102,7 +102,7 @@
     },
     "accesorios": [
       "escape_trasero",
-      "aleron_deportivo",
+      "aleron_integrado",
       "difusor_trasero"
     ]
   }
