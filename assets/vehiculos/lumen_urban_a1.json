@@ -40,7 +40,7 @@
     "hielo": 0.50,
     "roca": 0.92
   },
-    "penalizacion_fuera_pista": 0.24
+    "penalizacion_fuera_pista": 0.95
   },
   "manejo": {
     "respuesta_direccion": 88,
