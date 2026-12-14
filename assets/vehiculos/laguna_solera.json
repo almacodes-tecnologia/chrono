@@ -14,8 +14,8 @@
   },
   "rendimiento": {
     "potencia_kw": 75,
-    "peso_kg": 920,
-    "aerodinamica": 50,
+    "peso_kg": 910,
+    "aerodinamica": 40,
     "resistencia_superficies": {
       "asfalto": 1.0,
       "asfalto_rugoso": 1.05,
