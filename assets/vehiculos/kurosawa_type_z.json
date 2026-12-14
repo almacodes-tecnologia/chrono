@@ -1,0 +1,97 @@
+{
+  "id": "kurosawa_type_z",
+  "nombre": "Kurosawa Type-Z",
+  "descripcion": "Deportivo compacto japonés de altas revoluciones y paso por curva incisivo, creado para devorar tramos revirados con agilidad felina.",
+  "categoria": "deportivo",
+  "fabricante": "Kurosawa",
+  "pais": "Japón",
+  "precio": 0,
+  "vehiculo_inicial": false,
+  "requisitos_desbloqueo": {
+    "licencia_id": null,
+    "circuitos_completados_ids": [],
+    "campeonato_id": null
+  },
+  "rendimiento": {
+    "potencia_kw": 164,
+    "peso_kg": 1075,
+    "aerodinamica": 74,
+    "resistencia_superficies": {
+      "asfalto": 1.0,
+      "asfalto_rugoso": 1.12,
+      "grava": 2.3,
+      "tierra": 1.88,
+      "arena": 2.5,
+      "hierba": 1.95,
+      "barro": 2.18,
+      "nieve": 1.98,
+      "hielo": 1.97,
+      "roca": 1.9
+    },
+    "penalizacion_fuera_pista": 0.41
+  },
+  "manejo": {
+    "respuesta_direccion": 87,
+    "multiplicador_giro": 1.13,
+    "eficacia_frenada": null
+  },
+  "dimensiones": {
+    "longitud_m": 4.18,
+    "anchura_m": 1.81,
+    "altura_m": 1.35,
+    "escala_visual": 1.0
+  },
+  "visual": {
+    "tipo_renderizado": "coche",
+    "vista": "cenital",
+    "estilo": "deportivo",
+    "proporciones": {
+      "anchura": 0.47,
+      "posicion_cabina": 0.47
+    },
+    "carroceria": {
+      "forma": "compacta_deportiva",
+      "morro": "afilado",
+      "trasera": "compacta",
+      "aleron": "deportivo",
+      "paragolpes": "agresivo",
+      "pasos_rueda": "marcados",
+      "faldones": "deportivos"
+    },
+    "cristales": {
+      "parabrisas": "inclinado",
+      "luneta_trasera": "amplia",
+      "marco": "oscuro"
+    },
+    "ruedas": {
+      "tipo": "deportivas_cinco_radios",
+      "color_neumatico": null,
+      "color_llanta": null,
+      "tamano": 0.17,
+      "descubiertas": false
+    },
+    "faros": {
+      "tipo": "deportivos",
+      "forma": "rasgada",
+      "auxiliares": false
+    },
+    "colores": {
+      "principal": "#E5B822",
+      "secundario": "#1A1D22",
+      "acento": "#F5F2EB",
+      "cristales": "#192634",
+      "faros": "#F2F7FF",
+      "neumaticos": "#17191D",
+      "llantas": "#232830"
+    },
+    "acabado": {
+      "contorno": true,
+      "nivel_detalle": 4
+    },
+    "accesorios": [
+      "aleron_trasero_deportivo",
+      "escape_trasero",
+      "tomas_aire_capo"
+    ]
+  }
+}
