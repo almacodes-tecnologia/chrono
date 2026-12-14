@@ -1,0 +1,95 @@
+{
+  "id": "woodley_dart_140",
+  "nombre": "Woodley Dart 140",
+  "descripcion": "Pequeño deportivo británico de motor nervioso y peso pluma, pensado para aprender a trazar fino y mantener el impulso en cada curva.",
+  "categoria": "deportivo",
+  "fabricante": "Woodley",
+  "pais": "Canadá",
+  "precio": 0,
+  "vehiculo_inicial": false,
+  "requisitos_desbloqueo": {
+    "licencia_id": null,
+    "circuitos_completados_ids": [],
+    "campeonato_id": null
+  },
+  "rendimiento": {
+    "potencia_kw": 128,
+    "peso_kg": 995,
+    "aerodinamica": 64,
+    "resistencia_superficies": {
+      "asfalto": 1.0,
+      "asfalto_rugoso": 1.06,
+      "grava": 2.15,
+      "tierra": 1.76,
+      "arena": 2.34,
+      "hierba": 1.84,
+      "barro": 2.05,
+      "nieve": 1.9,
+      "hielo": 1.92,
+      "roca": 1.8
+    },
+    "penalizacion_fuera_pista": 0.35
+  },
+  "manejo": {
+    "respuesta_direccion": 82,
+    "multiplicador_giro": 1.11,
+    "eficacia_frenada": null
+  },
+  "dimensiones": {
+    "longitud_m": 3.92,
+    "anchura_m": 1.78,
+    "altura_m": 1.34,
+    "escala_visual": 0.98
+  },
+  "visual": {
+    "tipo_renderizado": "coche",
+    "vista": "cenital",
+    "estilo": "deportivo",
+    "proporciones": {
+      "anchura": 0.46,
+      "posicion_cabina": 0.49
+    },
+    "carroceria": {
+      "forma": "compacta_deportiva",
+      "morro": "corto_deportivo",
+      "trasera": "compacta",
+      "aleron": "discreto",
+      "paragolpes": "deportivo",
+      "pasos_rueda": "marcados",
+      "faldones": "discretos"
+    },
+    "cristales": {
+      "parabrisas": "inclinado",
+      "luneta_trasera": "amplia",
+      "marco": "oscuro"
+    },
+    "ruedas": {
+      "tipo": "deportivas_cinco_radios",
+      "color_neumatico": null,
+      "color_llanta": null,
+      "tamano": 0.165,
+      "descubiertas": false
+    },
+    "faros": {
+      "tipo": "deportivos",
+      "forma": "redonda",
+      "auxiliares": false
+    },
+    "colores": {
+      "principal": "#2E6F40",
+      "secundario": "#F4EFE6",
+      "acento": "#C99A3B",
+      "cristales": "#1F2E3D",
+      "faros": "#FFF5D6",
+      "neumaticos": "#17191D",
+      "llantas": "#D8DCE2"
+    },
+    "acabado": {
+      "contorno": true,
+      "nivel_detalle": 4
+    },
+    "accesorios": [
+      "escape_trasero"
+    ]
+  }
+}
