@@ -29,7 +29,7 @@
       "roca": 1.58
     },
     "agarre_en_superficies": {
-      "asfalto": 1.01,
+      "asfalto": 1.0,
       "asfalto_rugoso": 0.96,
       "grava": 0.66,
       "tierra": 0.82,
