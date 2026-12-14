@@ -14,8 +14,8 @@
     "campeonato_id": null
   },
   "rendimiento": {
-    "potencia_kw": 115,
-    "peso_kg": 3400,
+    "potencia_kw": 116,
+    "peso_kg": 3390,
     "aerodinamica": 25,
     "resistencia_superficies": {
       "asfalto": 1.0,
@@ -41,7 +41,7 @@
     "hielo": 0.55,
     "roca": 0.90
   },
-    "penalizacion_fuera_pista": 0.35
+    "penalizacion_fuera_pista": 0.95
   },
   "manejo": {
     "respuesta_direccion": 38,
