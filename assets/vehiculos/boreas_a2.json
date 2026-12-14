@@ -1,7 +1,7 @@
 
 {
   "id": "boreas_a2",
-  "nombre": "Cargo Articulated",
+  "nombre": "Borras A-2",
   "descripcion": "Camión articulado de transporte de larga distancia, preparado para grandes cargas.",
   "categoria": "camion",
   "fabricante": "Boreas",
@@ -41,7 +41,7 @@
     "hielo": 0.50,
     "roca": 0.81
   },
-    "penalizacion_fuera_pista": 0.50
+    "penalizacion_fuera_pista": 0.60
   },
   "manejo": {
     "respuesta_direccion": 30,
