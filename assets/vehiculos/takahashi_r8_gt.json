@@ -1,8 +1,8 @@
 {
   "id": "takahashi_r8_gt",
   "nombre": "Takahashi R8 GT",
-  "descripcion": "Cupé de respuesta afilada y paso por curva directo, hecho para enlazar horquillas y rectas cortas con precisión de relojero.",
-  "categoria": "deportivo",
+  "descripcion": "Gran turismo japonés de paso afilado y respuesta directa, concebido para enlazar curvas rápidas y tramos largos con precisión de relojero.",
+  "categoria": "gran_turismo",
   "fabricante": "Takahashi",
   "pais": "Japón",
   "precio": 0,
@@ -13,45 +13,45 @@
     "campeonato_id": null
   },
   "rendimiento": {
-    "potencia_kw": 206,
-    "peso_kg": 1145,
-    "aerodinamica": 86,
+    "potencia_kw": 250,
+    "peso_kg": 1455,
+    "aerodinamica": 87,
     "resistencia_superficies": {
-      "asfalto": 1.0,
-      "asfalto_rugoso": 1.22,
-      "grava": 2.38,
-      "tierra": 1.95,
-      "arena": 2.66,
-      "hierba": 1.98,
-      "barro": 2.25,
-      "nieve": 2.0,
-      "hielo": 1.82,
-      "roca": 1.9
+      "asfalto": 0.96,
+      "asfalto_rugoso": 1.04,
+      "grava": 1.37,
+      "tierra": 1.49,
+      "arena": 1.64,
+      "hierba": 1.57,
+      "barro": 1.73,
+      "nieve": 1.66,
+      "hielo": 1.79,
+      "roca": 1.83
     },
     "agarre_en_superficies": {
-      "asfalto": 1.03,
-      "asfalto_rugoso": 0.94,
-      "grava": 0.71,
-      "tierra": 0.82,
+      "asfalto": 1.02,
+      "asfalto_rugoso": 0.98,
+      "grava": 0.7,
+      "tierra": 0.81,
       "arena": 0.6,
-      "hierba": 0.89,
-      "barro": 0.63,
-      "nieve": 0.62,
-      "hielo": 0.53,
-      "roca": 0.76
+      "hierba": 0.85,
+      "barro": 0.64,
+      "nieve": 0.6,
+      "hielo": 0.56,
+      "roca": 0.86
     },
-    "penalizacion_fuera_pista": 0.5
+    "penalizacion_fuera_pista": 0.49
   },
   "manejo": {
-    "respuesta_direccion": 85,
-    "multiplicador_giro": 0.97,
-    "eficacia_frenada": 86
+    "respuesta_direccion": 79,
+    "multiplicador_giro": 0.96,
+    "eficacia_frenada": null
   },
   "dimensiones": {
-    "longitud_m": 4.44,
-    "anchura_m": 1.88,
-    "altura_m": 1.21,
-    "escala_visual": 1.05
+    "longitud_m": 4.76,
+    "anchura_m": 1.93,
+    "altura_m": 1.3,
+    "escala_visual": 1.01
   },
   "visual": {
     "tipo_renderizado": "coche",
@@ -62,28 +62,28 @@
       "posicion_cabina": 0.45
     },
     "carroceria": {
-      "forma": "deportiva_alargada",
-      "morro": "muy_afilado",
-      "trasera": "ancha",
-      "aleron": "deportivo",
-      "paragolpes": "aerodinamico",
-      "pasos_rueda": "marcados",
-      "faldones": "deportivos"
+      "forma": "gran_turismo_alargado",
+      "morro": "largo_redondeado",
+      "trasera": "ancha_elevada",
+      "aleron": "integrado",
+      "paragolpes": "deportivo",
+      "pasos_rueda": "ensanchados",
+      "faldones": "laterales"
     },
     "cristales": {
-      "parabrisas": "inclinado",
-      "luneta_trasera": "estrecha",
+      "parabrisas": "panoramico_inclinado",
+      "luneta_trasera": "amplia",
       "marco": "oscuro"
     },
     "ruedas": {
-      "tipo": "deportivas_multirradio",
+      "tipo": "gt_multirradio",
       "color_neumatico": null,
       "color_llanta": null,
-      "tamano": 0.175,
+      "tamano": 0.18,
       "descubiertas": false
     },
     "faros": {
-      "tipo": "alargados",
+      "tipo": "gt_alargados",
       "forma": "afilada",
       "auxiliares": false
     },
@@ -102,7 +102,8 @@
     },
     "accesorios": [
       "escape_trasero",
-      "aleron_deportivo",
+      "aleron_integrado",
+      "difusor_trasero",
       "tomas_aire_capo"
     ]
   }
