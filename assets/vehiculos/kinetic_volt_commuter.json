@@ -13,7 +13,7 @@
     "campeonato_id": null
   },
   "rendimiento": {
-    "potencia_kw": 1.5,
+    "potencia_kw": 2,
     "peso_kg": 16.5,
     "aerodinamica": 72,
     "resistencia_superficies": {
