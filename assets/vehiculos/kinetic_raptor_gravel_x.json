@@ -1,0 +1,71 @@
+{
+  "id": "kinetic_raptor_gravel_x",
+  "nombre": "Kinetic Raptor Gravel X",
+  "descripcion": "Bicicleta eléctrica de gravel resistente con gran autonomía y tracción equilibrada para pistas de tierra, grava y tramos mixtos.",
+  "categoria": "bicicleta",
+  "fabricante": "Kinetic",
+  "pais": "Alemania",
+  "precio": 0,
+  "vehiculo_inicial": false,
+  "requisitos_desbloqueo": {
+    "licencia_id": "lic_gravel_01",
+    "circuitos_completados_ids": [
+      "circuito_pinares_02"
+    ],
+    "campeonato_id": null
+  },
+  "rendimiento": {
+    "potencia_kw": 2.4,
+    "peso_kg": 15.2,
+    "aerodinamica": 64,
+    "resistencia_superficies": {
+      "asfalto": 0.98,
+      "asfalto_rugoso": 1.02,
+      "grava": 2.45,
+      "tierra": 1.18,
+      "arena": 3.1,
+      "hierba": 1.55,
+      "barro": 1.75,
+      "nieve": 4.4,
+      "hielo": 1.55,
+      "roca": 1.35
+    },
+    "agarre_en_superficies": {
+      "asfalto": 0.95,
+      "asfalto_rugoso": 0.96,
+      "grava": 0.84,
+      "tierra": 0.91,
+      "arena": 0.68,
+      "hierba": 0.85,
+      "barro": 0.72,
+      "nieve": 0.58,
+      "hielo": 0.45,
+      "roca": 0.82
+    },
+    "penalizacion_fuera_pista": 0.07
+  },
+  "manejo": {
+    "respuesta_direccion": 91,
+    "multiplicador_giro": 1.24
+  },
+  "dimensiones": {
+    "longitud_m": 1.82,
+    "anchura_m": 0.66,
+    "altura_m": 1.06,
+    "escala_visual": 1.0
+  },
+  "visual": {
+    "tipo_renderizado": "bicicleta",
+    "estilo": "gravel",
+    "color_principal": "#2E7D32",
+    "color_secundario": "#262B28",
+    "color_acento": "#D4A017",
+    "color_neumaticos": "#121513",
+    "detalles": [
+      "manillar abocinado de gravel",
+      "cubiertas mixtas de 45 mm",
+      "anclajes para bolsas de bikepacking",
+      "horquilla de carbono"
+    ]
+  }
+}
