@@ -1,0 +1,69 @@
+{
+  "id": "kinetic_volt_commuter",
+  "nombre": "Kinetic Volt Commuter",
+  "descripcion": "Bicicleta eléctrica urbana ligera con asistencia ágil, pensada para desplazamientos rápidos por asfalto y carril bici.",
+  "categoria": "bicicleta",
+  "fabricante": "Kinetic",
+  "pais": "Alemania",
+  "precio": 0,
+  "vehiculo_inicial": true,
+  "requisitos_desbloqueo": {
+    "licencia_id": null,
+    "circuitos_completados_ids": [],
+    "campeonato_id": null
+  },
+  "rendimiento": {
+    "potencia_kw": 1.5,
+    "peso_kg": 16.5,
+    "aerodinamica": 72,
+    "resistencia_superficies": {
+      "asfalto": 0.92,
+      "asfalto_rugoso": 1.12,
+      "grava": 4.8,
+      "tierra": 2.35,
+      "arena": 5.1,
+      "hierba": 2.9,
+      "barro": 3.4,
+      "nieve": 6.2,
+      "hielo": 2.4,
+      "roca": 2.8
+    },
+    "agarre_en_superficies": {
+      "asfalto": 1.0,
+      "asfalto_rugoso": 0.94,
+      "grava": 0.42,
+      "tierra": 0.65,
+      "arena": 0.35,
+      "hierba": 0.62,
+      "barro": 0.38,
+      "nieve": 0.32,
+      "hielo": 0.28,
+      "roca": 0.52
+    },
+    "penalizacion_fuera_pista": 0.14
+  },
+  "manejo": {
+    "respuesta_direccion": 88,
+    "multiplicador_giro": 1.18
+  },
+  "dimensiones": {
+    "longitud_m": 1.76,
+    "anchura_m": 0.62,
+    "altura_m": 1.04,
+    "escala_visual": 1.0
+  },
+  "visual": {
+    "tipo_renderizado": "bicicleta",
+    "estilo": "urbana",
+    "color_principal": "#1E88E5",
+    "color_secundario": "#1B222C",
+    "color_acento": "#90CAF9",
+    "color_neumaticos": "#14171A",
+    "detalles": [
+      "batería integrada en el tubo diagonal",
+      "guardabarros envolventes",
+      "luz delantera LED integrada",
+      "cuadro de aluminio hidroformado"
+    ]
+  }
+}
