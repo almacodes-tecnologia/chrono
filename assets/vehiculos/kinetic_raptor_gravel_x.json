@@ -8,10 +8,8 @@
   "precio": 0,
   "vehiculo_inicial": false,
   "requisitos_desbloqueo": {
-    "licencia_id": "lic_gravel_01",
-    "circuitos_completados_ids": [
-      "circuito_pinares_02"
-    ],
+    "licencia_id": "",
+    "circuitos_completados_ids": [],
     "campeonato_id": null
   },
   "rendimiento": {
